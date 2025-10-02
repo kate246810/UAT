@@ -1,0 +1,123 @@
+.THIS{
+	padding-top: .8rem;
+    margin-bottom: 30px;
+}
+.THIS .steps-wrapper {
+    width: 100%;
+}
+
+.THIS .steps-container {
+    width: 100%;
+   	text-align: center;
+}
+
+.THIS .step {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.1em;
+    text-align: center;
+    vertical-align: top;
+    width: 25%;
+}
+
+.THIS .step-number {
+    color: #A5A5A5;
+}
+
+.THIS .step-label {
+    color: #292929;
+    font-weight: 600;
+}
+
+.THIS .step-label.inactive {
+    color: #757575;
+    font-weight: 600;
+}
+
+.THIS .line-wrapper .line-left.inactive,
+.THIS .line-wrapper .line-right.inactive {
+	border-bottom: 3px solid #e1e1e1;
+}
+
+.THIS .line-wrapper {
+    min-height: 28px;
+    position: relative;
+}
+
+.THIS .line-wrapper .line-left,
+.THIS .line-wrapper .line-right {
+    border-bottom: 3px solid #A2195B;
+	position: absolute;
+    right: 0;
+    width: 50%;
+}
+
+.THIS .line-wrapper .line-left {
+    left: 0;
+}
+
+.THIS .line-wrapper .line-right {
+    right: 0;
+}
+
+.THIS .line-wrapper .step-bullet {
+    color: #A2195B;
+    background: white;
+    font-size: 22px;
+    position: relative;
+    top: -9px;
+    z-index: 1;
+}
+.THIS .line-wrapper .step-bullet.inactive {
+    color: #e1e1e1;
+}
+
+.THIS span.circled {
+    background: transparent;
+    border: 4px solid;
+    border-radius: 50%;
+    display: inline-block;
+    height: 38px;
+    margin-top: -10px;
+    padding: 6px;
+    vertical-align: middle;
+    text-align: center;
+    width: 38px;
+}
+
+.THIS .circled .step1,
+.THIS .circled .step3 {
+	font-size: 17px    
+}
+
+.THIS .fa-check-circle {
+    font-size: 1.4rem;
+}
+/* fix blank dots in icon */
+.THIS .step-bullet i {
+    margin-left: -1px;
+    margin-right: -1px;
+}
+
+.THIS .step:last-of-type .line-left, 
+.THIS .step:first-of-type .line-right {
+    width: 100%;
+}
+
+.THIS .step {
+	width: 33%;
+}
+
+.THIS .step:first-of-type {
+    text-align: left;
+	width: 16%;
+}
+.THIS .inactiveCustom {
+	 color: #e1e1e1;
+}
+
+.THIS .step:last-of-type {
+    text-align: right;
+	width: 16%;
+}

@@ -1,0 +1,39 @@
+<template>
+    <template if:true={isTitle}>
+        <div class="readonly_title slds-grid">
+            <lightning-formatted-rich-text value={labelField}> </lightning-formatted-rich-text>
+        </div>
+    </template>
+
+    <template if:true={isError}>
+        <div class="readonly_info error_info slds-m-top_medium slds-grid">
+            <div class="slds-col slds-grow-none slds-p-right_small"><i class="fa-regular fa-sensor-triangle-exclamation"></i></div>
+            <div class="slds-col"><lightning-formatted-rich-text value={labelField}> </lightning-formatted-rich-text></div>
+        </div>
+    </template>
+
+    <template if:true={isInformation}>
+        <div class="readonly_info slds-grid">
+            <div class="slds-col slds-grow-none slds-p-right_small"><i class="fa-regular fa-circle-info"></i></div>
+            <div class="slds-col"><lightning-formatted-rich-text value={labelField}> </lightning-formatted-rich-text></div>
+        </div>
+    </template>
+
+        <template if:true={isInformationWithMargin}>
+        <div class="readonly_info slds-m-top_medium slds-grid">
+            <div class="slds-col slds-grow-none slds-p-right_small"><i class="fa-regular fa-circle-info"></i></div>
+            <div class="slds-col"><lightning-formatted-rich-text value={labelField}> </lightning-formatted-rich-text></div>
+        </div>
+    </template>
+
+    <template if:true={isDescription}>
+        <div class="slds-m-top_x-large readonly_des">
+             <lightning-formatted-rich-text value={labelField}> </lightning-formatted-rich-text>
+        </div>
+    </template>
+    <template if:true={isTip}>
+        <div class="readonly_info readonly_tips slds-m-top_x-large">
+             <lightning-formatted-rich-text value={labelField}> </lightning-formatted-rich-text>
+        </div>
+    </template>
+</template>

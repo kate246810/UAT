@@ -1,0 +1,13 @@
+<template>
+        <div class="slds-m-top_medium">
+     <template if:true={nextActionButton}>
+            <lightning-button variant="brand" label={nextActionButtonLabel} onclick={handleNext}></lightning-button>
+    </template>
+     <template if:true={disableButton}>
+            <lightning-button variant="brand" label={disableButtonLabel} aria-disabled="true"></lightning-button>
+    </template>
+    <template if:true={homeButton}>
+            <lightning-button variant="brand" label={homeButtonLabel} onclick={handleHome}></lightning-button>
+    </template>
+        </div>
+</template>

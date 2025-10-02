@@ -1,0 +1,29 @@
+<apex:page contentType="text/plain">
+   User-agent: *
+   Allow: /s/
+   Disallow: /apex/
+   Disallow: /s/case-details
+   Disallow: /s/requests
+   Disallow: /s/redirect-to-profile
+   Disallow: /s/contactsupport
+   Disallow: /s/sitemap-view-1.xml
+   Disallow: /s/sitemap.xml
+   Disallow: /s/case/
+   Disallow: /s/contact/
+   Disallow: /s/account/
+   Disallow: */secur/forgotpassword.jsp?*
+   Disallow: /LoginPropertyMgmt
+   Disallow: /profile/home
+   Disallow: /actionplantemplate/:objectApiName/
+   Disallow: /actionplantemplate/
+   Disallow: /contentdocument/
+   Disallow: /createreport/
+   Disallow: /canvasapp/
+   Disallow: /messages/
+   Disallow: /__id/
+   Disallow: /topic/
+   Disallow: /CustomCommunityForgotPassword
+   Disallow: /s/sitemap-cfsuite_misc__c-1.xml
+   Disallow: /s/cfsuite-misc/
+   Disallow: /s/recordlist/
+</apex:page>

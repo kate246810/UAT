@@ -1,0 +1,36 @@
+<template>
+    <template if:true={isHomePage}>
+        <div class="newsletter-card">
+           <!-- <h2 class="slds-m-bottom_small">Update your newsletter preferences</h2>-->
+            <h2 class="slds-m-bottom_small">Salisbury Aware</h2>
+           <!-- <p class="slds-m-bottom_medium">Keep up to date with our latest news from the City of Salisbury</p>-->
+            <p class="slds-m-bottom_medium">You can sign up to receive Salisbury Aware updates directly to your inbox - <a href="https://www.salisbury.sa.gov.au/council/news-media-and-publications/council-publications/salisbury-aware" target="_blank">access the form here</a></p>
+            <!--<button class="slds-button slds-button_brand" onclick={handleManagePreferences}>Manage preferences</button>-->
+        </div>
+    </template>
+
+
+    <template if:false={isHomePage}>
+        <div class="newsletter-details">
+            <h2 class="slds-m-top_x-large">E-Newsletters</h2>
+            <h3 class="slds-m-top_large">Keep up to date with our latest news by subscribe or update your preferences.</h3>
+
+            <template for:each={computedNewsletters} for:item="newsletter">
+                <div key={newsletter.id} class="slds-p-vertical_large newsletter-item">
+                    <div class="slds-p-bottom_xx-small slds-grid slds-grid_align-spread">
+                        <h4>{newsletter.title}</h4>
+                        <lightning-input type="toggle" checked={newsletter.isSubscribed}
+                            onchange={handleSubscriptionToggle} data-id={newsletter.id}>
+                        </lightning-input>
+                    </div>
+                     <p>{newsletter.description}</p><br>
+                    <p><span class="slds-p-right_x-small">Subscription:</span>
+                        <strong class={newsletter.subscriptionClass}>{newsletter.subscriptionText}</strong>
+                    </p>
+                   
+                </div>
+            </template>
+        </div>
+
+    </template>
+</template>

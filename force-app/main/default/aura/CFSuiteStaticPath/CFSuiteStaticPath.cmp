@@ -1,0 +1,63 @@
+<aura:component implements="lightning:availableForFlowScreens" access="global" controller="CFSuiteStaticPathController">
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <aura:attribute name="stepList" type="List" access="global"></aura:attribute>
+    <aura:attribute name="stepListText" type="String" access="global" default="Request;Details;Contact;Complete"></aura:attribute>
+    <aura:attribute name="currentStepNumber" access="global" type="Integer" default="1"/>
+    <aura:attribute name="totalSteps" type="Integer"/>
+    <div class="slds-m-top_large slds-m-bottom_x-large">
+        <div class="steps-wrapper">
+            <div role="list" aura:id="stepsContainer" class="steps-container">  
+                <aura:iteration items="{!v.stepList}" var="step" indexVar="index">
+                    <div role="listitem"  class= "{!step.class}">
+                        <div class="line-wrapper" aria-label="{!step.label}">
+                            <!-- To show values as inactive -->
+                            <aura:if isTrue="{!step.stepNo != 1}">
+                                <span class="line-left"></span>
+                                <aura:if isTrue="{! step.stepNo > v.currentStepNumber }">
+                                    <span class="line-left inactive"></span>
+                                </aura:if>
+                            </aura:if>
+                            <!-- To check currentStep number to set and the Step from List-->
+                            <aura:if isTrue="{!step.stepNo > v.currentStepNumber }">
+                                <span>
+                                    <span id="{!step.value}" class="step-bullet inactive" >
+                                        <i id="{!step.value}" class="fa-regular fa-circle-dot"></i></span>
+                                </span>
+                                <aura:set attribute="else">
+                                    <a><!-- If current step is same as current list value-->
+                                        <span data-id="{!step.value}" class="step-bullet" >
+                                            <aura:if isTrue="{!and (step.stepNo == v.currentStepNumber,v.totalSteps != step.stepNo)}">
+                                                <!-- <span data-id="{!step.value}" class="circled"></span> -->
+                                                <i data-id="{!step.value}" class="fa-solid fa-circle-check"></i>
+
+                                                <!-- If step is complete-->
+                                                <aura:set attribute="else">
+                                                    <i data-id="{!step.value}" class="fa-solid fa-circle-check"></i>
+                                                </aura:set>
+                                            </aura:if>
+                                            
+                                        </span>
+                                    </a>
+                                    
+                                </aura:set>
+                            </aura:if>
+                            
+                            <aura:if isTrue="{!v.totalSteps > step.stepNo}">
+                                <span class="line-right"></span>
+                                <aura:if isTrue="{!step.stepNo >= v.currentStepNumber}">
+                                    <span class="line-right inactive"></span>
+                                </aura:if>
+                            </aura:if>
+                        </div>
+                        <aura:if isTrue="{! v.currentStepNumber >= step.stepNo}">
+                            <div class="step-label" aria-hidden="true">{!step.label}</div>
+                        </aura:if>
+                        <aura:if isTrue="{!step.stepNo > v.currentStepNumber}">
+                            <div class="step-label inactive" aria-hidden="true">{!step.label}</div>
+                        </aura:if>
+                    </div>
+                </aura:iteration>
+            </div>
+        </div>
+    </div>
+</aura:component>

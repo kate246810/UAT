@@ -1,0 +1,6088 @@
+/* START Common Layout styles */
+
+.cCustomLayout1,
+.cDashboardLayout,
+.cCustomLayoutNoImage {
+    position: relative;
+}
+
+.container {
+    margin: 0 auto;
+    width: 980px;
+}
+
+@media (max-width: 1012px) {
+    .container {
+        width: 100%;
+    }
+}
+
+.logo-wrapper {
+    margin: 20px 0;
+}
+
+@media (max-width: 767px) {
+
+    .header-top .logo-wrapper,
+    .header-top .login-wrapper {
+        margin: 0;
+    }
+
+    .uiMenuList--default.uiMenuList {
+        right: 0;
+    }
+}
+
+/* Header top row */
+.header-line {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.header-line .slds-col:first-child {
+    border-right: 1px solid #e5e5e5;
+    padding-right: 4rem;
+}
+
+@media (max-width: 670px) {
+    .header-line .slds-col:first-child {
+        display: none;
+    }
+
+    .header-line .slds-col:nth-child(2) {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+.header-line p {
+    color: #0b4892;
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    font-size: 1.1rem;
+    letter-spacing: .01em;
+    padding: 0.8rem 0 0.6rem;
+}
+
+.header-line i {
+    color: #0754b0;
+}
+
+/* Logocontainer */
+.logoContainer {
+    background-repeat: no-repeat;
+    background-size: contain;
+    cursor: pointer;
+    position: relative;
+    max-width: 100%;
+    display: block;
+    outline: 0;
+}
+
+.cCustomLayout1 .logoContainer,
+.cCustomLayoutNoImage .logoContainer,
+.cDashboardLayout .logoContainer,
+.cCouncillorDashboardLayout .logoContainer {
+    height: 156px;
+    width: 185px;
+}
+
+@media (max-width: 767px) {
+
+    .cCustomLayout1 .logoContainer,
+    .cCustomLayoutNoImage .logoContainer,
+    .cDashboardLayout .logoContainer,
+    .cCouncillorDashboardLayout .logoContainer {
+        height: 64px;
+        width: auto;
+    }
+}
+
+.logoLine {
+    color: #515151;
+    margin-left: 57px;
+    margin-top: 0px;
+    font-size: .83rem;
+    font-weight: 600;
+}
+
+/* END */
+
+.login_mobile {
+    width: 26%;
+    text-align: right;
+    padding-right: 16px;
+}
+
+.profileMenuRegion {
+    margin: 67px 0;
+}
+
+.header-row {
+    display: none;
+}
+
+@media (max-width: 669px) {
+    .header-top {
+        display: none !important;
+    }
+
+    .headerContent .navbar {
+        display: none !important;
+    }
+}
+
+@media (max-width: 1012px) {
+
+    .content,
+    .cfsuite1RecentRequests,
+    .footer-wrapper,
+    .header-line {
+        padding: 0 16px;
+    }
+}
+
+/* lining up content */
+.fullwidth {
+    width: 100%;
+}
+
+.header-top .breadcrumbs,
+.comm-navigation.forceCommunityGlobalNavigation,
+.slds-col.content {
+    width: 980px;
+    margin: 0 auto;
+}
+
+.comm-navigation.forceCommunityGlobalNavigation div:first-of-type {
+    padding-left: 0;
+}
+
+.forceCommunityGlobalNavigation .slds-list__item a:first-of-type,
+.forceCommunityGlobalNavigation .slds-list__item button:first-of-type {
+    padding-left: 0;
+}
+
+.siteforceSldsOneColLayout.siteforceContentArea>.slds-col--padded {
+    padding-left: 0px;
+    padding-right: 0;
+}
+
+.siteforceContentArea>.slds-grid>.slds-col--padded:last-of-type {
+    padding-right: 0;
+}
+
+.siteforceContentArea>.slds-grid>.slds-col--padded:first-of-type {
+    padding-left: 0;
+}
+
+.siteforceContentArea .comm-content-header {
+    padding: 0px;
+}
+
+.siteforceContentArea .contentRegion {
+    padding-top: 2rem;
+}
+
+.siteforceSldsOneColLayout.siteforceContentArea>.contentRegion {
+    margin-top: 0px !important;
+    padding: 0px;
+}
+
+.forceCommunitySearchBox .search-wrapper {
+    width: 400px;
+    z-index: 1;
+}
+
+/* end lining up content */
+
+/* fix asterisk position */
+~.siteforcePanelsContainer .forceCommunityChangePassword .required {
+    position: relative;
+    float: none;
+    left: 3px;
+}
+
+/* My account layout */
+.forceCommunityUserProfileHeader {
+    position: absolute;
+    margin: 40px 0 0 20px;
+    padding: 0;
+}
+
+.forceCommunityUserSettings .userSettingTabs a.tabHeader {
+    line-height: 1.25;
+    color: #0b4892;
+    text-transform: none;
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    font-size: 1.4rem;
+    font-weight: normal;
+    letter-spacing: .01em;
+}
+
+.forceCommunityUserSettings .userSettingTabs .tabs__nav,
+.forceCommunityUserSettings section>.row.accountSection {
+    border: none !important;
+}
+
+.forceCommunityUserSettings section>.row.accountSection {
+    margin-bottom: 0px !important;
+    padding-left: 0px;
+}
+
+.forceCommunityUserSettings section>.accountSection>div.slds-grid>div.sectionbox:nth-child(2) {
+    display: none;
+}
+
+.forceCommunityUserSettings .settingsLabel {
+    font-size: .8125rem !important;
+    color: #000 !important;
+}
+
+.forceCommunityUserSettings .settingsOutputbox {
+    font-size: .9rem;
+    color: #252525;
+}
+
+.forceCommunityUserSettings .changepassword {
+    font-size: .9rem;
+}
+
+/* hide useless Cancel button on My Profile page */
+.userSettingTabs .savecancelbuttoncontainer .cancelButton {
+    display: none;
+}
+
+/* Hide User title on My Profile page */
+.mobile .forceCommunityUserProfileDetail .profileDetailView .detailsData .forceRecordView .forcePageBlockSectionView:nth-child(1) .forcePageBlockSectionRow:nth-child(2),
+
+/* Hide User email on My Profile page */
+.mobile .forceCommunityUserProfileDetail .profileDetailView .detailsData .forceRecordView .forcePageBlockSectionView:nth-child(2) .forcePageBlockSectionRow:nth-child(1),
+
+/* Hide User phone on My Profile page */
+.mobile .forceCommunityUserProfileDetail .profileDetailView .detailsData .forceRecordView .forcePageBlockSectionView:nth-child(2) .forcePageBlockSectionRow:nth-child(2) {
+    display: none;
+}
+
+/* hide Manager view section */
+.forceCommunityUserProfileDetail .profileDetailView .detailsData .forcePageBlockSectionView:nth-of-type(1) .slds-section__content {
+    display: none;
+}
+
+/* Hide Email input on My Profile */
+~.siteforcePanelsContainer .forcePageBlockSectionEdit .forcePageBlockSectionRow:nth-of-type(1) {
+    display: none;
+}
+
+/* Hide Phone input on My Profile */
+~.siteforcePanelsContainer .forceDetailPanelMobile .forcePageBlock .forcePageBlockSectionEdit .forcePageBlockSectionRow:nth-of-type(2) {
+    display: none;
+}
+
+/* hide Profile address edit on mobile */
+~.PHONE .forceDetailPanelMobile .test-id__section-content .forcePageBlockSectionRow:nth-child(4) {
+    display: none;
+}
+
+/* hide Address section */
+~.forceCommunityUserProfileDetail .profileDetailView .detailsData .forcePageBlockSectionView .forcePageBlockSectionRow:nth-of-type(2) .forcePageBlockItemView:nth-of-type(2) {
+    display: none;
+}
+
+/* hide Manager edit section */
+~.siteforcePanelsContainer .forceCommunityRecordDetail .forcePageBlockSectionEdit:nth-of-type(1) {
+    display: none;
+}
+
+/* hide Address edit section */
+~.siteforcePanelsContainer .forceCommunityRecordDetail .forcePageBlockSectionRow:nth-of-type(2) .forcePageBlockItemEdit:nth-of-type(2) {
+    display: none;
+}
+
+/* hide Background edit section */
+~.siteforcePanelsContainer .forceCommunityRecordDetail .forcePageBlockSectionEdit:nth-of-type(3) {
+    display: none;
+}
+
+/* hide Address, Company section */
+.forceCommunityUserProfileDetail .profileDetailView .detailsData .forcePageBlockSectionView .forcePageBlockSectionRow:nth-of-type(2) .forcePageBlockItemView:nth-of-type(2),
+.siteforcePanelsContainer .forcePageBlockSectionEdit:nth-of-type(1),
+.siteforcePanelsContainer .forcePageBlockSectionRow:nth-of-type(2) .forcePageBlockItemEdit:nth-of-type(2),
+.forceCommunityRecordDetail .forcePageBlockSectionEdit:nth-of-type(3) {
+    display: none;
+}
+
+/* hide Profile address view on mobile */
+.mobile .profileDetailView .detailsData .forceRecordView .forcePageBlockSectionRow:nth-child(4),
+/* hide Profile About view on mobile */
+.mobile .profileDetailView .detailsData .forceRecordView .forcePageBlockSectionView:nth-child(3) {
+    display: none;
+}
+
+.forceCommunityGlobalNavigation * {
+    color: black;
+}
+
+/* Hiding new "User Profile Detail" sections */
+/* Hide new section titles*/
+.profileDetailView .detailsData h3.slds-section__title {
+    display: none;
+}
+
+/* Hide Name, Title Manager, About rows */
+.profileDetailView .detailsData force-record-layout-section:nth-of-type(1),
+.profileDetailView .detailsData force-record-layout-section:nth-of-type(3) {
+    display: none;
+}
+
+/* Hide email, address */
+.profileDetailView .detailsData force-record-layout-section:nth-of-type(2) force-record-layout-row:nth-of-type(1) {
+    display: none;
+}
+
+/* hide phone */
+.profileDetailView .detailsData force-record-layout-section:nth-of-type(2) force-record-layout-row:nth-of-type(2) force-record-layout-item:nth-of-type(2) {
+    display: none;
+}
+
+/* UserSettings component changes for My Profile page */
+.forceCommunityUserSettings {
+    padding: 20px 25px 0px !important;
+    border: solid 1px #d4d4d4;
+    border-radius: 0.25rem;
+}
+
+.forceCommunityUserSettings .userSettingTabs section>.lastRow,
+.forceCommunityUserSettings .userSettingTabs section>.locationSection,
+.forceCommunityUserSettings .userSettingTabs section>.profileVisibilitySection {
+    display: none;
+}
+
+.uiInput--input.input {
+    border: none;
+    border-radius: 0;
+    color: #6b6b6b;
+    font-size: 1rem;
+    height: 50px;
+    padding-left: 20px;
+    border-radius: 0.375rem;
+}
+
+.uiInput--input.input::placeholder {
+    color: #6B6B6B;
+    font-size: 1rem;
+}
+
+input {
+    border: 1px solid #949494;
+}
+
+input,
+select {
+    box-shadow: none !important;
+}
+
+.slds-input-has-icon_right .slds-button__icon {
+    fill: #0b4892;
+}
+
+.location-matches {
+    display: inline-block;
+    background-color: #fff;
+    padding: 10px 16px 16px;
+    border: 1px solid #ccc;
+}
+
+.location-matches li {
+    margin-top: 10px;
+}
+
+.location-matches a {
+    color: var(--lwc-brandText);
+}
+
+/* Checkbox styles */
+.slds-checkbox_faux {
+    height: 22px;
+    width: 22px;
+    border: 1px solid #949494;
+}
+
+.slds-checkbox_faux::after {
+    color: #156b4f;
+    height: .8rem;
+    width: .8rem;
+}
+
+.slds-radio_faux {
+    border: 1px solid #949494;
+}
+
+.slds-tabs_default {
+    font-size: 1rem;
+}
+
+.cCustomLayoutNoImage~.siteforcePanelsContainer .forceCommunityChangePassword .required {
+    position: relative;
+    float: none;
+    left: 3px;
+}
+
+@media (max-width: 420px) {
+    .slds-radio {
+        margin-right: 0;
+        padding: 5px;
+        width: 100%;
+    }
+}
+
+/* force showing username on small screen */
+@media only screen and (max-width: 64.0625em) {
+
+    .selfServiceUserProfileMenu .profileName,
+    .selfServiceUserProfileMenu .down-arrow {
+        display: inline-block;
+    }
+
+    .selfServiceUserProfileMenu .down-arrow {
+        border-top: 5px solid;
+        border-left: 5px solid transparent;
+        border-right: 5px solid transparent;
+        display: inline-block;
+        margin-left: 4px;
+        margin-bottom: 3px;
+        vertical-align: middle;
+    }
+}
+
+@media (max-width: 479px) {
+    .forceCommunityUserProfileHeader {
+        left: 0;
+        width: 100%;
+        margin: 20px auto;
+    }
+}
+
+/* END */
+
+/* START cDashboardLayout styles */
+
+.cDashboardLayout .slds-col.content {
+    margin-top: 35px;
+    margin-bottom: 6rem;
+}
+
+@media (max-width: 767px) {
+    ~.siteforcePanelsContainer .forceCommunityChangePassword .required {
+        position: static;
+        float: left;
+    }
+}
+
+/* END cDashboardLayout styles */
+
+/* Red error message */
+.slds-theme_error {
+    width: 100%;
+    margin: 10px 0px;
+    font-size: 14px;
+    min-width: 10em;
+    padding-right: 1em;
+}
+
+.slds-theme_error .slds-notify__content {
+    font-weight: 500;
+    width: 100%;
+}
+
+.slds-theme_error .slds-notify i {
+    font-size: 1.3em;
+    position: relative;
+    top: 2px;
+}
+
+.slds-theme_error .error-message {
+    display: inline-block;
+    width: 90%;
+}
+
+.slds-theme_error .error {
+    display: inline-block;
+    width: 20px;
+    vertical-align: 50%;
+    margin-right: 1em;
+    padding-right: 10px;
+}
+
+.slds-theme_error .slds-card__body .slds-notify span {
+    display: inline;
+    font-weight: normal;
+}
+
+/* END */
+
+/* profile widget dropdown */
+.uiMenuList--default.uiMenuList {
+    border: thin solid grey;
+    left: unset;
+    right: -100px;
+    top: 33px;
+    z-index: 9999;
+}
+
+.profileMenuRegion .selfServiceUserProfileMenu .selfServiceProfileMenuTrigger {
+    text-align: right;
+}
+
+/* END */
+
+/* Start cLogin styles */
+.cLogin {
+    font-size: 12px;
+}
+
+.profile-container {
+    text-align: right;
+}
+
+.profile-container .slds-dropdown-trigger {
+    border-radius: 4px;
+    padding: 5px 10px 8px;
+}
+
+.profile-container .user-photo {
+    color: white;
+    margin-left: 8px;
+    margin-right: 2px;
+}
+
+.profile-container .name {
+    margin-right: 10px;
+}
+
+.profile-container .notification-count {
+    background-color: #f6771f;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: inline-block;
+    font-size: 10px;
+    height: 12px;
+    position: relative;
+    left: -5px;
+    top: -5px;
+    width: 12px;
+}
+
+.slds-dropdown-trigger .slds-button.menu-profile {
+    color: white;
+    line-height: 1;
+    padding: 12px 21px 12px;
+    background-color: #0754b0;
+    border-radius: 1.5rem;
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    letter-spacing: .01em;
+}
+
+.profile-container .slds-dropdown {
+    background-color: #0754b0;
+    border: none;
+    width: 138px;
+    margin-right: 10px;
+    margin-top: 0px;
+}
+
+.profile-container .slds-dropdown__item>a {
+    color: white;
+    justify-content: center;
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: .01em;
+}
+
+.profile-container .slds-dropdown__item>a:active,
+.profile-container .slds-dropdown__item>a:hover {
+    background-color: #0754b0;
+}
+
+.cLogin .btn-login {
+    font-size: 1.375rem;
+    display: inline-block !important;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.selfServiceUserProfileMenu .login {
+    text-align: right;
+}
+
+.profileMenuRegion .selfServiceUserProfileMenu .login .linkLabel {
+    background-color: #105F4F;
+    border-radius: 3px;
+    display: inline-block !important;
+    font-size: 17px;
+    font-weight: normal;
+    padding: 0.5em 1em;
+    margin-bottom: 4px;
+    text-transform: none;
+}
+
+.profileMenuRegion .selfServiceUserProfileMenu .login .linkLabel:hover {
+    text-decoration: underline;
+}
+
+.comm-navigation.forceCommunityGlobalNavigation {
+    padding-left: 0;
+}
+
+.selfServiceProfileMenuTrigger a {
+    color: #363636;
+    background-color: white;
+    border-radius: 6px;
+}
+
+.selfServiceProfileMenuTrigger a:hover,
+.selfServiceProfileMenuTrigger a:focus,
+.selfServiceProfileMenuTrigger a:active {
+    color: #363636;
+    background-color: white;
+}
+
+/* END */
+
+/* Search */
+.searchRegion .slds-button_brand {
+    background-color: grey;
+}
+
+.searchRegion {
+    float: right;
+}
+
+.forceCommunitySearchBox .search-field {
+    background-color: #EEECED;
+    border: none;
+}
+
+.searchRegion .slds-button_brand {
+    background-color: #ADADAD;
+}
+
+/* END */
+
+/* Footer */
+
+.footer {
+    background-color: #0b4892;
+    line-height: 1.625rem;
+}
+
+.footer .template-footer {
+    color: #fff;
+    font-size: 1rem;
+}
+
+.cCustomLayoutNoImage .footer {
+    margin-top: 60px;
+}
+
+.cCustomLayout1 .footer {
+    padding-top: 6rem;
+}
+
+.footer .template-footer p {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 0.8rem;
+    -webkit-font-smoothing: antialiased;
+}
+
+.footer .template-footer i {
+    border: 2px solid #fff;
+    border-radius: 50px;
+    padding: 14px;
+    font-size: 1.3rem;
+    width: 50px;
+    height: 50px;
+    margin-bottom: 13px;
+    margin-right: 7px;
+}
+
+.footer .template-footer i:first-child {
+    padding: 14px 13px 14px 15px;
+}
+
+.footer .template-footer i:nth-child(5) {
+    padding: 14px 16px 14px 12px;
+}
+
+.footer .template-footer h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: #fcb731;
+}
+
+.template-footer .footer-btm {
+    border-top: 1px solid #51a3f5;
+}
+
+@media (max-width: 64em) {
+    .footer .template-footer img {
+        display: none;
+    }
+}
+
+@media (min-width: 48em) {
+    .footer .template-footer h3 {
+        margin-bottom: 2rem;
+    }
+}
+
+.cCustomLayoutNoImage .footer,
+.cCustomLayout1 .footer {
+    margin-top: 1;
+}
+}
+
+
+/* Footer styles to be added to builder css  */
+
+
+@media (max-width: 1023px) {
+    .cCustomLayoutNoImage .template-footer {
+        margin-top: 30px;
+    }
+}
+
+/* END */
+
+/* END */
+
+@media only screen and (max-width: 980px) {
+
+    .header-top,
+    .comm-navigation.forceCommunityGlobalNavigation,
+    .slds-col.content,
+    .template-footer {
+        width: 100%;
+    }
+
+    .footer .template-footer {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .cCustomLayoutNoImage .footer .template-footer,
+    .cDashboardLayout .footer .template-footer {
+        padding-top: 50px;
+        padding-bottom: 30px;
+    }
+}
+
+@media (min-width: 670px) and (max-width: 767px) {
+    .header-top {
+        padding-top: 4px;
+        padding-bottom: 4px;
+    }
+
+    .profileMenuRegion {
+        margin: 18px 0;
+    }
+}
+
+@media (min-width: 670px) and (max-width: 1000px) {
+    .header-top {
+        margin: 0 auto;
+        padding-left: 16px;
+        padding-right: 16px;
+        width: 100%;
+    }
+}
+
+/* headerlinks */
+.cHeaderLinks {
+    display: block;
+    float: right;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    justify-content: flex-end;
+}
+
+a.nav-link {
+    color: #0b4892;
+    margin: 10px 19px 10px 0px;
+    text-decoration: none;
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: .01em;
+}
+
+.cHeaderLinks a:active,
+a.nav-link:hover {
+    color: #0767d5;
+}
+
+.nav-link i {
+    margin-right: 6px;
+}
+
+.notification-container {
+    border-left: 1px solid #DCDCDC;
+    padding: 10px 25px 10px 18px;
+}
+
+.notification-container i {
+    color: #1C614F;
+    font-size: 15px;
+    position: relative;
+}
+
+.notification-count {
+    background-color: #f6771f;
+    border: 1px solid white;
+    border-radius: 50%;
+    color: white;
+    display: inline-block;
+    font-size: 9px;
+    height: 12px;
+    padding: 1px;
+    position: absolute;
+    right: -5px;
+    text-align: center;
+    top: -5px;
+    width: 12px;
+}
+
+@media (min-width: 830px) {
+    .nav-links {
+        font-size: 15px;
+    }
+
+    a.nav-link {
+        margin: 10px 0px 10px 38px;
+    }
+
+    .nav-link i {
+        margin-right: 10px;
+    }
+}
+
+@media(max-width: 669px) {
+    .nav-links .nav-link {
+        display: none;
+    }
+
+    .notification-container {
+        border: none;
+    }
+
+    .nav-links>.notification-container {
+        display: none;
+    }
+
+    .cHeaderLinks {
+        float: none;
+        width: 100%;
+    }
+
+    .nav-links {
+        width: 100%;
+    }
+
+    .login-container {
+        width: 100%;
+    }
+}
+
+/* END Common Layout styles */
+
+
+/* START header & p styles */
+
+h1,
+p {
+    font-weight: normal;
+}
+
+h1 {
+    font-size: 1.625rem;
+    line-height: 50px;
+}
+
+h2 {
+    font-size: 1.4rem;
+}
+
+/* Yellow headers */
+
+.ShowTrendingCategories h2 {
+    color: #fcb731;
+}
+
+p {
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: #404040;
+}
+
+b {
+    font-weight: 600;
+}
+
+.cfsuite1Cf_SmartSearch h1 {
+    font-size: 1.8rem;
+    color: #ffffff;
+}
+
+.cfsuite1SmartSearch h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0b4892;
+}
+
+.cfsuite1ThankYou h1 {
+    display: inline-block;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.cfsuite1MyRecentRequests h2,
+.cfsuite1DetailComponent h2 {
+    font-weight: 700;
+}
+
+.cfsuite1DetailComponent h2 {
+    font-size: 1.375rem;
+}
+
+.cfsuite1PhoneNumbers h2 {
+    font-size: 1.5rem;
+    margin-bottom: .8rem;
+    font-weight: 700;
+}
+
+.cfsuite1CommunityMap h2 {
+    font-size: 1.125rem;
+    margin-bottom: 10px;
+}
+
+.cfsuite1MyRecentRequests h2 {
+    padding: 0px 0px 15px 0px;
+    font-size: 1.6rem;
+    color: #0b4892;
+    font-weight: 700;
+}
+
+.cfsuite1RecommendedActions h2 {
+    padding: 22px 25px 0px 25px;
+    font-size: 1.25rem;
+    position: relative;
+    border: none;
+    border-bottom: none;
+    font-weight: 700;
+    border: 1px solid #e5e5e5;
+    border-bottom: none;
+    color: #0b4892;
+}
+
+.cfsuite1LoginRegister h2 {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.cfsuite1QAProcess h2 {
+    font-size: 2rem;
+}
+
+.cfsuite1QAProcess .slds-page-header__title br {
+    display: none;
+}
+
+.cfsuite1ShowMoreTopics h2.reportit-header {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .cfsuite1QAProcess h2 {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .cfsuite1LoginRegister h2 {
+        margin-top: 5px;
+        margin-bottom: 20px;
+    }
+
+    .cfsuite1ShowMoreTopics h2.reportit-header,
+    .cfsuite1CaseSearchBox h2,
+    .cfsuite1RecentRequests h2 {
+        font-size: 1.8rem !important;
+    }
+
+}
+
+/* END h2 styles */
+
+/* START Button & link styles */
+
+.slds-button {
+    border-radius: 4px;
+    border: none;
+    font-size: 1.1rem;
+    max-width: 100%;
+    display: inline-block;
+    /*margin-top: 1.3em; */
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    letter-spacing: .01em;
+}
+
+.slds-button_brand {
+    border: none;
+    border-radius: 1.5rem;
+    padding: 0.5rem 1.4rem 0.5rem;
+    color: white;
+}
+
+.back:hover {
+    filter: brightness(85%);
+}
+
+.slds-button_brand:hover,
+.btn-brand_custom:hover {
+    background-color: #fcb731;
+    color: #0b4892 !important;
+}
+
+.slds-button_brand:hover svg {
+    fill: #0b4892 !important;
+}
+
+@media (max-width: 30em) {
+    .slds-button_brand {
+        width: 100%;
+    }
+}
+
+.btn-edit {
+    border-radius: 2px;
+    margin-right: 0px;
+    margin-top: 10px;
+}
+
+.btn-continue {
+    margin-top: 1.3em;
+    background-color: #0754b0;
+    font-size: 1.1rem;
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    font-weight: 700;
+    letter-spacing: .01em;
+}
+
+.btn-continue:hover {
+    background-color: #fcb731;
+    transition: 0.4s;
+}
+
+.btn-continue:hover svg {
+    fill: #0b4892 !important;
+}
+
+.btn-continue span,
+button#SubmitButton span {
+    font-weight: 600;
+}
+
+.cfsuite1CommunityMap .slds-button_brand {
+    padding: 0.8rem 1.4rem 0.65rem;
+}
+
+a {
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* END Button & link styles */
+
+/* START Tiles styles */
+
+.box-container {
+    height: 180px;
+}
+
+.box,
+.report-type-option-alt {
+    color: #0b4892;
+    display: inline-block;
+    font-size: 19.2px;
+    height: 180px;
+    padding: 30px 25px;
+    position: relative;
+    text-align: center;
+    width: 100%;
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: .01em;
+}
+
+.box a,
+.box a:hover,
+.box a:visited,
+.box a:focus,
+.report-type-option-alt a,
+.report-type-option-alt a:hover,
+.report-type-option-alt a:visited,
+.report-type-option-alt a:focus {
+    color: white;
+    overflow: hidden;
+}
+
+.box i {
+    --fa-primary-color: #0B4892;
+    --fa-secondary-color: #66a1ef;
+    --fa-secondary-opacity: 1;
+}
+
+.box:hover i {
+    --fa-primary-color: #fcb731;
+    --fa-secondary-color: #fcb731;
+    --fa-secondary-opacity: 1;
+    color: #fcb731;
+}
+
+.box-container {
+    margin-bottom: 1.5rem;
+}
+
+.box-container .box-title {
+    font-weight: 700;
+    position: relative;
+}
+
+.box-container .box-title .center {
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    width: 100%;
+}
+
+.box-container img.box-image {
+    height: 40px;
+    margin: 30px;
+}
+
+.box-container a:hover,
+.box-container a:focus {
+    text-decoration: none;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .box-container .box-title .title-text {
+        font-size: 17px;
+        line-height: 22px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .box-container,
+    .box,
+    .cfsuite1ShowMoreTopics .report-type-option-alt {
+        height: 120px;
+        text-align: left;
+    }
+
+    .box-container {
+        margin-bottom: 12px;
+    }
+
+    .box-container .box,
+    .cfsuite1ShowMoreTopics .report-type-option-alt .container-alt {
+        padding: 15px 20px;
+    }
+
+    .box-container .box-title {
+        display: block;
+        font-weight: normal;
+        vertical-align: middle;
+        margin-top: 0;
+        height: 100%;
+    }
+
+    .box-container .box-title .title-text {
+        padding-left: 100px;
+        display: block;
+    }
+}
+
+/* END Tiles styles */
+
+/* START Common Pop up Modal styles */
+
+.slds-modal__header {
+    justify-content: center;
+}
+
+.slds-modal__header h1 {
+    font-weight: 600;
+    font-size: 1.5em;
+
+}
+
+.slds-modal__content h2 {
+    font-size: 1.2em;
+    margin-bottom: 1em;
+    margin-top: 1em;
+    font-weight: 600;
+}
+
+.slds-modal__container .slds-button {
+    font-weight: 600;
+    width: 7.25rem;
+    font-size: .9rem;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    border-radius: 2px;
+}
+
+.slds-modal__container .slds-button_neutral {
+    background-color: #e3e3e3;
+    border: 1px solid #d9d9d9;
+    color: #292929;
+}
+
+.slds-modal__container .slds-button_neutral:hover,
+.slds-modal__container .slds-button_brand:hover {
+    font-weight: 600;
+}
+
+.slds-modal__container .slds-button_neutral:hover {
+    background-color: #cfcfcf;
+}
+
+.cfsuite1RequestPaymentPlan .slds-modal__header .slds-button__icon {
+    height: 1.5em;
+    width: 1.5em;
+}
+
+.slds-modal__container label {
+    color: #252525;
+    font-size: 1.05em;
+    font-weight: 600;
+    -webkit-font-smoothing: antialiased;
+    margin-bottom: 6px;
+}
+
+/* Small modal styles (Y/N modals) */
+.modal-sm .slds-modal__container {
+    text-align: center;
+}
+
+.modal-sm .slds-modal__content p {
+    font-weight: normal;
+    font-size: 1.2em;
+}
+
+.modal-sm .slds-modal__content {
+    padding: 0 10px 10px;
+}
+
+.modal-sm .slds-modal__footer {
+    padding-bottom: 2.5em;
+    border: none;
+    text-align: center;
+}
+
+.modal-sm .slds-modal__footer .slds-button {
+    margin-top: 0px;
+}
+
+/* END */
+
+/* Large modal styles */
+.modal-lg .slds-modal__content p {
+    font-size: 1.1em;
+    text-align: left;
+}
+
+/* Modal with large content responsive styles */
+@media (max-width: 480px) {
+    .slds-modal__content {
+        padding: 15px;
+    }
+
+    .slds-modal__content .panel {
+        padding: 8px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .slds-modal__container {
+        width: 73%;
+    }
+
+    .slds-modal__content .panel {
+        padding: 1rem;
+    }
+}
+
+/* END */
+
+/* END Pop up Modal styles */
+
+/* START Common back button and title styles */
+
+.page-title h1 {
+    margin: 4px auto 20px;
+    font-size: 1.4rem;
+}
+
+.page-title {
+    padding-top: 40px;
+    padding-bottom: 29px;
+}
+
+.back {
+    color: #fff;
+    font-weight: normal;
+    margin-right: 20px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: inline;
+    float: left;
+    margin-bottom: 40px;
+    border: none;
+    width: 56px;
+    height: 56px;
+}
+
+.page-title .back {
+    padding: 16px 23px;
+}
+
+.cfsuite1CommunityMap .slds-icon-text-default,
+.cfsuite1DetailComponent svg.slds-icon {
+    fill: #fff;
+}
+
+@media (max-width: 30em) {
+    .page-title {
+        padding-bottom: 12px;
+    }
+
+    .page-title .back {
+        margin-bottom: 30px;
+    }
+
+    .slds-page-header__title .back.button {
+        height: 40px !important;
+        width: 40px !important;
+    }
+
+    .cfsuite1QAProcess .slds-page-header__title h2 .question {
+        line-height: 30px;
+    }
+
+    .cfsuite1QAProcess.deflection-container div>hr {
+        margin-top: 20px !important;
+    }
+
+    .cfsuite1QAProcess .slds-page-header__title .question {
+        line-height: 30px;
+        margin-left: 24px;
+        padding-top: 7px;
+        margin-top: -26px;
+    }
+}
+
+@media (min-width: 30em) {
+    .back {
+        width: 70px;
+        height: 70px;
+        font-size: 1.6rem;
+    }
+
+    .page-title .back {
+        padding: 22px 28px;
+    }
+
+    .page-title h1 {
+        font-size: 1.7rem;
+        margin: 11px auto 20px;
+    }
+}
+
+/* END Common back button and title styles */
+
+/* START Focus styles */
+
+a:focus {
+    box-shadow: none;
+    outline: 2px solid #159D9D;
+    outline-offset: 3px;
+}
+
+.slds-input:focus,
+.slds-button:focus,
+button:focus,
+.slds-textarea:focus,
+.uiInput--input .input:focus {
+    outline: #159D9D 2px solid;
+    outline-offset: 2px;
+    box-shadow: none;
+}
+
+.forceCommunityChangePassword .uiInput--input .input:focus {
+    outline: none;
+    border: 1px solid blue;
+}
+
+.footer a:focus {
+    outline: 0;
+    box-shadow: none;
+    outline: 2px solid #ea932e;
+    outline-offset: 3px;
+    color: #fff !important;
+}
+
+.cfsuite1ShowMoreTopics span:focus,
+.cfsuite1ShowMoreTopics .report-type-container:focus {
+    outline: #fcb731 2px solid !important;
+    outline-offset: 2px;
+    box-shadow: none;
+    border: none;
+}
+
+.cfsuite1Welcome a:focus {
+    outline: white 4px solid !important;
+    outline-offset: 2px;
+    box-shadow: none;
+    border: none;
+}
+
+.cfsuite1CaseContactInfo .lightning-input:focus {
+    outline: #fcb731 2px solid;
+    outline-offset: 2px;
+    box-shadow: none;
+    border: none;
+}
+
+.slds-radio_faux:focus {
+    outline: #fcb731 2px solid;
+    outline-offset: 2px;
+    box-shadow: none;
+    border: none;
+}
+
+.cfsuite1RecentRequests .requests-container .slds-button:focus,
+.cfsuite1RecentRequests .requests-container button:focus {
+    background: none !important;
+}
+
+.vfcustom input:focus {
+    box-shadow: none;
+    outline: 2px solid #159D9D;
+    outline-offset: 3px;
+}
+
+/* END Focus styles */
+
+/* START Common Accessibility styles */
+
+/* sr styles */
+
+.cfsuite1RecentRequests .sr-only {
+    position: absolute !important;
+    clip: rect(1px, 1px, 1px, 1px);
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+/* END Common Accessibility styles */
+
+/* START LoginRegister styles */
+
+.cfsuite1LoginRegister .btn-login {
+    margin-bottom: 20px;
+}
+
+.cfsuite1LoginRegister .btn-login,
+.cfsuite1LoginRegister .btn-register {
+    padding-top: 7px;
+    padding-bottom: 7px;
+    width: 100% !important;
+}
+
+.cfsuite1LoginRegister h2 {
+    font-weight: bold;
+    margin-top: 0px;
+}
+
+.cfsuite1LoginRegister a.forgot-password {
+    font-size: 1rem;
+}
+
+.cfsuite1LoginRegister a.forgot-password:active,
+.cfsuite1LoginRegister a.forgot-password:visited {
+    color: #6a3325;
+}
+
+/* END LoginRegister styles */
+
+/* START ShowMoreTopics styles */
+
+.cfsuite1ShowMoreTopics .slds-button {
+    margin: 44px auto 20px;
+    padding: 12px 50px;
+    display: none;
+}
+
+.cfsuite1ShowMoreTopics .slds-button i {
+    font-size: 1rem;
+}
+
+.cfsuite1ShowMoreTopics .box-title {
+    margin-top: 35px;
+}
+
+.cfsuite1ShowMoreTopics .box-container:hover .report-type-option-alt {
+    display: flex;
+    top: -180px;
+}
+
+.cfsuite1ShowMoreTopics .content-alt {
+    font-size: 15.36px;
+    font-weight: normal;
+}
+
+.cfsuite1ShowMoreTopics .content-alt .alt-title {
+    font-size: 19.2px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    display: none;
+}
+
+.cfsuite1ShowMoreTopics .report-type-option-alt .content-alt {
+    font-size: 15.36px;
+    font-weight: 700;
+    text-align: left;
+    width: 100%;
+}
+
+.cfsuite1ShowMoreTopics .report-type-option-alt {
+    padding: 0;
+    display: none !important;
+}
+
+.cfsuite1ShowMoreTopics .report-type-option-alt .container-alt {
+    display: flex;
+    height: 100%;
+    padding: 30px 25px;
+    width: 100%;
+    background-color: transparent;
+}
+
+.cfsuite1ShowMoreTopics .box-icon {
+    position: relative;
+    vertical-align: text-bottom;
+}
+
+.cfsuite1ShowMoreTopics h2.reportit-header {
+    margin-top: 40px;
+    padding-bottom: 0px;
+}
+
+@media (max-width: 767px) {
+    .cfsuite1ShowMoreTopics .box-icon-container {
+        line-height: 120px;
+        position: absolute;
+    }
+
+    .cfsuite1ShowMoreTopics .box-container:hover .report-type-option-alt {
+        top: -125px;
+    }
+}
+
+@media (max-width: 767px) {
+    .box-title {
+        margin-top: 0 !important;
+    }
+
+    .cfsuite1ShowMoreTopics {
+        margin-top: 40px;
+    }
+}
+
+@media (min-width: 768px) {
+    .cfsuite1ShowMoreTopics {
+        margin-top: 90px;
+    }
+}
+
+@media (min-width: 980px) {
+    .cfsuite1ShowMoreTopics {
+        margin-top: 146px;
+    }
+}
+
+/* END ShowMoreTopics styles */
+
+/* START MyRecentRequests styles */
+
+.cfsuite1MyRecentRequests,
+.cMyRecentQuestions {
+    -webkit-font-smoothing: antialiased;
+}
+
+.cfsuite1MyRecentRequests .requests,
+.cMyRecentQuestions .requests {
+    padding: 15px 25px;
+    border: 1px solid #e5e5e5;
+}
+
+.cfsuite1MyRecentRequests .btn-add i,
+.cMyRecentQuestions .btn-add i {
+    margin-right: 10px;
+}
+
+.cfsuite1MyRecentRequests a,
+.cMyRecentQuestions a {
+    text-decoration: none !important;
+}
+
+.cfsuite1MyRecentRequests .slds-tabs_default__item:hover::after,
+.cMyRecentQuestions .slds-tabs_default__item:hover::after {
+    background-color: #198264;
+    height: 3px;
+}
+
+.cfsuite1MyRecentRequests .no-records .title,
+.cMyRecentQuestions .no-records .title {
+    font-size: 19px;
+    font-weight: 600;
+    margin-top: 25px;
+}
+
+.cfsuite1MyRecentRequests .no-records p,
+.cMyRecentQuestions .no-records p {
+    margin-bottom: 1em;
+    line-height: 1.7;
+}
+
+.cfsuite1MyRecentRequests .requests i,
+.cMyRecentQuestions .requests i {
+    font-size: 1.5em;
+    padding-top: 1.9em;
+    color: #6b6b6b;
+    padding-right: 5px;
+}
+
+.cfsuite1MyRecentRequests .tabset ul[role=tablist] a,
+.cMyRecentQuestions .tabset ul[role=tablist] a {
+    color: #595959;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.cfsuite1MyRecentRequests .tabset li.slds-is-active a,
+.cMyRecentQuestions .tabset li.slds-is-active a {
+    color: black;
+}
+
+.cfsuite1MyRecentRequests .request,
+.cMyRecentQuestions .request {
+    border-bottom: 1px solid #d7d6d6;
+    padding: 18px 0 24px 0px;
+}
+
+.cfsuite1MyRecentRequests .icon,
+.cMyRecentQuestions .icon {
+    background-color: #efefef;
+    display: inline-block;
+    height: 75px;
+    margin-right: 20px;
+    text-align: center;
+    width: 80px;
+    display: none;
+}
+
+.cfsuite1MyRecentRequests .icon i,
+.cMyRecentQuestions .icon i {
+    font-size: 32px;
+    color: #767676;
+    position: relative;
+    top: calc(50% - 16px);
+    vertical-align: middle;
+    padding-top: 0px;
+    padding-right: 0px;
+}
+
+.cfsuite1MyRecentRequests .address,
+.cfsuite1MyRecentRequests .category,
+.cMyRecentQuestions .category {
+    color: #000;
+}
+
+.cfsuite1MyRecentRequests .case,
+.cMyRecentQuestions .case {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-right: 20px;
+    vertical-align: middle;
+    display: block;
+}
+
+.cfsuite1MyRecentRequests .number,
+.cMyRecentQuestions .number {
+    margin-right: 10px;
+    text-decoration: underline;
+    color: #0b4892;
+}
+
+.cfsuite1MyRecentRequests .number:hover,
+.cMyRecentQuestions .number:hover {
+    text-decoration: none;
+}
+
+.cfsuite1MyRecentRequests .status,
+.cMyRecentQuestions .status {
+    border-radius: 1.5rem;
+    color: white;
+    font-size: .76em;
+    padding: 1px 7px;
+    font-weight: 700;
+    text-align: center;
+    display: inline-block;
+    position: relative;
+    top: -1px;
+    max-width: 148px;
+}
+
+.cfsuite1MyRecentRequests .status.pending,
+.cMyRecentQuestions .status.pending {
+    background-color: #0754b0;
+}
+
+.cfsuite1MyRecentRequests .status.inprogress,
+.cMyRecentQuestions .status.inprogress {
+    background-color: #fcb731;
+    color: #262626;
+}
+
+.cfsuite1MyRecentRequests .status.complete,
+.cMyRecentQuestions .status.complete {
+    background-color: #5ba252;
+}
+
+.cfsuite1MyRecentRequests .address,
+.cMyRecentQuestions .address {
+    font-size: 1rem;
+    padding-right: 20px;
+}
+
+.cfsuite1MyRecentRequests .category,
+.cMyRecentQuestions .category {
+    margin-top: 4px;
+}
+
+.cfsuite1MyRecentRequests .submitted,
+.cMyRecentQuestions .submitted {
+    color: #404040;
+    font-size: 14px;
+}
+
+.cfsuite1MyRecentRequests .actions.slds-grid,
+.cMyRecentQuestions .actions.slds-grid {
+    margin-top: 15px;
+}
+
+.cfsuite1MyRecentRequests .actions a,
+.cMyRecentQuestions .actions a,
+.cAllQuestions .button-wrapper a {
+    display: inline-block;
+    padding: 10px;
+    text-align: center;
+    width: 100%;
+    border-radius: 1.5rem;
+    padding-top: 8px;
+    padding-bottom: 6px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin-top: .6rem;
+    text-decoration: none;
+}
+
+.cfsuite1MyRecentRequests .actions a.view-all,
+.cMyRecentQuestions .actions a.view-all,
+.cAllQuestions .slds-button_neutral {
+    color: #0b4892;
+    background-color: #fff;
+    border: 1px solid #0b4892;
+}
+
+.cfsuite1MyRecentRequests .actions a.submit,
+.cMyRecentQuestions .actions a.submit {
+    background-color: #0754b0;
+    color: white;
+}
+
+.cfsuite1MyRecentRequests .actions a.submit:hover,
+.cfsuite1MyRecentRequests .actions a.view-all:hover,
+.cMyRecentQuestions .actions a.submit:hover,
+.cMyRecentQuestions .actions a.view-all:hover,
+.cAllQuestions .slds-button_neutral:hover {
+    color: #0b4892;
+    background-color: #fcb731;
+}
+
+.cfsuite1MyRecentRequests .details-cont,
+.cMyRecentQuestions .details-cont {
+    display: flex;
+}
+
+.cfsuite1MyRecentRequests .slds-tabs_default li:nth-child(3),
+.cMyRecentQuestions .slds-tabs_default li:nth-child(3) {
+    display: none;
+}
+
+@media (max-width: 30em) {
+
+    .cfsuite1RecentRequests .actions .slds-size_1-of-3:first-child,
+    .cMyRecentQuestions .actions .slds-size_1-of-3:first-child {
+        width: 100%;
+    }
+
+    .cfsuite1RecentRequests .actions .slds-size_1-of-3:nth-child(2),
+    .cfsuite1RecentRequests .actions .slds-size_1-of-3:nth-child(3),
+    .cMyRecentQuestions .actions .slds-size_1-of-3:nth-child(2),
+    .cMyRecentQuestions .actions .slds-size_1-of-3:nth-child(3) {
+        display: none;
+    }
+}
+
+@media (min-width: 500px) {
+
+    .cfsuite1MyRecentRequests .actions a,
+    .cfsuite1MyRecentRequests .btn-add,
+    .cMyRecentQuestions .actions a,
+    .cMyRecentQuestions .btn-add,
+    .cAllQuestions .button-wrapper .slds-button {
+        width: 200px;
+    }
+
+    .cAllQuestions .button-wrapper .slds-button_neutral {
+        margin-right: 1rem;
+    }
+}
+
+@media (max-width: 48em) {
+
+    .cfsuite1MyRecentRequests .status,
+    .cMyRecentQuestions .status {
+        margin-top: 6px;
+    }
+}
+
+/* END MyRecentRequests styles */
+
+
+/* START DetailComponent styles */
+
+.cfsuite1DetailComponent {
+    position: relative;
+    text-align: left;
+}
+
+.cfsuite1DetailComponent .details-title {
+    float: left;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.cfsuite1DetailComponent .details h2 {
+    color: #404040;
+    font-size: 1.1rem;
+    font-family: var(--lwc-fontFamily, Helvetica);
+    font-weight: normal;
+}
+
+.cfsuite1DetailComponent textarea {
+    height: 100px;
+}
+
+.cfsuite1DetailComponent .attachments {
+    margin-top: 8px;
+    width: 100%;
+}
+
+.cfsuite1DetailComponent .attachments-title {
+    margin-bottom: 30px;
+}
+
+.cfsuite1DetailComponent .attachments-text {
+    clear: both;
+    padding-top: 10px;
+    width: 100%;
+}
+
+.cfsuite1DetailComponent .contact-form-title {
+    font-size: 20px;
+    margin: 20px 0 10px;
+}
+
+.cfsuite1DetailComponent .contact-form-text {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+    color: #404040;
+}
+
+.cfsuite1DetailComponent .contact-form .slds-form-element__label {
+    font-size: 1rem;
+    color: #404040;
+}
+
+.cfsuite1DetailComponent .contact-form .slds-form-element__control {
+    margin: 10px 0;
+}
+
+.cfsuite1DetailComponent .contact-form .slds-form-element__control input {
+    font-size: 14px;
+    padding: 2px;
+    padding-left: 10px;
+}
+
+.cfsuite1DetailComponent .contact-form .slds-radio {
+    margin-right: 30px;
+}
+
+.cfsuite1DetailComponent .customRadioCls {
+    padding: 18px 0 18px;
+}
+
+.cfsuite1DetailComponent .customRadioCls .slds-form-element__control {
+    margin-top: 2px;
+}
+
+.cfsuite1DetailComponent .customRadioCls .slds-form-element__control .slds-radio {
+    display: inline-block !important;
+}
+
+.cfsuite1DetailComponent .customRadioCls .slds-form-element__legend {
+    font-weight: normal;
+}
+
+.cfsuite1DetailComponent .slds-icon_container,
+.cfsuite1DetailComponent .slds-icon__container {
+    vertical-align: text-bottom;
+}
+
+.cfsuite1DetailComponent button#SubmitButton svg.slds-icon {
+    margin-left: 0.5rem;
+    height: 1.1rem;
+    width: 1.25rem;
+}
+
+.cfsuite1DetailComponent#overlay {
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 2;
+}
+
+.cfsuite1DetailComponent .loader-container {
+    margin-left: -50px;
+    left: 50%;
+    position: fixed;
+    text-align: center;
+    top: 30%;
+    width: 100px;
+}
+
+.cfsuite1DetailComponent .loader-image {
+    width: 80px;
+}
+
+.cfsuite1DetailComponent .slds-textarea {
+    border: 1px solid #D4D4D4;
+}
+
+.cfsuite1DetailComponent .btn-deletefile {
+    background-color: #979696;
+    border-color: #979696;
+}
+
+.cfsuite1DetailComponent .btn-submit .slds-icon_container {
+    margin-left: 10px;
+}
+
+.cfsuite1DetailComponent .attachments .slds-file-selector__button {
+    margin: 0px;
+    padding: 0px;
+    position: relative;
+    left: -5px;
+}
+
+.cfsuite1DetailComponent .slds-pill {
+    border: none;
+    padding-left: 0px;
+    padding-top: 6px;
+    font-weight: 600;
+    margin-right: 1rem;
+}
+
+.cfsuite1DetailComponent .attachments span.slds-pill button {
+    margin-left: 6px;
+}
+
+.cfsuite1DetailComponent .slds-listbox_selection-group {
+    overflow: auto !important;
+    height: auto !important;
+    margin-top: 6px;
+}
+
+.cfsuite1DetailComponent .details label.slds-form-element__label {
+    display: none;
+}
+
+.cfsuite1DetailComponent .attachments button {
+    margin-top: 0px !important;
+}
+
+@media (max-width: 64em) {
+    .cfsuite1DetailComponent .details .slds-m-bottom_x-large {
+        margin-bottom: 0.4rem;
+    }
+}
+
+/* END DetailComponent styles */
+
+/* START LoginRegister styles */
+
+.cfsuite1LoginRegister .column1 {
+    padding: 40px 16px 40px 45px;
+}
+
+.cfsuite1LoginRegister .column2 {
+    padding: 40px 30px 40px 16px;
+}
+
+.cfsuite1LoginRegister ul {
+    list-style: disc inside;
+    margin-bottom: 25px;
+}
+
+.cfsuite1LoginRegister .description ul li {
+    line-height: 24px;
+    list-style-position: outside;
+    margin-left: 20px;
+}
+
+.cfsuite1LoginRegister input.slds-input {
+    border: none;
+    background-color: #f0f0f0;
+    color: #292929;
+    padding: 14px 0 14px 39px;
+    width: 100%;
+    margin-bottom: 8px;
+    border-radius: 0px;
+    line-height: normal;
+}
+
+.cfsuite1LoginRegister .slds-icon-text-default {
+    fill: #696969;
+}
+
+.cfsuite1LoginRegister ::placeholder {
+    color: #696969 !important;
+}
+
+.cfsuite1LoginRegister .login-input .slds-icon_container {
+    color: #B0B0B0;
+    left: 15px;
+    position: absolute;
+    top: 15px;
+    z-index: 2;
+}
+
+.cfsuite1LoginRegister .login-input label.slds-form-element__label {
+    display: none;
+}
+
+.cfsuite1LoginRegister .btn-login,
+.cfsuite1LoginRegister .btn-fb,
+.cfsuite1LoginRegister .btn-google {
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    width: 100%;
+}
+
+.cfsuite1LoginRegister .btn-fb>img {
+    height: 50px;
+}
+
+.cfsuite1LoginRegister .btn-fb {
+    background-color: #3B5997;
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.cfsuite1LoginRegister .btn-google>img {
+    height: 40px;
+    padding: 5px 10px;
+}
+
+.cfsuite1LoginRegister .btn-google {
+    background-color: #DB3C36;
+    font-size: 18px;
+    margin-bottom: 20px;
+    padding: 5px 0;
+    text-align: left;
+}
+
+.cfsuite1LoginRegister .btn-login {
+    margin-bottom: 20px;
+}
+
+.cfsuite1LoginRegister .forgot-container {
+    text-align: center;
+}
+
+.cfsuite1LoginRegister .login-input .input {
+    color: #4c4c4c;
+}
+
+[kx-scope=button-brand]:hover:before {
+    display: none;
+}
+
+@media (max-width: 1200px) {
+    .cfsuite1LoginRegister .column1 {
+        padding: 20px 10px 20px 30px;
+    }
+
+    .cfsuite1LoginRegister .column2 {
+        padding: 20px 20px 20px 10px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .cfsuite1LoginRegister .column1,
+    .cfsuite1LoginRegister .column2 {
+        padding: 10px;
+    }
+}
+
+/* END LoginRegister styles */
+
+
+/* START Breadcrumbs styles */
+
+.cfsuite1Breadcrumbs .links a {
+    font-size: 1rem;
+    text-underline-offset: 4px;
+}
+
+.cfsuite1Breadcrumbs .links li:last-of-type a {
+    text-decoration: none;
+}
+
+.cfsuite1Breadcrumbs {
+    position: relative;
+    padding-top: 25px;
+}
+
+.cfsuite1Breadcrumbs .links li {
+    display: inline-block;
+}
+
+.cfsuite1Breadcrumbs .links a>i {
+    margin: 0 10px;
+    vertical-align: middle;
+}
+
+@media(max-width: 30em) {
+    .cfsuite1Breadcrumbs {
+        display: none;
+    }
+}
+
+/* END Breadcrumbs styles */
+
+/* START StepsPath styles */
+
+.cfsuite1StepsPath a {
+    color: var(--lwc-colorTextDefault);
+}
+
+/* END StepsPath styles */
+
+
+/* START RecentRequests styles */
+
+.cfsuite1RecentRequests.recent-cases {
+    background-color: #0b4892;
+    background-image: url(/resource/CustomMapBg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    padding-top: 2rem;
+}
+
+@media (max-width:48em) {
+    .cfsuite1RecentRequests.recent-cases {
+        padding: 16px;
+    }
+
+    .cfsuite1RecentRequests .summary .slds-col {
+        padding: 0px 2px;
+    }
+}
+
+.cfsuite1RecentRequests .summary {
+    background-color: #fff;
+    margin-top: 3rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.cfsuite1RecentRequests h2 {
+    font-size: 2.5rem;
+    color: #fff;
+    text-align: left;
+}
+
+.cfsuite1RecentRequests .subtitle {
+    display: none;
+}
+
+.cfsuite1RecentRequests hr {
+    display: none;
+}
+
+.cfsuite1RecentRequests .slds-input-has-icon_right .slds-input {
+    min-height: 41px;
+}
+
+.cfsuite1RecentRequests .slds-input-has-icon_right .slds-input::placeholder {
+    color: #004b92;
+    font-size: 1rem;
+}
+
+.cfsuite1RecentRequests .filter-reset {
+    position: absolute;
+    display: inline-block;
+    margin-top: -25px;
+    margin-left: -45px;
+}
+
+.cfsuite1RecentRequests .uiInput--select.select:not([multiple]) {
+    height: 41px;
+    color: #0b4892;
+    font-size: 1rem;
+}
+
+.cfsuite1RecentRequests .pending-count,
+.cfsuite1RecentRequests .progress-count,
+.cfsuite1RecentRequests .completed-count {
+    font-size: 60px;
+    font-weight: bold;
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+.cfsuite1RecentRequests .pending-label,
+.cfsuite1RecentRequests .progress-label,
+.cfsuite1RecentRequests .completed-label {
+    text-transform: none;
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: .01em;
+    color: #000;
+}
+
+.cfsuite1RecentRequests .pending-count {
+    color: #0754b0;
+}
+
+.cfsuite1RecentRequests .progress-count {
+    color: #fcb731;
+}
+
+.cfsuite1RecentRequests .completed-count {
+    color: #5ba252;
+}
+
+.cfsuite1RecentRequests .actions {
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.cfsuite1RecentRequests .actions button {
+    font-size: 1rem;
+    margin-right: .625rem;
+    width: auto;
+    margin-top: 6px;
+    font-weight: normal;
+}
+
+.cfsuite1RecentRequests .actions button.slds-button_icon {
+    font-size: 10px;
+    margin-right: 10px;
+    margin-top: 0px;
+    width: 10px;
+    color: grey;
+    padding-top: 0px;
+}
+
+.cfsuite1RecentRequests .actions .slds-input {
+    height: 41px;
+}
+
+.cfsuite1RecentRequests .actions .slds-input:placeholder-shown,
+.cfsuite1RecentRequests .actions .slds-input:placeholder {
+    color: #0b4892;
+}
+
+.cfsuite1RecentRequests .slds-button span {
+    color: #0b4892;
+}
+
+.cfsuite1RecentRequests .slds-button.active span {
+    border: thin solid #0b4892;
+    font-weight: normal;
+    padding: 8px 14px;
+    border-radius: 1.5rem;
+}
+
+.cfsuite1RecentRequests .requests-container {
+    display: block;
+    background-color: #fff;
+    padding-top: 0.7rem;
+}
+
+.cfsuite1RecentRequests .recent-requests-list {
+    background-color: #f1f1f1;
+    color: var(--lwc-colorTextDefault);
+    overflow-y: auto;
+    width: 100%;
+}
+
+.cfsuite1RecentRequests .recent-requests-list thead>tr {
+    display: block;
+}
+
+.cfsuite1RecentRequests .recent-requests-list tbody {
+    display: block;
+    height: 435px;
+    overflow-x: auto;
+    width: 100%;
+}
+
+.cfsuite1RecentRequests .recent-requests-list .slds-table {
+    border-top: none;
+    background-color: #fff;
+    color: var(--lwc-colorTextDefault);
+}
+
+.cfsuite1RecentRequests .recent-requests-list .slds-table thead th {
+    background-color: unset;
+}
+
+.cfsuite1RecentRequests .recent-requests-list .slds-table tbody tr:hover {
+    background-color: rgba(21, 107, 79, 0.05);
+}
+
+.cfsuite1RecentRequests .recent-requests-list .slds-table tr:hover td {
+    box-shadow: none !important;
+    background-color: transparent !important;
+}
+
+/* hide header action icon that causes JS errors */
+
+.cfsuite1RecentRequests .recent-requests-list .slds-th__action-button {
+    display: none;
+}
+
+.cfsuite1RecentRequests .recent-requests-list thead tr th>span {
+    border-bottom: thin solid black;
+    font-weight: bold;
+    text-transform: none;
+}
+
+.cfsuite1RecentRequests .recent-requests-list tbody tr td {
+    padding-top: 14px;
+}
+
+.cfsuite1RecentRequests .recent-requests-list tbody tr:last-of-type {
+    border-bottom: 1px solid black;
+    padding-bottom: 14px;
+}
+
+.cfsuite1RecentRequests select.category_select {
+    float: right;
+}
+
+.cfsuite1RecentRequests .recent-requests-list td>span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: inline-block;
+}
+
+.cfsuite1RecentRequests .recent-requests-list td,
+.cfsuite1RecentRequests .recent-requests-list th {
+    display: inline-block;
+    vertical-align: top;
+    white-space: normal;
+}
+
+.cfsuite1RecentRequests .recent-requests-list .slds-table {
+    width: 100%;
+}
+
+.cfsuite1RecentRequests .recent-requests-list .slds-table thead tr {
+    width: 98%;
+    /* scrollbar messes up width*/
+}
+
+.cfsuite1RecentRequests .recent-requests-list .slds-table tr {
+    display: block;
+    width: 100%;
+}
+
+.cfsuite1RecentRequests .recent-requests-list th:nth-of-type(1),
+.cfsuite1RecentRequests .recent-requests-list td:nth-of-type(1) {
+    width: 12%;
+}
+
+.cfsuite1RecentRequests .recent-requests-list th:nth-of-type(2),
+.cfsuite1RecentRequests .recent-requests-list td:nth-of-type(2) {
+    width: 14%;
+}
+
+.cfsuite1RecentRequests .recent-requests-list th:nth-of-type(3),
+.cfsuite1RecentRequests .recent-requests-list td:nth-of-type(3) {
+    width: 12%;
+}
+
+.cfsuite1RecentRequests .recent-requests-list th:nth-of-type(4),
+.cfsuite1RecentRequests .recent-requests-list td:nth-of-type(4) {
+    width: 22%;
+}
+
+.cfsuite1RecentRequests .recent-requests-list th:nth-of-type(5),
+.cfsuite1RecentRequests .recent-requests-list td:nth-of-type(5) {
+    width: 40%;
+}
+
+.cfsuite1RecentRequests td>span {
+    display: inline-block;
+}
+
+
+@media (max-width: 980px) {
+    .cfsuite1RecentRequests .map-content {
+        width: 100%;
+    }
+
+    .cfsuite1RecentRequests .recent-requests-list .slds-table {
+        width: 840px;
+    }
+}
+
+@media (max-width: 767px) {
+    .cfsuite1RecentRequests .map-content {
+        padding-top: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cfsuite1RecentRequests .recent-requests-list .slds-table {
+        font-size: 0.8125rem;
+    }
+
+    .cfsuite1RecentRequests .pending-count,
+    .cfsuite1RecentRequests .progress-count,
+    .cfsuite1RecentRequests .completed-count {
+        font-size: 2.5rem;
+    }
+
+    .cfsuite1RecentRequests .pending-label,
+    .cfsuite1RecentRequests .progress-label,
+    .cfsuite1RecentRequests .completed-label {
+        font-size: 0.8125rem;
+    }
+
+    .cfsuite1RecentRequests .summary {
+        text-align: center;
+    }
+
+    .cfsuite1RecentRequests .subtitle .subtitle-line {
+        display: block;
+    }
+}
+
+/* END RecentRequests styles */
+
+/* START QAProcess styles */
+
+.cfsuite1QAProcess {
+    align-content: center;
+}
+
+.cfsuite1QAProcess.mainBlock {
+    padding-bottom: 1.6rem;
+    padding-left: 0%;
+}
+
+.cfsuite1QAProcess.buttonspan .responseBlock {
+    padding: 20px 30px;
+    line-height: 40px;
+    margin-top: 0px;
+    margin-bottom: 3px;
+    overflow: auto;
+    font-size: 1.25rem;
+    cursor: pointer;
+    background-color: #f0f0f0;
+    width: 100%;
+    border: none;
+    text-align: left;
+    -webkit-font-smoothing: antialiased;
+}
+
+.cfsuite1QAProcess.buttonspan .responseBlock:hover {
+    color: white;
+}
+
+.cfsuite1QAProcess .back-container {
+    position: absolute;
+}
+
+.cfsuite1QAProcess .question {
+    line-height: 43.2px;
+    margin-left: 70px;
+    min-height: 70px;
+    padding-left: 30px;
+    padding-top: 14px;
+}
+
+.cfsuite1QAProcess.login-modal .slds-modal__container {
+    width: 97%;
+    margin: 0 auto;
+    max-width: 44rem;
+}
+
+.cfsuite1QAProcess.login-modal .slds-modal__header {
+    background-color: #ffffff;
+    padding: 10px;
+    height: 90px;
+}
+
+.cfsuite1QAProcess.login-modal .slds-modal__header .logo-container {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 95%;
+    margin-top: 5px;
+}
+
+.cfsuite1QAProcess.login-modal .slds-modal__header .btn-close {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    width: auto;
+}
+
+.cfsuite1QAProcess.login-modal .slds-modal__content {
+    z-index: -1;
+}
+
+.cfsuite1QAProcess.login-modal .slds-modal__footer {
+    padding: 0;
+}
+
+.cfsuite1QAProcess .slds-button {
+    margin-top: 0px;
+}
+
+.cfsuite1QAProcess .slds-modal__footer .slds-button {
+    background-color: #3e3e3e;
+    border-radius: 0;
+    color: white;
+    display: inline-block;
+    font-size: 18px;
+    padding: 12px 0 14px;
+    text-align: center;
+    width: 100%;
+    border: none;
+}
+
+@media (max-width: 64em) {
+    .cfsuite1QAProcess.mainBlock {
+        padding-bottom: 14px;
+    }
+}
+
+@media (max-width: 48em) {
+    .cfsuite1QAProcess.responseBlock {
+        font-size: 16px;
+        line-height: 32px;
+    }
+
+    .cfsuite1QAProcess.login-modal .slds-modal__content {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 30em) {
+    .cfsuite1QAProcess.deflection-container div>hr {
+        margin-top: 20px !important;
+    }
+
+    .cfsuite1QAProcess.login-modal .slds-modal__header {
+        height: 84px;
+    }
+}
+
+/* END QAProcess styles */
+
+/* START Welcome styles */
+
+.cWelcomeNew h1 {
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    font-size: 2.7rem;
+    font-weight: normal;
+    letter-spacing: .01em;
+    text-align: left;
+    margin-top: 14rem;
+    line-height: 3.5rem;
+}
+
+.cWelcomeNew h1 b {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.cWelcomeNew {
+    color: white;
+    padding: 0px 0 34px;
+    margin-top: -63px;
+}
+
+.cWelcomeNew .sec1 {
+    background-image: url(/resource/1688227926000/CustomHomeBannerNew);
+    background-position: top left;
+    background-size: cover;
+    height: 419px;
+}
+
+.cWelcomeNew .sec2 {
+    background-color: #0b4892;
+}
+
+.cWelcomeNew .sec2-top {
+    background-image: url(/resource/1688226240000/CustomWelcomeTop);
+    background-position: top;
+    background-size: cover;
+}
+
+.cfsuite1Welcome {
+    background-image: url(/resource/CustomHomeBanner);
+    background-position: top;
+    background-size: cover;
+    color: white;
+    margin-bottom: 4rem;
+    padding: 65px 0 30px;
+    margin-top: -63px;
+}
+
+.cfsuite1Welcome .slds-medium-size_2-of-3,
+.cWelcomeNew .slds-medium-size_2-of-3 {
+    padding-left: 6rem;
+    position: relative;
+    top: 18px;
+}
+
+.cfsuite1Welcome .navbar-line,
+.cWelcomeNew .navbar-line {
+    display: none;
+}
+
+.cfsuite1Welcome h1 {
+    font-size: 3rem;
+    margin-top: 12rem;
+    font-weight: normal;
+    letter-spacing: .02em;
+    line-height: 3.5rem;
+}
+
+.cfsuite1Welcome h1 strong,
+.cWelcomeNew h1 strong {
+    font-weight: 700;
+}
+
+.cfsuite1Welcome .box,
+.cWelcomeNew .box {
+    color: #fff;
+    padding: 30px 20px;
+}
+
+.cfsuite1Welcome .box-title,
+.cWelcomeNew .box-title {
+    margin-top: 18px;
+}
+
+.cfsuite1Welcome .box-icon-container,
+.cWelcomeNew .box-icon-container {
+    font-size: 3em;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .cfsuite1Welcome h1,
+    .cWelcomeNew h1 {
+        line-height: 40px;
+        padding-left: 16px;
+    }
+
+    .cfsuite1Welcome h1 strong,
+    .cWelcomeNew h1 strong {
+        font-size: .73em;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .cfsuite1Welcome .box-icon-container,
+    .cWelcomeNew .box-icon-container {
+        line-height: 92px;
+        position: absolute;
+        width: 70px;
+    }
+
+    .cfsuite1Welcome .container,
+    .cWelcomeNew .container {
+        margin: -20px auto 0px;
+    }
+
+    .cfsuite1Welcome .message,
+    .cWelcomeNew .message {
+        margin-top: 0px;
+        margin-bottom: .5em;
+        padding-left: .5em;
+        font-size: 36px;
+        line-height: 44px;
+    }
+
+    .cfsuite1Welcome .box-container,
+    .cWelcomeNew .box-container {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+}
+
+@media (max-width: 30em) {
+    .cWelcomeNew {
+        margin-top: -7px;
+    }
+
+    .cWelcomeNew .sec1 {
+        background-image: url(/resource/1688227926000/CustomHomeBannerNew);
+        background-position: top right;
+        background-size: cover;
+        height: 379px;
+    }
+
+    .cWelcomeNew .sec2 {
+        position: relative;
+        top: -1px;
+        padding-top: 2rem;
+    }
+
+    .cWelcomeNew h1 {
+        font-size: 2.3rem;
+        margin-top: 9rem;
+        line-height: 2.8rem;
+        text-shadow: 2px 4px 47px #000;
+    }
+}
+
+/* END Welcome styles */
+
+
+/* START ThankYou styles */
+
+.cfsuite1ThankYou {
+    text-align: left;
+    padding-top: 2%;
+    font-size: 1.05rem;
+}
+
+.cfsuite1ThankYou .successIcon {
+    position: relative;
+    top: -6px;
+    margin-right: 4px;
+}
+
+.cfsuite1ThankYou .confirmation .successIcon svg {
+    color: white;
+}
+
+.cfsuite1ThankYou .thankyou-title {
+    margin-bottom: 20px;
+}
+
+.cfsuite1ThankYou .confirmation .slds-header {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-family: 'Dax';
+}
+
+.cfsuite1ThankYou .confirmation-content {
+    text-align: left !important;
+    border: 1px solid #e5e5e5;
+    padding: 20px;
+    margin-top: 1rem;
+    margin-right: 1rem;
+}
+
+.cfsuite1ThankYou .confirmation-content .summary-line:not(:last-of-type) {
+    margin-bottom: 10px;
+}
+
+.cfsuite1ThankYou .return-button {
+    margin-top: 1.5rem;
+}
+
+.cfsuite1ThankYou br {
+    display: none;
+}
+
+/* END ThankYou styles */
+
+
+/* START CaseSearchBox styles */
+
+.cfsuite1CaseSearchBox {
+    margin-bottom: 2rem;
+}
+
+.cfsuite1CaseSearchBox .container {
+    width: 100%;
+    padding-bottom: 40px;
+}
+
+.cfsuite1CaseSearchBox h2 {
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: 700;
+    color: #0b4892;
+    font-size: 1.8rem;
+}
+
+.cfsuite1CaseSearchBox .slds-button {
+    font-size: 1rem;
+    height: 50px;
+    width: 100%;
+    margin-top: 0px;
+    border-radius: 0px;
+}
+
+.cfsuite1CaseSearchBox .uiInput--input.input {
+    background-color: #eeeced;
+    border-radius: 0px;
+}
+
+@media (min-width: 768px) {
+    .cfsuite1CaseSearchBox .container {
+        width: 50%;
+    }
+}
+
+/* END CaseSearchBox styles */
+
+
+/* START Cf_SmartSearch styles */
+
+
+.cfsuite1Cf_SmartSearch .uiInput--input.input {
+    background-color: white;
+    border-radius: 0.375rem;
+}
+
+.search-title {
+    padding: 4.4rem 0 0;
+    text-align: left;
+}
+
+@media (max-width: 768px) {
+    .cfsuite1Cf_SmartSearch .container {
+        width: 100%;
+    }
+}
+
+@media (min-width: 48em) and (max-width: 64em) {
+    .cfsuite1Cf_SmartSearch .community-container {
+        width: 360px;
+    }
+}
+
+
+/* END Cf_SmartSearch styles */
+
+/* START RecentCasesMap styles */
+
+.cfsuite1RecentCasesMap {
+    height: 550px;
+    margin-top: 10px;
+}
+
+.cfsuite1RecentCasesMap>iframe {
+    border: none;
+    height: 100%;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .cfsuite1RecentCasesMap {
+        height: 400px;
+        width: 100%;
+    }
+}
+
+/* END RecentCasesMap styles */
+
+/* START Dashboard styles */
+
+
+.cfsuite1Dashboard .recent-requests {
+    width: 100%;
+}
+
+/* END Dashboard styles */
+
+/* START Common Progress Bar styles */
+
+.cfsuite1ProgressIndicator,
+.cfsuite1NavigationProcess {
+    margin-bottom: 30px;
+}
+
+.steps-wrapper {
+    width: 100%;
+}
+
+.steps-container {
+    width: 100%;
+}
+
+.steps-container .step {
+    display: inline-block;
+    font-size: 0.875rem;
+    font-weight: bold;
+    line-height: 1.1em;
+    text-align: center;
+    vertical-align: top;
+    width: 25%;
+}
+
+.steps-container .step-number {
+    color: #A5A5A5;
+}
+
+.steps-container .step-label {
+    color: #0b4892;
+    font-weight: 600;
+}
+
+.steps-container .step-label.inactive {
+    color: #757575;
+    font-weight: 600;
+}
+
+.steps-container .line-wrapper .line-left.inactive,
+.steps-container .line-wrapper .line-right.inactive {
+    border-bottom: 3px solid #e1e1e1 !important;
+}
+
+.steps-container .line-wrapper {
+    min-height: 1.75rem;
+    position: relative;
+}
+
+.steps-container .line-wrapper .line-left,
+.steps-container .line-wrapper .line-right {
+    border-bottom-width: 3px;
+    border-bottom-style: solid;
+    position: absolute;
+    right: 0;
+    width: 50%;
+}
+
+.steps-container .line-wrapper .line-left {
+    left: 0;
+}
+
+.steps-container .line-wrapper .line-right {
+    right: 0;
+}
+
+.steps-container .line-wrapper .step-bullet {
+    background: white;
+    font-size: 1.375rem;
+    position: relative;
+    top: -9px;
+    z-index: 1;
+}
+
+.steps-container .line-wrapper .step-bullet.inactive {
+    color: #e1e1e1 !important;
+}
+
+.steps-container span.circled {
+    background: transparent;
+    border: 4px solid;
+    border-radius: 50%;
+    display: inline-block;
+    height: 38px;
+    margin-top: -10px;
+    padding: 6px;
+    vertical-align: middle;
+    text-align: center;
+    width: 38px;
+}
+
+.steps-container .circled .step1,
+.steps-container .circled .step3 {
+    font-size: 1.0625rem;
+}
+
+/* fix blank dots in icon */
+
+.steps-container .step-bullet i {
+    margin-left: -1px;
+    margin-right: -1px;
+}
+
+.steps-container .step:last-of-type .line-left,
+.steps-container .step:first-of-type .line-right {
+    width: 100%;
+}
+
+.steps-container .step {
+    width: 33%;
+}
+
+.steps-container .step:first-of-type {
+    text-align: left;
+    width: 16%;
+}
+
+.steps-container .step:last-of-type {
+    text-align: right;
+    width: 16%;
+}
+
+@media (max-width: 480px) {
+
+    .cfsuite1ProgressIndicator,
+    .cfsuite1NavigationProcess {
+        padding-top: 20px;
+        margin-bottom: 1rem;
+    }
+}
+
+/* END Common Progress Bar styles */
+
+/* START NavigationProcess  styles */
+
+.cfsuite1NavigationProcess {
+    padding-top: 1.2rem;
+}
+
+.cfsuite1NavigationProcess i.icon-larger {
+    font-size: 36px;
+    margin-top: -10px;
+}
+
+@media (min-width: 40em) {
+    .cfsuite1NavigationProcess {
+        padding-top: 2.8rem;
+    }
+}
+
+/* END NavigationProcess  styles */
+
+/* START ProgressIndicator styles */
+
+.cfsuite1ProgressIndicator {
+    padding-top: .8rem;
+}
+
+.cfsuite1ProgressIndicator .steps-wrapper {
+    width: 100%;
+}
+
+.cfsuite1ProgressIndicator .steps-container {
+    text-align: center;
+}
+
+.cfsuite1ProgressIndicator .fa-check-circle {
+    font-size: 1.4rem;
+}
+
+/* END ProgressIndicator styles */
+
+/* START Cf_SmartSearch styles */
+
+.cfsuite1Cf_SmartSearch .community-container {
+    position: relative;
+}
+
+.cfsuite1Cf_SmartSearch .transparent-background {
+    background-color: #000;
+    height: 100%;
+    opacity: .6;
+    position: absolute;
+    width: 100%;
+    z-index: -1;
+    margin-top: 1em;
+    display: none;
+}
+
+
+/* END Cf_SmartSearch styles */
+
+/* START RecommendedActions styles */
+
+.cfsuite1RecommendedActions {
+    margin-bottom: 20px;
+}
+
+.cfsuite1RecommendedActions h2>i {
+    color: #fff;
+    margin-right: 15px;
+    display: none;
+}
+
+.cfsuite1RecommendedActions .widget-content {
+    padding: 20px 26px;
+    border: 1px solid #e5e5e5;
+    border-top: none;
+}
+
+.cfsuite1RecommendedActions .action {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px
+}
+
+.cfsuite1RecommendedActions .action a {
+    flex-grow: 1000;
+    font-size: 1.05rem;
+    padding-left: 6px;
+}
+
+.cfsuite1RecommendedActions .action .delete {
+    color: #333;
+    margin-right: 12px;
+    flex-grow: 1;
+    margin-top: 3px;
+    padding-left: 0px;
+}
+
+.cfsuite1RecommendedActions .action i {
+    font-size: 7px;
+    position: relative;
+    top: -3px;
+    color: #424242;
+}
+
+
+
+/* END RecommendedActions styles */
+
+/* Logged in home page Newsletter section start */
+
+
+.newsletter-card {
+    border: 1px solid #ddd;
+    padding: 1.25rem;
+}
+
+.newsletter-card h2 {
+    font-family: var(--lwc-fontFamily, Helvetica);
+    font-size: 1.25rem;
+    color: #404040;
+    font-weight: bold;
+}
+
+.newsletter-details h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+
+.newsletter-details .newsletter-item {
+    border-bottom: 1px solid #E5E5E5
+}
+
+.newsletter-details h2 {
+    font-size: max(2rem, min(calc(1rem + 1.7857142857142856vw), 3rem));
+    line-height: 1.125;
+    margin-bottom: 2rem;
+    color: #0b4892;
+}
+
+.newsletter-details h3 {
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+}
+
+.newsletter-details .newsletter-item h4 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #0b4892;
+}
+
+.subscription-on {
+    color: #0B4892;
+}
+
+.newsletter-details .slds-checkbox_toggle [type=checkbox]:checked+.slds-checkbox_faux_container .slds-checkbox_on,
+.newsletter-details .slds-checkbox_toggle [type=checkbox]+.slds-checkbox_faux_container .slds-checkbox_off {
+    display: none;
+}
+
+/* Logged in home page Newsletter section start */
+
+/* START RequestWizard  styles */
+
+.cfsuite1RequestWizard {
+    text-align: left;
+}
+
+@media (min-width: 60em) {
+    .cfsuite1RequestWizard {
+        min-height: 28rem;
+    }
+}
+
+.cfsuite1RequestWizard .commMapBlock {
+    height: 100px;
+}
+
+.cfsuite1RequestWizard .wizard-sidebar {
+    padding-left: 2%;
+    padding-top: 2.1em;
+}
+
+.wizard-sidebar img {
+    max-width: 320px;
+}
+
+.cfsuite1RequestWizard .phones-container {
+    margin-bottom: 30px;
+}
+
+@media (max-width: 1023px) {
+    .cfsuite1RequestWizard .wizard-sidebar {
+        padding-left: 0px;
+        padding-top: 0px;
+    }
+
+    .cfsuite1RequestWizard .phones-container {
+        margin-bottom: 15px;
+    }
+
+    .cfsuite1RequestWizard .phones-container {
+        display: block;
+        padding-top: 18px;
+    }
+
+    .cfsuite1RequestWizard .phone-numbers {
+        padding: 0px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cfsuite1RequestWizard .navstep-container {
+        padding-bottom: 24px;
+    }
+
+    .cfsuite1RequestWizard .knowledge-articles {
+        margin-top: 15px;
+    }
+}
+
+/* END RequestWizard  styles */
+
+/* START StepsPath  styles */
+
+.cfsuite1StepsPath {
+    font-size: .88rem;
+    padding-bottom: 1rem;
+}
+
+.cfsuite1StepsPath .cont {
+    width: 100%;
+}
+
+.cfsuite1StepsPath .cont .slds-col:first-child {
+    font-weight: 600;
+}
+
+.cfsuite1StepsPath .slds-breadcrumb__item {
+    display: inline-block;
+}
+
+@media (min-width: 30em) {
+    .cfsuite1StepsPath {
+        padding-bottom: 2rem;
+    }
+}
+
+/* END StepsPath  styles */
+
+/* START CommunityMap styles */
+
+.cfsuite1CommunityMap {
+    height: 100%;
+    position: relative;
+}
+
+.cfsuite1CommunityMap .case-map-container {
+    margin-top: 20px;
+}
+
+.cfsuite1CommunityMap .case-map-container iframe {
+    border: none;
+    min-height: 415px;
+    width: 100%;
+}
+
+.cfsuite1CommunityMap .slds-icon_container,
+.cfsuite1CommunityMap .slds-icon__container {
+    vertical-align: text-bottom;
+}
+
+.cfsuite1CommunityMap .continueButtonIcon svg {
+    fill: white;
+    height: 20px;
+    width: 20px;
+    position: relative;
+    top: 1px;
+}
+
+.cfsuite1CommunityMap .duplicate-warning,
+.cfsuite1CommunityMap .oustide-warning {
+    background-color: #F6F6F6;
+    margin-top: 20px;
+}
+
+.cfsuite1CommunityMap .duplicate-warning .warning-icon,
+.cfsuite1CommunityMap .oustide-warning .warning-icon {
+    background-color: #c23934;
+    color: white;
+    font-size: 20px;
+    line-height: 60px;
+    text-align: center;
+    width: 60px;
+}
+
+.cfsuite1CommunityMap .oustide-warning .warning-icon {
+    background-color: #d93c35;
+}
+
+.cfsuite1CommunityMap .warning-message img {
+    position: absolute;
+}
+
+.cfsuite1CommunityMap .duplicate-message,
+.cfsuite1CommunityMap .outside-message {
+    font-size: 14px;
+}
+
+.cfsuite1CommunityMap .duplicate-message {
+    padding-left: 26px;
+}
+
+.cfsuite1CommunityMap .duplicate-warning .warning-icon i,
+.cfsuite1CommunityMap .oustide-warning .warning-icon i {
+    display: block;
+    position: relative;
+    top: calc(50% - 10px);
+}
+
+.cfsuite1CommunityMap .duplicate-warning .warning-message,
+.cfsuite1CommunityMap .oustide-warning .warning-message {
+    border-right: 4px solid #c23934;
+    padding: 10px 10px 10px 16px;
+    width: 100%;
+}
+
+.cfsuite1CommunityMap .oustide-warning .warning-message {
+    border-right: 4px solid #d93c35;
+}
+
+.cfsuite1CommunityMap .duplicate-warning .warning-title {
+    color: #c23934;
+    font-weight: 700;
+}
+
+.cfsuite1CommunityMap .duplicate-warning img.pin {
+    margin-right: 10px;
+    width: 16px;
+}
+
+.cfsuite1CommunityMap .location-missing {
+    color: #B2091C;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.cfsuite1CommunityMap .slds-m-bottom_large br {
+    display: none;
+}
+
+.cfsuite1CommunityMap iframe {
+    overflow: hidden;
+}
+
+.cfsuite1CommunityMap :focus {
+    outline: #51a3f5 2px solid;
+    outline-offset: 2px;
+    box-shadow: none;
+    background-color: #0754b0 !important;
+    color: #fff !important;
+}
+
+@media (max-width: 30em) {
+    .cfsuite1CommunityMap .slds-m-bottom_large {
+        margin-bottom: 0;
+    }
+}
+
+/* END CommunityMap styles */
+
+/* START CfSmartsearch styles */
+
+
+
+.cfsuite1Cf_SmartSearch .input-container {
+    padding: 20px 0;
+}
+
+.cfsuite1Cf_SmartSearch .community-container .input-container {
+    width: 400px;
+    max-width: 100%;
+}
+
+.cfsuite1Cf_SmartSearch .community-container .search-step::-ms-clear {
+    display: none;
+}
+
+.cfsuite1Cf_SmartSearch .community-container button.slds-button.slds-input__icon {
+    color: #6d6d6d;
+}
+
+.cfsuite1Cf_SmartSearch .community-container .search {
+    display: inline-block;
+}
+
+.cfsuite1Cf_SmartSearch .community-container .dark-green {
+    color: white;
+    background-color: #048565;
+    border-color: #048565;
+    border-radius: 0;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 700;
+    height: 50px;
+    margin-top: -6px;
+    padding: 2px 20px;
+    right: 0;
+}
+
+.cfsuite1Cf_SmartSearch .community-container .search i {
+    color: #6d6d6d;
+    position: absolute;
+    right: 16px;
+    top: 20px;
+}
+
+.cfsuite1Cf_SmartSearch .search-results-container {
+    height: 0;
+    position: absolute;
+    left: 0;
+    top: 0;
+    padding: 20px 0px;
+}
+
+.cfsuite1Cf_SmartSearch .search-results {
+    background-color: #fff;
+    border: 1px solid #dee1e5;
+    box-shadow: 0px 2px 10px #383838;
+    margin: 2px auto 0;
+    max-height: 400px;
+    overflow-y: auto;
+    padding: 10px 10px 10px 20px;
+    position: relative;
+    top: 120px;
+    z-index: 2;
+    width: 60%;
+}
+
+.cfsuite1Cf_SmartSearch .search-results h4:not(:last-of-type) {
+    margin-bottom: 10px;
+}
+
+.cfsuite1Cf_SmartSearch .search-results .match-link {
+    color: black;
+    display: block;
+    font-family: "Open Sans", sans-serif;
+    font-size: 19.2px;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.cfsuite1Cf_SmartSearch>.search {
+    margin: 6px 20px 10px 0;
+}
+
+.cfsuite1Cf_SmartSearch .standard-container {
+    position: relative;
+}
+
+.cfsuite1Cf_SmartSearch .standard-container>.search {
+    margin: 6px 0 10px 0;
+}
+
+.cfsuite1Cf_SmartSearch .standard-container .search .uiInput--input.input {
+    padding: 5px 0 3px 32px !important;
+}
+
+.cfsuite1Cf_SmartSearch .category-matches {
+    z-index: 999999;
+}
+
+.cfsuite1Cf_SmartSearch .standard-container .category-matches .slds-form-element__icon {
+    padding-top: 0;
+    padding-right: 5px;
+}
+
+@media (max-width: 767px) {
+    .cfsuite1Cf_SmartSearch .community-container {
+        margin-top: 0;
+    }
+
+    .cfsuite1Cf_SmartSearch .search-results-container {
+        padding: 0;
+    }
+
+    .cfsuite1Cf_SmartSearch .search-results {
+        width: 100%;
+    }
+
+    .cfsuite1Cf_SmartSearch .transparent-background {
+        margin-top: 0px;
+    }
+
+    .cfsuite1Cf_SmartSearch .search-title {
+        padding: 6px 0 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .cfsuite1Cf_SmartSearch .community-container .input-container .search {
+        width: 100%;
+    }
+
+    .cfsuite1Cf_SmartSearch .community-container .input-container .dark-green {
+        margin-top: 0;
+        display: none;
+    }
+
+    .cfsuite1Cf_SmartSearch .search-results .match-link {
+        font-size: 15.2px;
+        line-height: 2.5rem;
+        border-bottom: 1px solid #eee;
+    }
+
+    .cfsuite1Cf_SmartSearch .search-results-container {
+        margin-top: 46px;
+    }
+
+}
+
+/* END CfSmartsearch styles */
+
+/* START SmartSearch styles */
+
+.cfsuite1SmartSearch {
+    margin-bottom: 17px;
+}
+
+.cfsuite1SmartSearch button.title {
+    background-color: #0b4892;
+    padding: 24px 72px 20px 22px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    position: relative;
+    margin-bottom: 3px;
+    width: 100%;
+    text-align: left;
+    border: 1px solid #e5e5e5;
+    background-color: #fff;
+}
+
+.cfsuite1SmartSearch button.title i {
+    float: right;
+    position: absolute;
+    top: 0;
+    right: 0px;
+    width: 50px;
+    border: none;
+    font-size: 1.1em;
+    height: 100%;
+    text-align: center;
+    color: #0754b0;
+}
+
+.cfsuite1SmartSearch a i {
+    float: right;
+    position: absolute;
+    top: 0;
+    right: 0px;
+    padding: 13px 15px;
+    border: none;
+    font-size: 1.75rem;
+}
+
+.cfsuite1SmartSearch li {
+    background-color: #d8d8d8;
+    color: #252525;
+    cursor: pointer;
+    font-size: 1rem;
+    position: relative;
+    margin: 0 0 3px;
+}
+
+.cfsuite1SmartSearch li a {
+    color: #0b4892;
+    font-size: 1em;
+    display: block;
+    text-decoration: none;
+    padding: 10px 10% 10px 15px;
+}
+
+.cfsuite1SmartSearch li:hover .fa-chevron-right {
+    display: inline-block !important;
+    color: #fff;
+    font-size: 1.3em;
+}
+
+.cfsuite1SmartSearch li .fa-chevron-right {
+    display: none;
+}
+
+.cfsuite1SmartSearch li a:hover {
+    color: #fff;
+    display: block;
+}
+
+.cfsuite1SmartSearch .fa-minus:before,
+.cfsuite1SmartSearch .fa-plus:before {
+    position: relative;
+    top: 35%;
+}
+
+/*red*/
+.cfsuite1SmartSearch li.inactive,
+.cfsuite1SmartSearch li.hover {
+    color: #fff;
+    background-color: #d8d8d8;
+
+}
+
+/*yellow*/
+.cfsuite1SmartSearch li.active {
+    color: #fff;
+    background-color: #007053;
+}
+
+
+@media (min-width: 48em) {
+    .cfsuite1SmartSearch button.title i {
+        width: 70px;
+    }
+}
+
+@media (max-width: 360px) {
+    .cfsuite1SmartSearch button.title {
+        line-height: 1.1;
+    }
+}
+
+/* END SmartSearch styles */
+
+
+/* START Common Table Styles (My Requests and My Followed Requests) */
+
+.request-list-page .slds-page-header {
+    padding: 1rem 0;
+    background: none;
+}
+
+.request-list-page .tableSection {
+    background-color: red;
+}
+
+.tableSection td {
+    white-space: normal;
+}
+
+.request-list-page .slds-table_bordered:not(.slds-no-row-hover) tbody tr:hover>td:not(.slds-is-selected),
+.request-list-page .slds-table_bordered:not(.slds-no-row-hover) tbody tr:hover>th:not(.slds-is-selected),
+.request-list-page .slds-table_bordered:not(.slds-no-row-hover) tbody tr:focus>td:not(.slds-is-selected),
+.request-list-page .slds-table_bordered:not(.slds-no-row-hover) tbody tr:focus>th:not(.slds-is-selected),
+.request-list-page .slds-table--bordered:not(.slds-no-row-hover) tbody tr:hover>td:not(.slds-is-selected),
+.request-list-page .slds-table--bordered:not(.slds-no-row-hover) tbody tr:hover>th:not(.slds-is-selected),
+.request-list-page .slds-table--bordered:not(.slds-no-row-hover) tbody tr:focus>td:not(.slds-is-selected),
+.request-list-page .slds-table--bordered:not(.slds-no-row-hover) tbody tr:focus>th:not(.slds-is-selected) {
+    background-color: rgba(3, 111, 84, 0.05);
+}
+
+.slds-has-focus .slds-th__action,
+.slds-has-focus .slds-th__action:focus,
+.slds-has-focus .slds-th__action:hover,
+.slds-has-focus .slds-th__action:focus:hover,
+.slds-th__action:focus,
+.slds-th__action:focus:hover {
+    box-shadow: none;
+}
+
+.slds-is-sortable .slds-th__action:hover .slds-is-sortable__icon,
+.slds-is-sortable .slds-th__action:focus .slds-is-sortable__icon,
+.slds-is-sortable.slds-has-focus .slds-th__action .slds-is-sortable__icon,
+.slds-is-sortable.slds-has-focus .slds-th__action:hover .slds-is-sortable__icon,
+.slds-is-sortable.slds-has-focus .slds-th__action:focus .slds-is-sortable__icon {
+    fill: #036f54;
+}
+
+/* custom table */
+.request-list-page .slds-table thead th {
+    font-weight: normal;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.request-list-page .slds-table thead th:hover {
+    background-color: #fafaf9;
+    box-shadow: #d4d4d4 -0.25rem 0 0 inset;
+}
+
+/* END Common My Requests and My Followed Requests Page styles */
+
+
+
+/* START MyRequestRecordListPage styles */
+
+.cfsuite1MyRequestRecordListPage .slds-button_icon-bare {
+    display: none;
+}
+
+.cfsuite1MyRequestRecordListPage .slds-page-header {
+    display: none;
+}
+
+.cfsuite1MyRequestRecordListPage tr {
+    font-size: 1rem;
+}
+
+.cfsuite1MyRequestRecordListPage td {
+    font-size: .95rem;
+}
+
+.cfsuite1MyRequestRecordListPage .slds-tabs_default__content {
+    padding-top: 0px;
+}
+
+.cfsuite1MyRequestRecordListPage thead {
+    background-color: #f9f9f9;
+}
+
+.cfsuite1MyRequestRecordListPage thead th {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.cfsuite1MyRequestRecordListPage .slds-tabs_default__link {
+    margin: 0px;
+    text-decoration: none;
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: .01em;
+}
+
+@media (max-width: 30em) {
+    .cfsuite1MyRequestRecordListPage .slds-tabs_default__link {
+        font-size: 1rem;
+    }
+}
+
+/* END MyRequestRecordListPage styles */
+
+
+
+/* START MyFollowedRequests Page styles */
+
+.cfsuite1MyFollowedRequests .followed-table button {
+    white-space: nowrap;
+    padding: 1px 10px;
+}
+
+.cfsuite1MyFollowedRequests .slds-table tbody .unfollow-col {
+    text-align: right;
+}
+
+.cfsuite1MyFollowedRequests .btn-close {
+    background-color: #C8C8C8;
+    border-radius: 50%;
+    color: white;
+    font-weight: bold;
+    float: right;
+    right: 6px;
+    padding: 2px;
+    top: 10px;
+}
+
+.cfsuite1MyFollowedRequests .slds-modal__content .success-title {
+    color: #158866;
+    font-size: 26px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+.cfsuite1MyFollowedRequests .success-title .successIcon {
+    margin-top: -3px;
+    vertical-align: middle;
+}
+
+.cfsuite1MyFollowedRequests .success-title .successIcon svg {
+    color: white;
+    fill: #158866;
+}
+
+.cfsuite1MyFollowedRequests .unfollow-modal .message {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+
+/* END MyFollowedRequests Page styles */
+
+
+/* START Common My Account Page styles (profile, contact, address, preference) */
+
+.MyAccount .slds-card {
+    padding: 4px 9px 5px;
+    position: inherit;
+}
+
+.MyAccount .input-box {
+    color: #949494;
+    margin-top: auto;
+}
+
+.MyAccount .output-box {
+    display: block;
+    margin-left: 10px;
+    padding: 0 5px 10px;
+    color: #252525;
+    font-weight: 500;
+    font-size: 0.9rem;
+    line-height: 24px;
+}
+
+.MyAccount h2,
+.cfsuite1MyPreferenceComp h2.slds-card__header-title {
+    font-size: 1.4rem;
+}
+
+.MyAccount .label {
+    margin-left: 10px;
+    margin-top: 10px;
+    padding: 0 5px 5px;
+    color: #000;
+    line-height: 24px;
+}
+
+.MyAccount label {
+    color: #252525;
+    font-size: 1em;
+    padding-bottom: .3em;
+    font-weight: 600;
+}
+
+.MyAccount .hruler {
+    border-top: solid 1px #d4d4d4;
+    margin: 20px 0;
+}
+
+.MyAccount .separator15 {
+    margin-top: 15px;
+    display: flex;
+    width: 100%;
+}
+
+.MyAccount .separator20 {
+    margin-top: 20px;
+    display: flex;
+    width: 100%;
+}
+
+.MyAccount .separator35 {
+    margin-top: 35px;
+    display: flex;
+    width: 100%;
+}
+
+@media (min-width: 480px) {
+    .MyAccount .comm-tabs .slds-button-group {
+        width: 335px;
+    }
+}
+
+/* edit modals */
+.MyAccount .slds-modal__content {
+    padding: 20px 35px 35px;
+}
+
+/* START common myaccount styles */
+
+.MyAccount .slds-card {
+    padding: 4px 9px 5px;
+}
+
+.MyAccount .label {
+    margin-left: 10px;
+    margin-top: 10px;
+    padding: 0 5px 5px;
+    color: #696969;
+    line-height: 24px;
+}
+
+.MyAccount .output-box {
+    display: block;
+    margin-left: 10px;
+    padding: 0 5px 10px;
+    color: #252525;
+    font-weight: 500;
+    font-size: .9rem;
+    line-height: 24px;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .MyAccount .slds-modal__container {
+        width: 73%;
+    }
+
+    .MyAccount .slds-modal__content .panel {
+        padding: 1rem;
+    }
+}
+
+/* END */
+
+
+/* verification code modal */
+.MyAccount .vcode-modal .code-input {
+    position: relative;
+    margin-top: 20px;
+}
+
+.MyAccount .vcode-modal .code-input .placeholder {
+    position: absolute;
+    z-index: 1000;
+    top: 10px;
+    line-height: 15px;
+    left: 10px;
+    padding: 0 4px;
+    color: #706E6B;
+    font-family: "Open Sans", Arial, sans-serif;
+    -webkit-transition: top 300ms, font-size 300ms, background 500ms;
+    -moz-transition: top 300ms, font-size 300ms, background 500ms;
+    -ms-transition: top 300ms, font-size 300ms, background 500ms;
+    -o-transition: top 300ms, font-size 300ms, background 500ms;
+    transition: top 300ms, font-size 300ms, background 500ms;
+}
+
+.MyAccount .vcode-modal .code-input .placeholder:after {
+    content: " *";
+    color: #ad314b;
+    font-weight: 300;
+    font-size: 15px;
+}
+
+.MyAccount .vcode-modal .code-input .placeholder.active {
+    background-color: #fff;
+    border-radius: .25rem;
+    color: #156B4E;
+    font-size: 11px;
+    top: -7px;
+}
+
+.MyAccount .vcode-modal .slds-modal__container {
+    min-width: 250px;
+}
+
+.MyAccount .vcode-modal p {
+    margin: 20px 0 0 0;
+}
+
+.MyAccount .vcode-modal button.btn-submit {
+    background-color: #156B4E;
+    border-color: #156B4E;
+    border-radius: 4px;
+    border-style: solid;
+    color: white;
+    font-size: 20px;
+    padding: 5px;
+    width: 40%;
+    margin: 20px auto 10px;
+    display: block;
+}
+
+/* END */
+
+.MyAccount .slds-modal__content input {
+    color: #252525;
+    min-height: 3em;
+    padding: 0 1rem 0 .75rem;
+    border-color: #949494;
+}
+
+.MyAccount .slds-modal__content .panel {
+    background-color: #F7F7F7;
+    overflow: auto;
+    padding: 2em;
+}
+
+.MyAccount .error input,
+.MyAccount .error select {
+    border-color: red !important;
+}
+
+.MyAccount .slds-theme_error,
+.MyAccount .slds-theme--error {
+    min-width: auto !important;
+    width: 100%;
+    margin: 0 0 30px 0;
+    font-weight: 600;
+}
+
+.MyAccount .work-phone-modal {
+    margin-top: auto;
+    margin-left: 0px;
+}
+
+.MyAccount div#overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.MyAccount #overlay .loader-container {
+    position: absolute;
+    left: calc(33% - 25px);
+    top: calc(50% - 25px);
+    text-align: center;
+}
+
+.MyAccount #overlay img.loader-image {
+    height: 50px;
+    width: 50px;
+}
+
+.MyAccount .slds-modal__content input,
+.MyAccount .slds-modal__content select {
+    color: #252525;
+    height: 3em;
+    padding: 0 1rem 0 .75rem;
+    border-color: #949494;
+}
+
+.MyAccount .uiInput--datetime .datePicker-openIcon {
+    bottom: 11px;
+}
+
+.vfcustom .btn-send:hover {
+    background-color: #fcb731;
+    color: #0b4892 !important;
+}
+
+
+
+/* END Common My Account Page styles (profile, contact, address, preference) */
+
+
+/* START ContactInformationComp Page styles */
+
+
+
+/* END ContactInformationComp Page styles */
+
+
+/* START UserProfileComp Page styles */
+
+.cfsuite1UserProfileComp .slds-card {
+    padding: 8px 25px 0;
+    background-color: #f0f0f0;
+    border-color: #f0f0f0;
+}
+
+.cfsuite1UserProfileComp .saved-address {
+    margin-top: 10px;
+    padding: 0 0px 5px;
+    color: #000;
+    line-height: 20px;
+}
+
+.cfsuite1UserProfileComp .saved-address p {
+    display: inline-block;
+}
+
+.cfsuite1UserProfileComp .slds-grid b .saved-address {
+    font-weight: 600;
+    color: #333333;
+}
+
+.cfsuite1UserProfileComp .profile-image {
+    min-height: 233px;
+}
+
+.cfsuite1UserProfileComp .profile-data {
+    padding: 40px 0 40px 215px;
+    box-sizing: content-box;
+}
+
+.cfsuite1UserProfileComp .upload .slds-file-selector__dropzone {
+    border: none;
+    padding: 0;
+}
+
+.cfsuite1UserProfileComp .upload label span {
+    color: white;
+    background-color: #156B50;
+    border-color: #156B50;
+    padding: 0 20px;
+}
+
+.cfsuite1UserProfileComp .upload .slds-file-selector__text {
+    display: none;
+}
+
+.cfsuite1UserProfileComp .upload lightning-primitive-icon {
+    display: none;
+}
+
+.cfsuite1UserProfileComp .slds-modal__content .message-content h2,
+.cfsuite1UserProfileComp .slds-modal__content h2.bus {
+    margin-bottom: .5em;
+}
+
+.cfsuite1UserProfileComp .slds-modal__content .message-container h2 {
+    margin-top: 0px;
+}
+
+.cfsuite1UserProfileComp i.text-green {
+    color: var(--lwc-brandTextLink);
+}
+
+.cfsuite1UserProfileComp .btn-edit {
+    margin-top: 22px;
+}
+
+.cfsuite1UserProfileComp .slds-notify {
+    border-radius: 3px;
+    background-image: none;
+    margin-bottom: 1rem;
+}
+
+.cfsuite1UserProfileComp .slds-notify p {
+    font-weight: 600;
+}
+
+.cfsuite1UserProfileComp li.icon-info {
+    font-size: 1rem;
+    padding-left: .1em;
+    padding-right: .5em;
+    position: relative;
+    top: -8px;
+}
+
+.cfsuite1UserProfileComp .slds-text-heading_medium {
+    color: #252525;
+    font-weight: 600;
+    margin-bottom: .5em;
+    line-height: normal;
+}
+
+.cfsuite1UserProfileComp .single {
+    box-sizing: border-box;
+}
+
+.cfsuite1UserProfileComp .panel .slds-col {
+    margin: 0px;
+}
+
+.cfsuite1UserProfileComp .message-modal .slds-modal__content {
+    border-radius: 0.25rem;
+    padding: 0px;
+}
+
+.cfsuite1UserProfileComp .message-modal i {
+    color: #167358;
+}
+
+.cfsuite1UserProfileComp .message-header {
+    border-bottom: 1px solid #eee;
+    padding: 25px 15px 15px;
+}
+
+.cfsuite1UserProfileComp .message-content {
+    padding: 25px 35px 40px;
+    font-size: 15px;
+}
+
+.cfsuite1UserProfileComp .slds-modal__content .message-content p {
+    font-size: 15px;
+}
+
+.cfsuite1UserProfileComp .btn-edit,
+.cfsuite1MyAddressComp .btn-edit {
+    display: none;
+}
+
+@media (max-width: 690px) {
+    .profile-image {
+        min-height: 100px;
+    }
+
+    .profile-data {
+        padding: 40px 0 0px 70px;
+    }
+}
+
+@media (max-width: 479px) {
+    .cfsuite1UserProfileComp .btn-edit {
+        position: relative;
+        bottom: 202px;
+    }
+
+    .profileIconContainer {
+        text-align: left;
+        margin-left: 41px;
+    }
+
+    .cfsuite1UserProfileComp .profile-data {
+        padding: 95px 0 0;
+    }
+
+    .cfsuite1UserProfileComp .slds-text-heading_medium {
+        font-size: .9rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .cfsuite1UserProfileComp .slds-notify p {
+        font-size: 13px;
+        padding-left: 1em;
+    }
+
+    .cfsuite1UserProfileComp li.icon-info {
+        font-size: 2em;
+    }
+}
+
+@media (min-width: 767px) {
+    .cfsuite1UserProfileComp .profile-data {
+        min-height: 153px;
+    }
+}
+
+/* END cUserProfileComp Page styles */
+
+
+/* START cMyAddressComp Page styles */
+
+.cfsuite1MyAddressComp .location-matches {
+    margin-left: 13px;
+    width: 100%;
+    margin-right: 14px;
+}
+
+.cfsuite1MyAddressComp .relative {
+    position: relative;
+    top: -10px;
+}
+
+/* END cMyAddressComp Page styles */
+
+
+/* START MyPreferenceComp Page styles */
+
+.cfsuite1MyPreferenceComp .slds-card {
+    padding: 16px 9px 5px;
+}
+
+.cfsuite1MyPreferenceComp .slds-card__body {
+    padding: 4px 15px 0;
+}
+
+.cfsuite1MyPreferenceComp .slds-card__body p {
+    padding-right: 1em;
+}
+
+.cfsuite1MyPreferenceComp .saved-address b {
+    font-weight: 600;
+    color: #252525;
+    font-size: 1.23em;
+}
+
+.cfsuite1MyPreferenceComp p.saved-address {
+    font-size: .95rem;
+}
+
+.cfsuite1MyPreferenceComp .slds-button-group .slds-button_neutral,
+.cfsuite1MyPreferenceComp .slds-button-group .slds-button--neutral {
+    padding-top: 0.4rem;
+    padding-bottom: 0.3rem;
+    font-size: 1rem;
+    color: #0b4892;
+}
+
+.cfsuite1MyPreferenceComp .slds-button-group .selected {
+    color: #ffffff;
+    background-color: #0b4892;
+}
+
+.cfsuite1MyPreferenceComp.slds-button-group .slds-button:first-child {
+    border-radius: .5rem 0 0 .5rem;
+}
+
+.cfsuite1MyPreferenceComp .slds-button-group .slds-button:last-child {
+    border-radius: 0 .5rem .5rem 0;
+}
+
+.cfsuite1MyPreferenceComp .selected {
+    color: #fff;
+    border: none;
+}
+
+.cfsuite1MyPreferenceComp {
+    position: relative !important;
+}
+
+.cfsuite1MyPreferenceComp .slds-card {
+    padding: 16px 9px 5px;
+}
+
+.cfsuite1MyPreferenceComp .slds-modal__header {
+    border: none;
+    padding-top: 2.5em;
+}
+
+.cfsuite1MyPreferenceComp .slds-modal__content {
+    padding: 0 10px 10px;
+}
+
+.cfsuite1MyPreferenceComp .comm-tabs .slds-button {
+    width: 100%;
+}
+
+.cfsuite1MyPreferenceComp .comm-tabs .slds-button-group {
+    width: 100%;
+}
+
+.cfsuite1MyPreferenceComp .note p {
+    font-size: 1em;
+    margin-top: 5px;
+    color: #D73632;
+}
+
+/* preferences buttons */
+.cfsuite1MyPreferenceComp .comm-tabs .slds-button-group {
+    width: 100%;
+}
+
+.cfsuite1MyPreferenceComp .slds-button-group .slds-button:first-child {
+    border-radius: .5rem 0 0 .5rem;
+}
+
+.cfsuite1MyPreferenceComp .slds-button-group .slds-button:last-child {
+    border-radius: 0 .5rem .5rem 0;
+}
+
+.cfsuite1MyPreferenceComp .comm-tabs .slds-button {
+    width: 100%;
+}
+
+.cfsuite1MyPreferenceComp .comm-tabs .slds-button_neutral,
+.cfsuite1MyPreferenceComp .comm-tabs .slds-button--neutral {
+    border: 1px solid #d4d4d4;
+}
+
+.cfsuite1MyPreferenceComp .slds-button-group .selected {
+    color: #ffffff;
+}
+
+.cfsuite1MyPreferenceComp .selected {
+    font-weight: bold;
+    border: none;
+    border-radius: 0;
+}
+
+
+@media (min-width: 480px) {
+    .cfsuite1MyPreferenceComp .comm-tabs .slds-button-group {
+        width: 335px;
+    }
+}
+
+@media (max-width: 767px) {
+    .cfsuite1MyPreferenceComp .comm-tabs {
+        text-align: left;
+        margin-top: 1em;
+    }
+}
+
+@media (min-width: 48em) {
+    .cfsuite1MyPreferenceComp .slds-modal__container {
+        width: 600px;
+    }
+}
+
+@media (min-width: 967px) {
+    .cfsuite1MyPreferenceComp .error {
+        vertical-align: top;
+    }
+}
+
+
+
+/* END MyPreferenceComp Page styles */
+
+
+/* START CaseContactInfo Page styles */
+
+.cfsuite1CaseContactInfo h2 {
+    margin-bottom: .75rem;
+}
+
+.cfsuite1CaseContactInfo {
+    min-height: 3.12rem;
+}
+
+.cfsuite1CaseContactInfo .slds-form-element_horizontal:not(.slds-is-editing),
+.cfsuite1CaseContactInfo .slds-form_horizontal .slds-form-element:not(.slds-is-editing),
+.cfsuite1CaseContactInfo .slds-form_stacked .slds-form-element_horizontal:not(.slds-is-editing) {
+    padding: 0;
+}
+
+.cfsuite1CaseContactInfo .contact-form .slds-form-element__control {
+    margin: 0;
+}
+
+.cfsuite1CaseContactInfo .address-container {
+    position: relative;
+}
+
+.cfsuite1CaseContactInfo ul.location-matches {
+    position: absolute;
+    right: 0;
+    top: 61px;
+    z-index: 2;
+    width: 67%;
+}
+
+.cfsuite1CaseContactInfo .text-green {
+    margin-bottom: 10px;
+}
+
+.cfsuite1CaseContactInfo .text-green .slds-form-element__label {
+    color: #156b4f;
+}
+
+.cfsuite1CaseContactInfo [lightning-checkboxGroup_checkboxGroup-host] {
+    margin-bottom: 2rem;
+}
+
+.cfsuite1CaseContactInfo .slds-checkbox .slds-checkbox_faux {
+    width: 1.6rem;
+    height: 1.6rem;
+}
+
+.cfsuite1CaseContactInfo .slds-checkbox .slds-checkbox__label .slds-form-element__label {
+    font-size: 1.05rem;
+    color: #404040;
+}
+
+.cfsuite1CaseContactInfo .contact-form-title p {
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 767px) {
+    .cfsuite1CaseContactInfo ul.location-matches {
+        width: 100%
+    }
+}
+
+@media (min-width: 48em) {
+    .cfsuite1CaseContactInfo ul.location-matches {
+        top: 34px;
+    }
+}
+
+/* END CaseContactInfo Page styles */
+
+/* START FollowedRecords Page styles */
+
+.cfsuite1FollowedRecords {
+    background-color: white;
+    border-radius: 4px;
+    position: relative;
+}
+
+.cfsuite1FollowedRecords .record-list {
+    max-height: 140px;
+}
+
+.cfsuite1FollowedRecords .followed-record {
+    align-items: center;
+}
+
+.cfsuite1FollowedRecords .followed-record:not(:last-of-type) {
+    margin-bottom: 4px;
+}
+
+/* END FollowedRecords Page styles */
+
+/* START RequestDetail Page styles */
+
+.cfsuite1RequestDetail .page-title {
+    padding-top: 20px;
+}
+
+.cfsuite1RequestDetail .details-top {
+    background-color: #F1F1F1;
+    padding-top: 1.6rem;
+    margin-bottom: 8px;
+}
+
+.cfsuite1RequestDetail .status {
+    color: #036f54;
+    font-weight: 600;
+}
+
+.cfsuite1RequestDetail .request {
+    font-size: 18px;
+}
+
+.cfsuite1RequestDetail .case-number {
+    font-size: 1.24rem;
+    font-weight: 500;
+    -webkit-font-smoothing: antialiased;
+}
+
+.cfsuite1RequestDetail .sub-title {
+    font-size: 1.3rem;
+    display: flex;
+}
+
+.cfsuite1RequestDetail .cont {
+    display: inline-block;
+}
+
+.cfsuite1RequestDetail .cont b {
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: .01em;
+}
+
+.cfsuite1RequestDetail .detail {
+    border-bottom: thin solid silver;
+}
+
+.cfsuite1RequestDetail hr {
+    margin-bottom: 0px;
+    margin-top: 1.2rem;
+}
+
+.cfsuite1RequestDetail .date {
+    font-size: .8rem;
+}
+
+.cfsuite1RequestDetail .date i {
+    color: #027d5f;
+    font-size: 1.3rem;
+    padding-right: .4em;
+    position: relative;
+    top: 2px;
+}
+
+.cfsuite1RequestDetail .details-bottom {
+    font-size: 1rem;
+}
+
+.cfsuite1RequestDetail .details-bottom .slds-col {
+    padding: 0px;
+}
+
+.cfsuite1RequestDetail .details-bottom .row .slds-col:nth-child(2) {
+    color: #505050;
+}
+
+.cfsuite1RequestDetail i.orange {
+    color: #ff651f;
+    font-size: 1.7rem;
+}
+
+.cfsuite1RequestDetail .row {
+    border-bottom: 1px solid #dadada;
+}
+
+/* Status bar styles */
+
+.cfsuite1RequestDetail .cfsuite1ProgressIndicator {
+    margin-bottom: 0px;
+}
+
+.cfsuite1RequestDetail .cfsuite1ProgressIndicator .steps-container {
+    text-align: right !important;
+}
+
+.cfsuite1RequestDetail .cfsuite1ProgressIndicator span.circled {
+    height: 34px;
+    width: 34px;
+}
+
+.cfsuite1RequestDetail .cfsuite1ProgressIndicator .line-wrapper {
+    min-height: 24px;
+}
+
+.cfsuite1RequestDetail .cfsuite1ProgressIndicator .line-wrapper .step-bullet {
+    color: #007053;
+}
+
+.cfsuite1RequestDetail .cfsuite1ProgressIndicator .step:last-of-type .line-left,
+.cfsuite1RequestDetail .cfsuite1ProgressIndicator .step:first-of-type .line-right {
+    width: 60%;
+}
+
+.cfsuite1RequestDetail .cfsuite1ProgressIndicator .line-wrapper .line-left,
+.cfsuite1RequestDetail .cfsuite1ProgressIndicator .line-wrapper .line-right {
+    border-bottom: 3px solid #007053;
+}
+
+.cfsuite1RequestDetail .cfsuite1ProgressIndicator .step:first-of-type {
+    text-align: center;
+}
+
+.cfsuite1RequestDetail .cfsuite1ProgressIndicator .step:last-of-type {
+    text-align: center;
+}
+
+.cfsuite1RequestDetail .steps-wrapper i.request {
+    display: none !important;
+}
+
+.cfsuite1RequestDetail .line-wrapper .step-bullet {
+    color: #027055;
+}
+
+.cfsuite1RequestDetail .status-sm {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.cfsuite1RequestDetail .status-sm i {
+    color: #f0ae00;
+    text-shadow: 0 0 6px #f0ae00;
+}
+
+.cfsuite1RequestDetail i.step1 {
+    display: none;
+}
+
+@media (max-width: 30em) {
+    .cfsuite1RequestDetail .status-sm {
+        text-align: left;
+        padding-top: 8px;
+        font-size: .9rem;
+    }
+
+    .cfsuite1RequestDetail .sub-title {
+        font-size: 1.1rem;
+    }
+
+    .cfsuite1RequestDetail .details-bottom {
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 48em) {
+    .cfsuite1RequestDetail .details-bottom .slds-grid {
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+
+    .cfsuite1RequestDetail .details-bottom .slds-size_1-of-3,
+    .cfsuite1RequestDetail .details-bottom .slds-size_2-of-3 {
+        width: 100%;
+    }
+
+    .cfsuite1RequestDetail .details-bottom .row {
+        padding: 1rem;
+    }
+}
+
+@media (min-width: 48em) {
+    .cfsuite1RequestDetail .case-number {
+        padding-top: 27px;
+    }
+
+    .cfsuite1RequestDetail .details-bottom .slds-col {
+        padding: 5px 6px 5px 4px;
+    }
+}
+
+
+/* END RequestDetail Page styles */
+
+/* START HeaderImage styles */
+
+.cHeaderImage .headerContent {
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 614px;
+    left: 0;
+    position: absolute;
+    width: 100%;
+    z-index: -1;
+    margin-top: -100px;
+    background-color: #0b4892;
+}
+
+@media (max-width: 767px) {
+    .cHeaderImage .headerContent {
+        margin-top: -30px;
+        min-height: 480px;
+    }
+}
+
+/* END HeaderImage styles */
+
+
+/* START Headermobile styles */
+
+.cHeaderMobile header,
+.cHeaderMobile nav {
+    display: block;
+}
+
+.cHeaderMobile .btn-login {
+    color: #fff;
+    width: 4.375rem;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: normal;
+    margin: 16px 0 auto 16px;
+    padding: 0.3rem 1rem;
+    text-decoration: none;
+    display: inline-block !important;
+}
+
+.cHeaderMobile .logoContainer {
+    margin-top: 10px;
+    margin-bottom: 4px;
+}
+
+.cHeaderMobile button:focus {
+    background-color: #0055a4 !important;
+}
+
+@media (max-width: 670px) {
+    .cHeaderMobile .header>.container-fluid {
+        padding: 0
+    }
+}
+
+@media (max-width: 670px) {
+    .cHeaderMobile .header .row--main {
+        -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+        margin: 0
+    }
+}
+
+@media (max-width: 670px) {
+    .cHeaderMobile .nav__sub-list-wrapper {
+        background: #353535;
+    }
+
+    .cHeaderMobile .nav__sub-list-wrapper>.container-fluid {
+        padding: 0;
+    }
+}
+
+@media (min-width: 670px) {
+    .cHeaderMobile .container {
+        display: none !important;
+    }
+
+    .cHeaderMobile .slds-grid_align-spread {
+        display: flex;
+    }
+}
+
+/* END Headermobile styles */
+
+/* START Visual force login/password/create account page styles */
+
+.vfcustom * {
+    box-sizing: border-box;
+}
+
+body.vf-bg {
+    background: url(/resource/CommunityLoginBackgroundCustom) no-repeat center center fixed !important;
+    -webkit-background-size: cover !important;
+    -moz-background-size: cover !important;
+    -o-background-size: cover !important;
+    background-size: cover !important;
+}
+
+.vfcustom #container {
+    background: #fff;
+    max-width: 100%;
+    position: relative;
+    margin: 3em auto 0em;
+}
+
+.forpassconfirm #container,
+.forpass #container {
+    width: 370px;
+}
+
+.customcommunitylogin #container,
+.createaccount #container {
+    width: 680px;
+    margin: 2em auto 0em;
+}
+
+
+
+.vfcustom h1 {
+    color: green;
+}
+
+.customcommunitylogin h2 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.vfcustom p {
+    color: #333;
+}
+
+.vfcustom .btn-brand_custom {
+    background-color: #156b4f;
+    color: white;
+    border: none;
+    font-size: 1rem;
+    padding: 14px;
+    font-weight: normal;
+}
+
+.vfcustom .btn-full {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.createaccount .btn-brand_custom {
+    min-width: 40%;
+    margin: 0 auto;
+    display: block;
+}
+
+.vfcustom a {
+    color: #0f8c3b;
+    font-size: 16px;
+    text-decoration: underline;
+}
+
+.vfcustom a:hover {
+    text-decoration: none;
+    color: #0f8c3b;
+}
+
+.vfcustom .brandcol_custom {
+    color: #156b4f;
+}
+
+.vfcustom .brandlinkcol_custom {
+    color: #0f8c3b;
+}
+
+/* END Visual force login/password/create account page styles */
+
+/* Back buttons styles to be deleted after making all consistent */
+
+.cfsuite1CommunityMap .back-container,
+.cfsuite1DetailComponent .back-container {
+    position: absolute;
+}
+
+.cfsuite1CommunityMap .pg-title,
+.cfsuite1DetailComponent .pg-title {
+    line-height: 43.2px;
+    margin-left: 70px;
+    min-height: 70px;
+    padding-left: 10px;
+    padding-top: 4px;
+}
+
+.cfsuite1MyRequestRecordListPage .slds-page-header .slds-page-header__title,
+.forceCommunityHtmlBlock .slds-page-header__title {
+    font-size: 1.625rem;
+}
+
+.cfsuite1MyRequestRecordListPage .slds-media__figure i,
+.forceCommunityHtmlBlock .slds-media__figure i {
+    border: 0;
+    color: white;
+    font-size: 30px;
+    height: 70px;
+    padding: 25%;
+    width: 70px;
+}
+
+.cfsuite1MyRequestRecordListPage .slds-media__figure i {
+    padding: 25%;
+}
+
+.forceCommunityHtmlBlock .slds-media__figure i {
+    padding: 27% 33%;
+}
+
+.slds-page-header .slds-page-header__title {
+    line-height: 70px;
+    padding-left: 10px;
+}
+
+
+@media (max-width: 480px) {
+
+    .cfsuite1MyRequestRecordListPage .slds-page-header .slds-page-header__row .slds-media__figure i,
+    .forceCommunityHtmlBlock .slds-page-header .slds-page-header__row .slds-media__figure i {
+        height: 46px !important;
+        width: 46px !important;
+        font-size: 19px !important;
+    }
+
+    .cfsuite1MyRequestRecordListPage .slds-page-header .slds-page-header__title,
+    .forceCommunityHtmlBlock .slds-page-header__title {
+        line-height: 43px;
+    }
+}
+
+@media (min-width: 48em) {
+
+    .cfsuite1CommunityMap .pg-title,
+    .cfsuite1DetailComponent .pg-title {
+        padding-left: 30px;
+        padding-top: 10px;
+    }
+}
+
+.cfsuite1RequestWizard .phones-container.mobile {
+    display: none;
+}
+
+/* END */
+
+/* Button styles to be delted once upgrade happens */
+
+.cLogin .profile-container .slds-dropdown-trigger {
+    width: auto;
+}
+
+.cLogin .profile-container .name {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: .01em;
+}
+
+.profile-container .slds-dropdown-trigger .slds-button {
+    margin-top: 0px;
+}
+
+.profile-container .icon-dropdown {
+    font-size: 13px;
+}
+
+.MyAccount .btn-edit {
+    width: auto;
+    font-size: .9rem;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+/* END */
+
+.followupButton {
+    background-color: red !important;
+}
+
+/* START ShowTrendingCategories  */
+
+.ShowTrendingCategories {
+    width: 400px;
+    max-width: 100%;
+}
+
+.ShowTrendingCategories h2 {
+    border-top: 1px solid #fcb731;
+    padding: 0.5rem 0 1rem;
+}
+
+.ShowTrendingCategories a {
+    color: #0b4892;
+    text-decoration: none;
+}
+
+.ShowTrendingCategories .item {
+    background-color: #fff;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    border-radius: 0.35rem;
+    margin-top: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+.ShowTrendingCategories .item:hover {
+    background-color: #fcb731;
+    color: #0b4892;
+}
+
+/* END */
+
+/* START Banner  */
+
+.cfsuite1Banner,
+.cTBanner {
+    height: 273px !important;
+    margin-bottom: 0px !important;
+    position: relative;
+}
+
+.cfsuite1Banner .banner-background,
+.cTBanner .banner-background {
+    z-index: -1;
+    margin-top: -56px;
+    height: 328px;
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    left: 0;
+    position: absolute;
+    width: 100%;
+}
+
+.cTBanner .banner-background .content {
+    align-items: center;
+    display: flex;
+    height: 100%;
+}
+
+.cfsuite1Banner .transparent-background,
+.cTBanner .transparent-background {
+    background-color: transparent;
+    padding: 0px;
+    width: 356px;
+    text-align: left;
+    max-width: 100%;
+    margin-top: 6.5rem;
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+}
+
+.cfsuite1Banner span,
+.cTBanner span {
+    font-size: 3rem !important;
+    font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif !important;
+    letter-spacing: .01em;
+    color: #fff;
+}
+
+@media (max-width: 767px) {
+
+    .cfsuite1Banner .banner-background,
+    .cTBanner .banner-background {
+        background-image: none !important;
+        margin-top: 0px;
+        height: 154px !important;
+        background-color: #0055a4;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .cfsuite1Banner .transparent-background,
+    .cTBanner .transparent-background {
+        margin-top: 5.5rem;
+    }
+
+    .cfsuite1Banner,
+    .cTBanner {
+        height: 154px !important;
+        margin-top: 6px;
+    }
+
+    .cfsuite1Banner span,
+    .cTBanner span {
+        font-size: 2.2rem !important;
+        font-family: Dax, ui-serif, Georgia, Cambria, Times New Roman, Times, serif !important;
+        letter-spacing: .01em;
+    }
+}
+
+@media(max-width: 996px) {
+    .cTBanner .banner-background .content {
+        margin-left: 1rem;
+    }
+}
+
+/* END */
+
+/* START PhoneNumbers  */
+
+.cfsuite1PhoneNumbers {
+    border: 1px solid #e5e5e5;
+    padding: 1.5rem 1.1rem;
+    font-size: 1rem;
+}
+
+.cfsuite1PhoneNumbers hr {
+    display: none;
+}
+
+.cfsuite1PhoneNumbers .phonerow-1 .line-1 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.cfsuite1PhoneNumbers .phonerow-1 .line-2 {
+    display: none;
+}
+
+/* END */
+
+
+@media (max-width: 30em) {
+    .ShowTrendingCategories .item {
+        font-size: .85rem;
+    }
+}
+
+/* START common list/tables */
+
+.cfsuite1AllQuestions .slds-media__figure {
+    display: none;
+}
+
+.cfsuite1AllQuestions .slds-button_brand {
+    font-size: .96rem;
+    padding: 0.3rem 1.4rem 0.2rem;
+}
+
+.cfsuite1AllQuestions .slds-page-header .slds-page-header__title {
+    line-height: 38px;
+    position: relative;
+    top: 2px;
+    padding-left: 0px;
+}
+
+.cfsuite1AllQuestions .slds-page-header__col-4 {
+    padding-top: 0px !important;
+    padding-right: 0px !important;
+}
+
+.cfsuite1AllQuestions .slds-page-header,
+.cfsuite1MyRequestRecordListPage .slds-page-header {
+    padding-bottom: 10px;
+    padding-top: 12px;
+    background: #fff;
+    padding-left: 0px;
+}
+
+.cfsuite1AllQuestions .slds-table tr:nth-child(odd),
+.cfsuite1MyRequestRecordListPage .slds-table tr:nth-child(odd) {
+    background-color: #f6f6f6;
+}
+
+.cfsuite1AllQuestions .slds-table--bordered,
+.cfsuite1MyRequestRecordListPage .slds-table--bordered,
+.cfsuite1AllQuestions .slds-table--bordered tbody td,
+.cfsuite1MyRequestRecordListPage .slds-table--bordered tbody td {
+    border-top: none;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    color: #404040;
+    vertical-align: text-top;
+}
+
+.slds-tabs_default__item.slds-is-active {
+    padding-left: 2px;
+    padding-right: 2px;
+}
+
+.slds-tabs_default__item {
+    margin-right: 1rem;
+}
+
+/* START QAProcess back button styles */
+
+.mobile-back {
+    margin-bottom: 12px;
+    border: 0px solid transparent;
+    width: 72px;
+    color: #222;
+    text-align: left;
+    display: block;
+}
+
+.mobile-back i {
+    display: inline;
+    text-decoration: none;
+}
+
+.mobile-back p {
+    display: inline;
+    text-decoration: underline;
+    font-size: 1.1rem;
+    text-underline-offset: 4px;
+}
+
+/* END */
+
+/* START cfsuite1CouncillorRequest styles */
+
+.cfsuite1CouncillorRequest .slds-form-element__control {
+    width: 100% !important;
+}
+
+.cfsuite1CouncillorRequest .breadcrumWrapper,
+.cfsuite1CouncillorRequest .wizard-sidebar {
+    padding-left: 0px !important;
+}
+
+/* END */
+
+/* START flows styles */
+
+h2.cfsuite1LaunchRequestSubmissionFlow,
+.cfsuite1LaunchRequestSubmissionFlow h1,
+.cfsuite1FlowQuestionsCaseContactInfo h2 {
+    font-size: 1.375rem !important;
+    color: #000 !important;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+.flowruntimeBody .contact-form-text {
+    font-size: 1.05rem;
+    color: #404040;
+}
+
+.flowruntimeBody .slds-form-element__legend {
+    font-weight: normal;
+}
+
+.flowruntimeBody .slds-radio {
+    margin-top: 0.5rem;
+}
+
+.flowruntimeBody .slds-radio_faux {
+    width: 1.3rem;
+    height: 1.3rem;
+    margin-right: 0.8rem;
+}
+
+.flowruntimeBody .flowruntime-input {
+    /* margin-bottom: 1rem; */
+    margin-top: 0.3rem;
+}
+
+.flowruntimeBody input,
+.flowruntimeBody select {
+    border-radius: 4px;
+    border: 1px solid #D4D4D4;
+    min-height: 38px;
+}
+
+.flowruntimeBody .slds-input-has-icon_right .slds-input__icon_right {
+    margin-top: -9px;
+}
+
+.flowruntimeBody .container {
+    width: 620px;
+    max-width: 100%;
+    margin-left: 0px;
+}
+
+.flowruntimeBody .slds-form-element__label span,
+.cfsuite1FlowQuestionsCaseContactInfo .slds-form-element__label {
+    font-size: 1rem;
+    color: #404040;
+}
+
+.flowruntimeBody slds-required {
+    display: none;
+}
+
+.cfsuite1CouncillorRequest .flowruntimeBody .slds-form-element__label {
+    font-family: 'Dax' !important;
+}
+
+.flowruntimeBody__lwc[flowruntime-lwcBody_lwcBody] {
+    padding-left: 0px !important;
+}
+
+.flowruntimeBody .slds-textarea {
+    border: 1px solid #D4D4D4;
+    border-radius: 4px;
+}
+
+.flowruntimeBody .slds-rich-text-editor__output strong {
+    line-height: 32px;
+}
+
+/* START fix attachments link */
+
+.flowruntimeBody .container .slds-file-selector_files label {
+    position: relative;
+    top: -20px;
+}
+
+.flowruntimeBody .container .slds-file-selector_files .slds-file-selector__button {
+    margin-top: 0px;
+    padding: 0;
+}
+
+/* END */
+
+.cfsuite1LaunchRequestSubmissionFlow:focus-visible,
+.flowruntimeBody:focus-visible,
+[flowruntime-lwcBody_lwcBody-host]:focus-visible,
+[flowruntime-lwcBody_lwcBody-host],
+[flowruntime-lwcbody_lwcbody]:focus-visible,
+[flowruntime-lwcbody_lwcbody] {
+    border: none !important;
+    outline: none !important;
+}
+
+/* END */
+
+.dashGridItem .gridFooter a {
+    pointer-events: none !important;
+}
+
+.cfsuite1FlowQuestionsCaseContactInfo .iframe-recaptcha {
+    margin-top: 2rem;
+}
+
+/* START cCaseDetailsCouncillor */
+
+.cCaseDetailsCouncillor .nameContainers {
+    background-color: #0754b0;
+    color: #fff;
+    font-size: 15px;
+    font-weight: normal;
+    padding: 10px 20px;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 1rem;
+    margin-top: .6rem;
+}
+
+.cCaseDetailsCouncillor .sub-title span {
+    text-transform: uppercase;
+    color: #696969;
+    font-size: 13px;
+    vertical-align: text-top;
+    line-height: 13px;
+}
+
+.cCaseDetailsCouncillor .cProgressIndicator .step:last-of-type,
+.cCaseDetailsCouncillor .cProgressIndicator .step:first-of-type {
+    width: 20%;
+}
+
+.cCaseDetailsCouncillor .page-title {
+    padding-top: 40px;
+    padding-bottom: 26px;
+}
+
+.cCaseDetailsCouncillor .sub-title h3 {
+    position: relative;
+    top: -3px;
+    font-weight: 600;
+    -webkit-font-smoothing: antialiased;
+    font-size: 1.4rem;
+}
+
+.cCaseDetailsCouncillor .details,
+.cCaseDetailsCouncillor .case-status-chart {
+    border: 1px solid #e5e5e5;
+    padding: 1rem;
+    margin: 10px 0 1.2rem 0;
+}
+
+.cCaseDetailsCouncillor .question {
+    border: 1px solid #e5e5e5;
+    background-color: #fff !important;
+    padding: .5rem 1.2rem !important;
+}
+
+.cCaseDetailsCouncillor .details-bottom .slds-col {
+    padding-bottom: 0.2rem;
+    padding-top: 0.2rem;
+}
+
+.cCaseDetailsCouncillor .row:last-child {
+    border-bottom: none;
+}
+
+@media (min-width: 30em) {
+    .cCaseDetailsCouncillor .nameContainers {
+        width: auto;
+    }
+
+    .cCaseDetailsCouncillor .details,
+    .cCaseDetailsCouncillor .case-status-chart {
+        padding: 1.8rem;
+    }
+}
+
+@media (min-width: 48em) {
+    .cCaseDetailsCouncillor .nameContainers {
+        margin-bottom: 0;
+        margin-top: 0;
+    }
+
+    .cCaseDetailsCouncillor .sub-title h3 {
+        top: -8px;
+    }
+
+    .cCaseDetailsCouncillor .details-bottom .slds-col {
+        padding-bottom: 0.4rem;
+        padding-top: 0.4rem;
+    }
+}
+
+
+/* END */
+
+
+/* START dashboard reports */
+
+.reportBuilderContainer .action-bars .slds-button-group:first-child {
+    display: none;
+}
+
+
+
+
+
+
+/* END */
+
+
+/* Core Layout Theme Header Styling start */
+
+.cCustom_CoreLayout {
+    background-color: #F7F7F7;
+}
+
+.cCustom_CoreLayout .core-layout-header {
+    background-color: #fff;
+}
+
+.cCustom_CoreLayout .logoContainer {
+    display: flex;
+    justify-content: left;
+    position: relative;
+    align-items: center;
+    max-width: 100%;
+    padding: 8px 2rem 0;
+}
+
+.cCustom_CoreLayout .first-logo,
+.cCustom_CoreLayout .second-logo {
+    z-index: 1;
+    position: relative;
+}
+
+.cCustom_CoreLayout .first-logo {
+    padding-top: 1rem;
+    max-width: 212px;
+}
+
+.cCustom_CoreLayout .second-logo {
+    max-width: 100px;
+    position: relative;
+    max-width: 124px;
+}
+
+.cCustom_CoreLayout .first-logo img {
+    width: 14vw;
+    max-width: 200px;
+    min-width: 168px;
+}
+
+.cCustom_CoreLayout .second-logo img {
+    width: 10vw;
+    max-width: 124px;
+    min-width: 80px;
+}
+
+.cCustom_CoreLayout .headerContent {
+    margin-top: -8px;
+    z-index: 0;
+    position: relative;
+}
+
+.cCustom_CoreLayout .forceCommunityFlowCommunity {
+    border-radius: 4px;
+    border-width: 0;
+    width: 708px;
+    max-width: 100%;
+    margin: auto;
+    margin-top: -185px;
+    background: #fff;
+    padding: 3rem 0;
+}
+
+.cCustom_CoreLayout .flowruntimeBody {
+    width: 630px;
+    max-width: 100%;
+    margin: auto;
+    background: #fff;
+}
+
+.cCustom_CoreLayout .curve-header {
+    background-image: url(/resource/CustomCurveBg);
+    background-color: #274892;
+    height: 380px;
+    padding: 0 1rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    text-align: left;
+    position: relative;
+}
+
+.curve-header_title {
+    width: 708px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-end;
+    height: 168px;
+    max-width: 100%;
+}
+
+.cCustom_CoreLayout .curve-header h1 {
+    color: #fff;
+    font-size: calc(1.6rem + 0.5vw);
+    line-height: calc((1.6rem + 0.5vw) * 1.4);
+    font-weight: 700;
+}
+
+.cCustom_CoreLayout .back-button {
+    color: #FBB900;
+    cursor: pointer;
+    margin-right: 3.7rem;
+    font-size: 1.25rem;
+}
+
+.cCustom_CoreLayout .flowruntimeBody .slds-button_brand {
+    margin-top: 1.5rem;
+}
+
+@media (max-width: 669px) {
+    .cCustom_CoreLayout .header-top {
+        display: flex !important;
+    }
+}
+
+@media (min-width: 48em) {
+    .cCustom_CoreLayout .headerContent {
+        margin-top: -30px;
+    }
+}
+
+
+@media (min-width: 64em) {
+    .cCustom_CoreLayout .logoContainer {
+        padding-top: 30px;
+    }
+
+    .cCustom_CoreLayout .headerContent {
+        margin-top: -48px;
+    }
+}
+
+
+/* START Common Progress Bar styles */
+
+
+
+.cCFSuiteStaticPath .steps-container .dynamic-step {
+    display: inline-block;
+    font-size: 0.95rem;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: top;
+    width: 25%;
+}
+
+.cCFSuiteStaticPath .steps-container .step-label {
+    color: #274892;
+    font-weight: 700;
+    font-size: 0.9rem;
+    position: relative;
+    top: -10px;
+}
+
+.cCFSuiteStaticPath .steps-container .step-label.inactive {
+    color: #757575;
+    font-weight: 500;
+}
+
+.cCFSuiteStaticPath .steps-container .line-wrapper .line-left.inactive,
+.cCFSuiteStaticPath .steps-container .line-wrapper .line-right.inactive {
+    border-bottom: 3px dotted #e1e1e1 !important;
+}
+
+.cCFSuiteStaticPath .steps-container .line-wrapper .line-left,
+.cCFSuiteStaticPath .steps-container .line-wrapper .line-right {
+    border-bottom: 3px dotted;
+}
+
+.cCFSuiteStaticPath .steps-container .line-wrapper .line-right {
+    right: 4px;
+}
+
+.cCFSuiteStaticPath .steps-container .line-wrapper .step-bullet {
+    font-size: 1.65rem;
+    position: relative;
+    padding: 0 10px;
+    top: -19px;
+    z-index: 1;
+}
+
+.steps-container .step-bullet i.fa-circle-check {
+    color: #274892;
+}
+
+/* END Common Progress Bar styles */
+
+/* START Flow styles */
+
+.flowruntimeBody .field-element .container .slds-form-element__control {
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: .4rem 1rem .7rem;
+}
+
+.flowruntimeBody .slds-radio [type=radio]+.slds-radio__label .slds-radio_faux {
+    margin-right: 12px;
+    border: 2px solid #b7b7b7;
+}
+
+.flowruntimeBody input,
+.flowruntimeBody select,
+.flowruntimeBody .search_input .slds-form-element__control,
+.flowruntimeBody .search_input .slds-combobox__input {
+    border-radius: 4px;
+    border: 1px solid #b7b7b7;
+    min-height: 50px;
+    font-size: 1rem !important;
+}
+
+.flowruntimeBody .slds-radio {
+    margin-top: 0.5rem;
+}
+
+.cCustom_CoreLayout .flowruntimeBody .flowruntime-input-label,
+.cCustom_CoreLayout .flowruntimeBody .flowruntime-input .flowruntime-input-label,
+.cCustom_CoreLayout .flowruntimeBody .slds-form-element__label {
+    display: none;
+}
+
+.flowruntimeBody .flowruntime-input .slds-form-element__label.slds-rich-text-editor__output,
+.flowruntimeBody .flowruntime-input .flowruntime-input-label.flowruntime-inline {
+    display: block;
+}
+
+.flowruntimeBody .slds-checkbox__label .slds-form-element__label {
+    display: inline-block;
+}
+
+
+.flowruntimeBody .slds-form-element__legend {
+    font-weight: normal;
+}
+
+.flow-form {
+    margin-top: 1.5rem;
+    margin-bottom: .5rem;
+}
+
+.flow-form_label {
+    margin-bottom: 0.4rem;
+    -webkit-font-smoothing: antialiased;
+    font-size: 1.1rem;
+    color: #1F1F1F;
+    font-family: 'Dax';
+    font-weight: 600;
+}
+
+.flow-form .label_req {
+    color: #878787;
+    text-transform: uppercase;
+    font-size: .71rem;
+    letter-spacing: .04rem;
+    position: relative;
+    top: -1px;
+}
+
+.flowruntimeBody .slds-radio .slds-form-element__label {
+    display: inherit;
+}
+
+.flowruntimeBody .field-element .container .flowruntime-input .textarea-container,
+.flowruntimeBody .field-element .container .file-upload-lwc .slds-form-element__control,
+.flowruntimeBody part[input-text] slds-form-element__control,
+.cfsuite2FlowQuestionsCaseContactInfo .slds-form-element__control,
+.flowruntimeBody .field-element .container .flowruntime-input .slds-form-element__control,
+.flowruntimeBody .field-element .container .slds-form-element .slds-form-element__control,
+.flowruntimeBody .field-element .container for[combobox-input-23] .slds-form-element__control,
+.contact-cont .flowruntimeBody .field-element .container .slds-form-element__control {
+    border: none;
+    border-radius: 4px;
+    padding: 0;
+}
+
+.flowruntimeBody .flowruntime-section-column {
+    margin-bottom: 0;
+}
+
+.cCustom_CoreLayout .flowruntimeBody .slds-rich-text-editor__output strong {
+    text-align: center;
+    font-size: 2.3rem;
+    font-weight: 600;
+    color: #0754B0;
+    display: block;
+    padding-bottom: 1.5rem;
+    font-family: 'Dax';
+    line-height: 35px;
+    font-size: 19px;
+}
+
+.cCustom_CoreLayout .flowruntimeBody .flow-form_subline .slds-rich-text-editor__output p,
+.cCustom_CoreLayout .flowruntimeBody .readonly_des .slds-rich-text-editor__output p,
+.cCustom_CoreLayout .flowruntimeBody .flowruntime-input-error .slds-rich-text-editor__output p {
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: #404040;
+    text-align: left;
+}
+
+.cCustom_CoreLayout .flowruntimeBody .slds-rich-text-editor__output p {
+    font-weight: 400;
+    color: #656565;
+    line-height: 38px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.cCustomLayoutNoImage .cfsuite1LaunchRequestSubmissionFlow .flowruntimeBody__lwc {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* Flow thank you styling */
+
+.cCustom_CoreLayout .thankyou-title {
+    font-size: 1.5rem;
+    color: #0B4892;
+    text-align: center;
+    margin-bottom: 0;
+    font-weight: 600;
+    margin-top: 4rem;
+}
+
+.cCustom_CoreLayout .thankyou-events h2 {
+    font-size: 1.2rem;
+    color: #0B4892;
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.cCustom_CoreLayout .thankyou-events h3 {
+    font-size: 1.2rem;
+    color: #000;
+    font-weight: 600;
+}
+
+.cCustom_CoreLayout .thankyou-events .events-text-info {
+    border-top: 1px solid #E4E4E4;
+}
+
+.cCustom_CoreLayout .thankyou-events .events-text-info p {
+    color: #656565;
+}
+
+.cCustom_CoreLayout .thankyou-events .events-cards {
+    background-color: #F6F6F6;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+
+
+.cCustom_CoreLayout .thankyou-events .events-cards i {
+    color: #0B4892;
+}
+
+.cCustom_CoreLayout .thankyou-events a {
+    font-weight: 600;
+}
+
+.thankyou-title:before {
+    content: "\f058";
+    font-family: "Font Awesome 6 Pro";
+    font-weight: 400;
+    position: absolute;
+    left: calc(50% - 1.25rem);
+    right: 50%;
+    font-weight: 700;
+    font-size: 2.5rem;
+    top: 2rem;
+}
+
+
+/* END Flow styles */
+
+
+/* Custom Core Theme footer styling start */
+
+.custom-core-footer {
+    margin-top: 5rem;
+    background-color: #0B4892;
+    color: #fff;
+}
+
+.custom-core-footer p,
+.custom-core-footer a {
+    color: #fff !important;
+    font-size: 1rem;
+    text-decoration: none;
+    width: auto;
+}
+
+.custom-core-footer p~a {
+    text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+
+    .custom-core-footer .container div,
+    .custom-core-footer p {
+        display: block;
+    }
+
+    .custom-core-footer p {
+        margin: 1rem 0;
+    }
+}
+
+/* Custom Core Theme Header Start */
+
+
+.cCustom_CoreLayout .container.header-top {
+    width: 1180px;
+    max-width: 100%;
+}
+
+.cCustom_CoreLayout .logo-wrapper {
+    margin-bottom: 0;
+    position: relative;
+    z-index: 1;
+    display: flex;
+}
+
+.cCustom_CoreLayout .logo-wrapper .first-logo img {
+    width: 210px;
+    margin-right: 1rem;
+}
+
+.cCustom_CoreLayout .logo-wrapper p {
+    position: absolute;
+    top: 14px;
+    left: -95px;
+    font-size: 15px;
+}
+
+.cHeaderMobile .first-logo {
+    display: none;
+}
+
+.cCustom_CoreLayout .cHeaderMobile {
+    background-color: #fff;
+}
+
+.cCustom_CoreLayout .cHeaderMobile .header__logo-wrapper {
+    display: flex;
+}
+
+.cCustom_CoreLayout .cHeaderMobile .first-logo {
+    display: block;
+    z-index: 9;
+    margin-top: 1rem;
+}
+
+.cCustom_CoreLayout .cHeaderMobile .first-logo img {
+    width: 160px;
+    margin-right: 0.5rem;
+    margin-left: -7px;
+}
+
+.cCustom_CoreLayout .cHeaderMobile .btn-login {
+    color: #274892;
+    margin-top: 28px;
+}
+
+.cCustom_CoreLayout .cHeaderMobile .logoContainer {
+    width: 77px;
+}
+
+.cCustom_CoreLayout .cHeaderMobile .logoContainer {
+    margin-top: 16px;
+    margin-bottom: 0px;
+}
+
+@media (max-width: 48em) {
+    .cfsuite1RequestDetail .slds-text-align_right .status-sm {
+        display: none;
+    }
+
+    .cfsuite1RequestDetail .slds-text-align_right .slds-show_medium {
+        display: block !important;
+        margin-top: 1.5rem;
+    }
+
+    .cfsuite1RequestDetail .cfsuite1ProgressIndicator .steps-container {
+        text-align: left !important;
+    }
+}
+
+.cfsuite1ProgressIndicator .steps-wrapper .steps-container .step:nth-child(3) .step-label {
+    display: none;
+}
+
+/*
+.cfsuite1ProgressIndicator .steps-wrapper .steps-container .step:nth-child(3)::after {
+content: 'Closed';
+        color: #505050;
+    font-weight: 600;
+} */
+
+
+.steps-container .step-label.inactive {
+    color: #757575;
+}
+
+.cfsuite1ProgressIndicator .steps-wrapper .steps-container .step:nth-child(3) .step-bullet::after {
+    content: 'Closed';
+    font-weight: 600;
+    font-size: 0.875rem;
+    position: absolute;
+    top: 36px;
+    left: -9px;
+}
+
+.cfsuite1ProgressIndicator .steps-wrapper .steps-container .step:nth-child(3) .step-bullet.inactive::after {
+    color: #757575;
+}
+
+.cfsuite1ProgressIndicator .steps-wrapper .steps-container .step:nth-child(3) .step-bullet:not(.inactive)::after {
+    color: #0b4892;
+}
+
+
+.slds-global-navigation {
+    display: none !important;
+    /* Hide the bottom navigation bar */
+}
+
+/* display the "what is your business address" part field name. */
+ .cCustom_CoreLayout .flowruntimeBody .container.slds-m-bottom_x-small .slds-form-element.slds-form-element_compound.slds-form-element_address .slds-form-element.slds-size_6-of-6 .slds-form-element__label, .cCustom_CoreLayout .flowruntimeBody .slds-form-element.slds-form-element_compound.slds-form-element_address .slds-form-element__row .slds-form-element__label.slds-no-flex {
+    display: flex;
+    font-size: 1.1rem;
+    color: #1F1F1F;
+    font-family: 'Dax';
+    font-weight: 600;
+    margin-top: 1.5rem;
+    margin-bottom: .5rem;
+}
+
+/* change the font size of the "street" field to make it same size as the rest */
+.flowruntimeBody .slds-form-element.slds-form-element_compound.slds-form-element_address .slds-form-element__control.slds-grow.textarea-container .slds-textarea{
+    font-size:1rem;
+}

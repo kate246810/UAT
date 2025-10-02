@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>57.0</apiVersion>
+    <isExposed>true</isExposed>
+    <description>This component can be use where read-only field is required in salesforce screen flow</description>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="labelField" type="String" label="Label Field" description="Value of the label field."/>
+            <property name="labelType" label="Label Type" type="String" description="Type of the label field."/>
+            <property name="isError" label="Is Error" type="Boolean" default="false" description="Indicates if the label type is Error."/>
+            <property name="isInformation" label="Is Information" type="Boolean" default="false" description="Indicates if the label type is Information."/>
+            <property name="isInformationWithMargin" label="Is Information With Margin" type="Boolean" default="false" description="Indicates if the label type is Information with Margin."/>
+            <property name="isDescription" label="Is Description" type="Boolean" default="false" description="Indicates if the label type is Description."/>
+            <property name="isTip" label="Is Tip" type="Boolean" default="false" description="Indicates if the label type is Tip."/>
+            <property name="isTitle" label="Is Title" type="Boolean" default="false" description="Indicates if the label type is Title."/>
+      </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

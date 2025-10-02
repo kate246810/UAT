@@ -1,0 +1,114 @@
+<!--
+  @description       : 
+  @author            : Hugh Wheeler
+  @group             : 
+  @last modified on  : 09-07-2022
+  @last modified by  : ChangeMeIn@UserSettingsUnder.SFDoc
+  Modifications Log 
+  Ver   Date         Author         Modification
+  1.0   10-28-2020   Hugh Wheeler   Initial Version
+-->
+<aura:component  implements="forceCommunity:availableForAllPageTypes,flexipage:availableForAllPageTypes" access="global">
+
+    
+    <aura:attribute name="visibleBoxList" type="List" />
+    <aura:attribute name="Box1Order" type="String" access="global" default="1"/>
+    <aura:attribute name="Box1Title" type="String" access="global" default=""/>
+    <aura:attribute name="Box1Link" type="String" access="global" />
+
+    <aura:attribute name="Box1HoverText" type="String" access="global" />
+    <aura:attribute name="Box2Order" type="String" access="global" default="2"/>
+    <aura:attribute name="Box2Title" type="String" access="global" />
+    <aura:attribute name="Box2Link" type="String" access="global" />
+
+    <aura:attribute name="Box2HoverText" type="String" access="global" />
+    <aura:attribute name="Box3Order" type="String" access="global" default="3"/>
+    <aura:attribute name="Box3Title" type="String" access="global" />
+    <aura:attribute name="Box3Link" type="String" access="global" />
+
+    <aura:attribute name="Box3HoverText" type="String" access="global" />
+    <aura:attribute name="Box4Order" type="String" access="global" default="4"/>
+    <aura:attribute name="Box4Title" type="String" access="global" />
+    <aura:attribute name="Box4Link" type="String" access="global" />
+
+    <aura:attribute name="Box4HoverText" type="String" access="global" />
+    <aura:attribute name="Box5Order" type="String" access="global" default="5"/>
+    <aura:attribute name="Box5Title" type="String" access="global" />
+    <aura:attribute name="Box5Link" type="String" access="global" />
+
+    <aura:attribute name="Box5HoverText" type="String" access="global" />
+    <aura:attribute name="Box6Order" type="String" access="global" default="6"/>
+    <aura:attribute name="Box6Title" type="String" access="global" />
+    <aura:attribute name="Box6Link" type="String" access="global" />
+
+    <aura:attribute name="Box6HoverText" type="String" access="global" />
+    <aura:attribute name="Box7Order" type="String" access="global" default="7"/>
+    <aura:attribute name="Box7Title" type="String" access="global" />
+    <aura:attribute name="Box7Link" type="String" access="global" />
+
+    <aura:attribute name="Box7HoverText" type="String" access="global" />
+    <aura:attribute name="Box8Order" type="String" access="global" default="8"/>
+    <aura:attribute name="Box8Title" type="String" access="global" />
+    <aura:attribute name="Box8Link" type="String" access="global" />
+
+    <aura:attribute name="Box8HoverText" type="String" access="global" />
+    <aura:attribute name="Box9Order" type="String" access="global" default="9"/>
+    <aura:attribute name="Box9Title" type="String" access="global" />
+    <aura:attribute name="Box9Link" type="String" access="global" />
+
+    <aura:attribute name="Box9HoverText" type="String" access="global" />
+    
+    <aura:attribute name="Box10Order" type="String" access="global" default="10"/>
+    <aura:attribute name="Box10Title" type="String" access="global" />
+    <aura:attribute name="Box10Link" type="String" access="global" />
+
+    <aura:attribute name="Box10HoverText" type="String" access="global" />
+    <aura:attribute name="Box11Order" type="String" access="global" default="11"/>
+    <aura:attribute name="Box11Title" type="String" access="global" />
+    <aura:attribute name="Box11Link" type="String" access="global" />
+
+    <aura:attribute name="Box11HoverText" type="String" access="global" />
+    <aura:attribute name="Box12Order" type="String" access="global" default="12"/>
+    <aura:attribute name="Box12Title" type="String" access="global" />
+    <aura:attribute name="Box12Link" type="String" access="global" />
+
+    <aura:attribute name="Box12HoverText" type="String" access="global" />
+
+    <aura:attribute name="TitleText" type="String" access="global" />
+
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}" />
+    
+    <div>
+        <div class="ShowTrendingCategories">
+        <h2>{!v.TitleText}</h2>
+        <div role="list" class="slds-grid slds-wrap">
+            
+            <aura:iteration items="{!v.visibleBoxList}" var="vb">
+                <aura:if isTrue="{!and(vb.boxTitle != '', vb.boxLink != '') }">
+                    <div role="listitem">
+                        
+                        <a href="{! vb.boxLink }">
+                          
+                            
+                                <div class="item">
+                                    
+                                    	<div class="">{! vb.boxTitle} <span class="sr-only">
+                                        {!vb.boxHoverText}
+                                    </span></div>
+                                   
+                                </div>
+                                     
+
+                            
+                   
+                                </a>
+                       
+                        
+                    </div>
+                </aura:if>
+            </aura:iteration>
+        </div>
+       
+    </div>
+        </div>
+</aura:component>

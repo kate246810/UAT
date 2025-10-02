@@ -1,0 +1,320 @@
+.THIS .tableSection {
+  font-size: 0.935rem;
+  padding-top: 1rem;
+}
+
+.THIS .select-Filter .slds-form-element__label {
+  display: none;
+}
+
+.THIS .tableLink {
+  display: contents;
+}
+
+.THIS .select-Filter .slds-form-element__control {
+  width: 100%;
+}
+
+.THIS .select-Filter select {
+  height: 38px;
+  border-radius: 3px;
+  max-width: 280px;
+}
+
+.THIS .mobile-display-only .select-Filter {
+  padding-left: 7px;
+  padding-right: 8px;
+}
+
+.THIS .slds-show-error-message {
+  font-size: 0.8rem;
+  color: #000;
+  font-weight: 600;
+  padding-bottom: 0;
+}
+
+.THIS .slds-hide-error-message {
+  display: none;
+}
+
+.THIS .res-btn .res-buttonClass {
+  background: transparent;
+  color: #000;
+  text-align: left;
+  padding: 0;
+  box-shadow: none;
+  font-size: 15px;
+  z-index: 1;
+  width: auto;
+  margin: 4px 0 0;
+  border: none;
+}
+
+@media (max-width: 580px) {
+  .THIS .select-Filter .slds-select {
+    height: 42px;
+  }
+  .THIS .select-Filter .slds-select_container {
+    margin-top: 5px;
+  }
+}
+
+@media t(mqSmall) {
+  .THIS .main-container {
+    padding-right: 0;
+  }
+}
+
+.THIS .filter-actions {
+  display: inline-block;
+}
+
+/***www-start***/
+
+@media (max-width: 768px) {
+  .THIS .slds-button:focus,
+  .THIS .btn-customstd:focus {
+    outline-color: 0;
+  }
+  .THIS .slds-modal__container .slds-button {
+    width: 100%;
+  }
+  .THIS .slds-modal__content {
+    padding: 0px;
+  }
+  .THIS .btn-pagination {
+    color: #000;
+  }
+  .THIS .filter-toggler {
+    display: none;
+  }
+  .THIS .dropdown .dropdown-item .slds-button,
+  .THIS .dropdown .dropdown-item .btn-customstd,
+  .THIS .dropdown .dropdown-mobile-footer-item .slds-section__title-action,
+  .THIS .dropdown .dropdown-mobile-footer-item .btn-customstd {
+    text-align: left;
+    color: #000;
+    margin-top: 0;
+    font-family: "Open Sans";
+    font-weight: 600;
+    font-size: 1rem;
+  }
+  .THIS .dropdown .dropdown-item .slds-button:focus {
+    outline: none !important;
+    box-shadow: none;
+    background: transparent;
+  }
+}
+
+/*Desktop and Mobile Menus*/
+.THIS .toolBar.container {
+  width: 1170px;
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.THIS .toolBar,
+.THIS .toolBar > .container {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+  .THIS .toolBar,
+  .THIS .toolBar > .container {
+    display: block;
+    padding-right: 0;
+  }
+
+  .THIS .toolBar .toolBar-btn-row {
+    margin: 0 5px 0 5px;
+    display: inline-block;
+    min-width: 210px;
+  }
+}
+
+.THIS .toolBar .toolBar-header {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .THIS .toolBar .toolBar-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+  }
+}
+
+.THIS .phone-toolBar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .THIS .phone-toolBar {
+    display: block;
+  }
+}
+
+.THIS .toolBar .toolBar-header .toolBar-toggler {
+  cursor: pointer;
+  display: none;
+  outline: none;
+  font-size: 1.4rem;
+  padding: 0;
+  border-radius: 3px;
+  color: #000;
+  width: 42px;
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  .THIS .toolBar .toolBar-header .toolBar-toggler {
+    display: block;
+  }
+}
+
+.THIS .toolBar .toolBar-header > a {
+  font-weight: 500;
+  color: #3c4250;
+}
+
+.THIS .toolBar .toolBar-menu .toolBar-nav .dropdown .dropdown-item {
+  margin: 10px;
+}
+.THIS .resource-modal {
+  display: none;
+  z-index: -1;
+}
+
+/***styling for mobile menu***/
+
+.THIS .resource-modal .slds-section__title-action {
+  padding: 0px;
+}
+
+.THIS .resource-modal .slds-section__title-action:hover {
+  background: none;
+}
+
+.THIS .dropdown-item {
+  border-bottom: 1px solid #eee;
+}
+
+.THIS .resource-modal .slds-form-element__label {
+  font-size: 15px;
+}
+
+.THIS .resource-modal .btn-close {
+  position: absolute;
+  right: 23px;
+}
+.THIS .resource-modal .btn-close i {
+  font-size: 1rem;
+        color: #000;
+}
+
+/* .THIS .slds-button_neutral {
+    color: #fff;
+    border: none;
+} */
+
+.THIS .dropdown-mobile-footer-item .slds-button_neutral,
+.THIS .dropdown-mobile-footer-item .slds-button_brand {
+	margin-top: 0px;
+}
+
+@media (max-width: 768px) {
+  .THIS .resource-modal {
+    height: 100%;
+    position: fixed;
+    z-index: -1;
+    top: -16%;
+    left: 0;
+    display: none;
+  }
+  .THIS .slds-modal__header h1 {
+    font-size: 1.2em;
+    padding-top: 0;
+    font-weight: normal;
+  }
+
+  .THIS .slds-section__title .slds-section__title-action-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .THIS .slds-modal__container {
+    position: relative;
+    top: 16%;
+    width: 100%;
+    height: 100%;
+    padding: 0px;
+    margin: 0px;
+  }
+
+  .THIS .slds-modal__header {
+    border-bottom-style: hidden;
+    border-radius: 0;
+    padding-left: 12px;
+  }
+
+  .THIS .slds-modal__content {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  .THIS .dropdown {
+    list-style: none;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .THIS .dropdown .dropdown-item {
+    padding: 8px 12px;
+  }
+
+  .THIS .toolBar .toolBar-header h4 {
+    font-size: 1.05rem;
+  }
+
+  .THIS .mobile-margin {
+    margin: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+  }
+
+  .THIS
+    .dropdown-item
+    .slds-m-left_xx-large
+    .slds-form-element
+    .slds-form-element__control
+    .slds-grid
+    .slds-form-element__label {
+    width: 70vw;
+  }
+
+  .THIS .dropdown-mobile-footer-item {
+    margin-top: auto;
+    text-align: center;
+    box-shadow: 0px -2px 11px #ccc;
+  }
+
+  .THIS .dropdown-mobile-footer-item .slds-grid {
+    padding: 20px 12px;
+  }
+}
+
+/***www-end***/

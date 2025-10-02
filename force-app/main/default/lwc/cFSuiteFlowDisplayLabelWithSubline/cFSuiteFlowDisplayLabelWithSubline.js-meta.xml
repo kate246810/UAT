@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>57.0</apiVersion>
+    <isExposed>true</isExposed>
+    <description>This component can be use where read-only field is required in salesforce screen flow</description>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="labelField" type="String" label="Label Field" description="Value of the label field."/>
+            <property name="subline" type="String" label="Subline" description="Value of the subline."/>
+            <property name="isRequired" label="Is Required" type="Boolean" default="true" description="Indicates if the field type is Required."/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

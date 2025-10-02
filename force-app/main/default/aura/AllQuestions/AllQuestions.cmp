@@ -1,0 +1,368 @@
+<!--
+  @description       : 
+  @author            : Hugh Wheeler
+  @group             : 
+  @last modified on  : 26-09-2023
+  @last modified by  : Mansoor
+-->
+<aura:component controller="CaseController" implements="force:appHostable,flexipage:availableForAllPageTypes,forceCommunity:availableForAllPageTypes" access="global">
+    <!-- Attributes -->
+    <aura:attribute name="requests" type="Case[]" />
+    <aura:attribute name="requestsClosed" type="Case[]" />
+    <aura:attribute name="allRequests" type="Case[]" />
+    <aura:attribute name="ascSorted" type="Boolean" default="true"  />
+    <aura:attribute name="keyField" type="String" default="id"/>
+    <aura:attribute name="closedStatus" type="String"/>
+    <aura:attribute name="hideCheckboxColumn" type="Boolean" default="true"/>
+    <aura:attribute name="columns" type="object" />
+    <aura:attribute name="customSettings" type="Object"/>
+    <aura:attribute name="sortedBy" type="String" default="caseNumber"/>
+    <aura:attribute name="sortedDirection" type="String" default="asc"/>
+    
+    <aura:attribute name="username" type="User[]" />
+    <aura:attribute name="selectedUserName" type="String" default="All" />
+    <aura:attribute name="status" type="String" default="allview" />
+    <aura:attribute name="status1" type="String" />
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}" />
+    <aura:handler name="change" value="{!v.status}" action="{!c.handleChange}"/>
+    <aura:handler name="change" value="{!v.status1}" action="{!c.handleChange1}"/>
+
+    <aura:attribute name="department" type="List" />
+    <aura:attribute name="selectedDepartment" type="String" />
+    <aura:attribute name="filterStatus" type="List" />
+    <aura:attribute name="selectedStatusValue" type="String" />
+    <aura:attribute name="dateRange" type="List" />
+    <aura:attribute name="selectedDateRange" type="String" />
+    <aura:attribute name="page" type="String"/>
+    <aura:attribute name="filteredRequests" type="List" />
+    <aura:attribute name="startDueDate" type="Date" />
+    <aura:attribute name="endDueDate" type="Date" />
+    <aura:attribute name="showErrorMessage" type="Boolean" default="false"  />
+    <aura:attribute name="showRestFilter" type="Boolean" default="false"  />
+    <aura:attribute name="showModal" type="Boolean" default="false" />
+    
+    <aura:attribute name="CurrentUserAccount" type="String"/>
+
+    <aura:attribute name="paginationList" type="Case[]" />
+    <aura:attribute name="paginationListShared" type="Case[]" />
+    <aura:attribute name="currentPage" type="Integer" default="1" />
+    <aura:attribute name="caseList" type="Case[]" />
+    <aura:attribute name="caseListShared" type="Case[]" />
+    <aura:attribute name="pageSize" type="Integer" default="5" />
+    <aura:attribute name="totalSize" type="Integer" />
+    <aura:attribute name="start" type="Integer" />
+    <aura:attribute name="end" type="Integer" />
+    
+    <aura:handler name="change" value="{!v.selectedDepartment}" action="{!c.handleAttributeChange}" />
+    <aura:handler name="change" value="{!v.selectedDateRange}" action="{!c.handleAttributeChange}" />
+    <aura:handler name="change" value="{!v.selectedStatusValue}" action="{!c.handleAttributeChange}" />
+
+    <!--<c:TBanner aura:id="TBanner" />-->
+    <div>
+       
+        
+        <div class="requests">
+            <aura:if isTrue="{!v.page == 'my-questions'}">
+
+                <div class="tabset">
+                <h1 class="slds-p-top_large">My questions</h1> 
+                    <div>
+                        <!--www-start-->
+                        <div class="phone-toolBar">
+                            <!-- More Filter Button -->
+                            <div class="toolBar slds-text-align_left date" id="toolBarMenu">
+                                <div class="container">
+            
+                                    <div class="toolBar-header">
+                                        <div class="slds-button toolBar-toggler dropdown-toggler"
+                                            onclick="{! c.openFilters }">
+                                            <i class="fa-regular fa-filter"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--www-end-->
+            
+                        <div class="filter-actions filter-toggler">
+                            <div class="slds-grid slds-wrap slds-gutters slds-m-top_small">
+                                <div class="slds-col slds-grow-none slds-p-left_medium slds-p-top_x-small">
+                                <p><strong>Filter by</strong></p>
+                                </div>
+                                <div class="slds-col slds-grow-none">
+                                    <lightning:select class="select-Filter" aura:id="DepartmentId" value="{!v.selectedDepartment}" onchange="{!c.filterSelect}">
+                                        <!-- <option hidden="hidden" selected="selected" value="selectSavedFilter">Select Saved Filter</option> -->
+                                        <option value="">Logged By</option>
+                                        <aura:iteration items="{!v.department}" var="option">
+                                            <option text="{!option}" value="{!option}"></option>
+                                        </aura:iteration>
+                                    </lightning:select>
+                                </div>
+                                <div class="slds-col slds-grow-none">
+                                    <lightning:select class="select-Filter" aura:id="dateId" value="{!v.selectedDateRange}" onchange="{!c.filterSelect}">
+                                        <!-- <option hidden="hidden" selected="selected" value="selectSavedFilter">Select Saved Filter</option> -->
+                                        <option value="">Date</option>
+                                        <aura:iteration items="{!v.dateRange}" var="option">
+                                            <option text="{!option}" value="{!option}"></option>
+                                        </aura:iteration>
+                                    </lightning:select>
+                                </div>
+                            
+                                <div class="slds-col slds-grow-none">
+                                    <lightning:select class="select-Filter" aura:id="StatusId" value="{!v.selectedStatusValue}" onchange="{!c.filterSelect}">
+                                        <!-- <option hidden="hidden" selected="selected" value="selectSavedFilter">Select Saved Filter</option> -->
+                                        <option value="">Status</option>
+                                        <aura:iteration items="{!v.filterStatus}" var="option">
+                                            <option text="{!option}" value="{!option}"></option>
+                                        </aura:iteration>
+                                    </lightning:select>
+                                </div>
+
+                                <div class="slds-col slds-grow-none">
+                                    <aura:if isTrue="{!v.showRestFilter}">
+                                        <div class="res-btn">
+                                            <lightning:button
+                                                label="{!v.buttonLabel}"
+                                                onclick="{!c.resetFilters}"
+                                                class="res-buttonClass">
+                                                Reset filter
+                                            </lightning:button>
+                                        </div>
+                                    </aura:if>
+                                </div>
+                            </div>
+            
+                        </div> 
+                    </div>
+                    <div class="tableSection slds-scrollable--x">
+                        
+                        <table class="slds-table slds-table--bordered">
+                            <thead>
+                                <tr>
+                                    <th scope="col"><span class="slds-truncate" data-col="caseNumber" data-dir="asc" onclick="{! c.updateColumnSorting}">Case # </span>
+                                        <aura:if isTrue="{! and(v.sortedBy == 'caseNumber', v.sortedDirection == 'asc')}">
+                                            <i class="fas fa-arrow-down"></i>
+                                            <aura:set attribute="else">
+                                                <aura:if isTrue="{! and(v.sortedBy == 'caseNumber', v.sortedDirection == 'desc')}">
+                                                    <i class="fas fa-arrow-up"></i>
+                                                </aura:if>
+                                            </aura:set>
+                                        </aura:if>
+                                    </th>
+                                    
+
+                                    
+
+
+                                    <th scope="col"><span class="slds-truncate" data-col="question" data-dir="asc" onclick="{! c.updateColumnSorting}">Question </span>
+                                        <aura:if isTrue="{! and(v.sortedBy == 'question', v.sortedDirection == 'asc')}">
+                                            <i class="fas fa-arrow-down"></i>
+                                            <aura:set attribute="else">
+                                                <aura:if isTrue="{! and(v.sortedBy == 'question', v.sortedDirection == 'desc')}">
+                                                    <i class="fas fa-arrow-up"></i>
+                                                </aura:if>
+                                            </aura:set>
+                                        </aura:if>
+                                    </th>
+
+                                    <th class="slds-show_medium" scope="col" style="width:9rem"><span class="slds-truncate" data-col="lodgedDate" onclick="{! c.updateColumnSorting}">Submitted</span>
+                                        <aura:if isTrue="{! and(v.sortedBy == 'lodgedDate', v.sortedDirection == 'asc')}">
+                                            <i class="fas fa-arrow-down"></i>
+                                            <aura:set attribute="else">
+                                                <aura:if isTrue="{! and(v.sortedBy == 'lodgedDate', v.sortedDirection == 'desc')}">
+                                                    <i class="fas fa-arrow-up"></i>
+                                                </aura:if>
+                                            </aura:set>
+                                        </aura:if>
+                                    </th>
+                                    <th class="slds-show_medium" scope="col" style="width:9rem"><span class="slds-truncate" data-col="sla" data-dir="asc" onclick="{! c.updateColumnSorting}">Due</span>
+                                        <aura:if isTrue="{! and(v.sortedBy == 'sla', v.sortedDirection == 'asc')}">
+                                            <i class="fas fa-arrow-down"></i>
+                                            <aura:set attribute="else">
+                                                <aura:if isTrue="{! and(v.sortedBy == 'sla', v.sortedDirection == 'desc')}">
+                                                    <i class="fas fa-arrow-up"></i>
+                                                </aura:if>
+                                            </aura:set>
+                                        </aura:if>
+                                    </th>
+                                    <th scope="col" style="width:9rem"><span class="slds-truncate" data-col="status" data-dir="asc" onclick="{! c.updateColumnSorting}">Status</span>
+                                        <aura:if isTrue="{! and(v.sortedBy == 'status', v.sortedDirection == 'asc')}">
+                                            <i class="fas fa-arrow-down"></i>
+                                            <aura:set attribute="else">
+                                                <aura:if isTrue="{! and(v.sortedBy == 'status', v.sortedDirection == 'desc')}">
+                                                    <i class="fas fa-arrow-up"></i>
+                                                </aura:if>
+                                            </aura:set>
+                                        </aura:if>
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <aura:if isTrue="{!not(empty(v.filteredRequests))}">
+                                        <aura:iteration items="{!v.filteredRequests }" var="fc">
+                                            <a class="tableLink" href="{! v.customSettings.cfsuite1__Case_Details_URL__c + '?recordId=' + fc.id  + '&amp;back=myQuestions'}">
+                                                <tr>
+                                                    <!-- <td><a href="{! '/s/councillor-question-details?recordId=' + c.id}"><ui:outputText value="{!c.caseNumber}" /></a></td> -->
+                                                    <td><ui:outputText value="{!fc.caseNumber}" /></td>
+                                                    <!-- <td><ui:outputText value="{!c.category}" /></td> -->
+                                                    <!-- <td class="slds-show_medium"><ui:outputText value="{!fc.department}" /></td> -->
+                                                    <td><p class="{! v.showErrorMessage ? 'slds-show-error-message' : 'slds-hide-error-message' }">No items to display.</p><ui:outputText value="{!fc.question}" /></td>
+                                                    <td class="slds-show_medium"><ui:outputDate value="{!fc.lodgedDate}" format="dd MMM yyyy" /></td>
+                                                    <td class="slds-show_medium"><ui:outputDate value="{!fc.sla}" format="dd MMM yyyy" /></td>
+                                                    <td><ui:outputText value="{!fc.status}" /></td>
+                                                    
+                                                </tr>
+                                            </a>  
+                                        </aura:iteration>
+                                        
+                                        <aura:set attribute="else">
+                                            <aura:iteration items="{!v.allRequests}" var="c">
+                                                <a class="tableLink" href="{! v.customSettings.cfsuite1__Case_Details_URL__c + '?recordId=' + c.id  + '&amp;back=myQuestions'}">
+                                                    <tr>
+                                                        <!-- <td><a href="{! '/s/councillor-question-details?recordId=' + c.id}"><ui:outputText value="{!c.caseNumber}" /></a></td> -->
+                                                        <!-- <td><a href="{! v.customSettings.cfsuite1__Case_Details_URL__c + '?recordId=' + c.id  + '&amp;back=myQuestions'}"><ui:outputText value="{!c.caseNumber}" /></a></td> -->
+                                                        <td><ui:outputText value="{!c.caseNumber}" /></td>
+                                                        <!-- <td><ui:outputText value="{!c.category}" /></td> -->
+                                                        <!-- <td class="slds-show_medium"><ui:outputText value="{!c.department}" /></td> -->
+                                                        <td><ui:outputText value="{!c.question}" /></td>
+                                                        <td class="slds-show_medium"><ui:outputDate value="{!c.lodgedDate}" format="dd MMM yyyy" /></td>
+                                                        <td class="slds-show_medium"><ui:outputDate value="{!c.sla}" format="dd MMM yyyy" /></td>
+                                                        <td><ui:outputText value="{!c.status}" /></td>
+                                                    </tr>
+                                                </a>
+                                            </aura:iteration>
+                                        </aura:set>
+                                </aura:if>
+                            </tbody>
+                        </table>
+                       
+                    </div>
+                </div>
+            </aura:if>
+            
+        </div>
+        <c:ThankYouButtons></c:ThankYouButtons>
+         <!-- filters modal -->
+         <aura:if isTrue="{!v.showModal}">
+            <div role="dialog" tabindex="-1" aura:id="filtersModalBox" class="slds-modal resource-modal">
+                <div class="slds-modal__container">
+                    <div class="slds-grid slds-wrap slds-p-top_x-large slds-modal__header">
+                    <div class="slds-col slds-size_1-of-2 slds-text-align_left">
+                        <h1 class="slds-text-heading_medium">Filter by</h1>
+                    </div> 
+                    <div class="slds-col slds-size_1-of-2 slds-text-align_right">
+                        <!-- <lightning:buttonIcon class="slds-button slds-button_icon btn-close slds-button_icon-bare" iconName="utility:close" variant="bare"
+                            onclick="{! c.onCloseFiltersModal }" alternativeText="Close" /> -->
+                            <a class="btn-close" onclick="{! c.onCloseFiltersModal }" ><i class="fa-solid fa-xmark"></i></a>
+                    </div>
+                    </div>
+                    <div class="slds-modal__content">
+                        <ul class="dropdown">
+                            <!-- Department start -->
+                            <li class="dropdown-item">
+                                <div class="slds-section slds-is-open animate" aura:id="Department_mobile">
+                                    <h3 class="slds-section__title ">
+                                        <button aria-controls="ActivityValue_mobile"
+                                            class="slds-button slds-section__title-action"
+                                            data-auraId="Department_mobile" onclick="{!c.toggleSection}">
+                                            <span class="slds-truncate" title="Activity"
+                                                data-auraId="Department_mobile">Department</span>
+                                            <lightning:icon iconName="utility:switch" size="small"
+                                                class="slds-section__title-action-icon slds-button__icon_left"
+                                                alternativeText="button icon" />
+                                        </button>
+                                    </h3>
+                                    <!-- <!-section body-> -->
+                                    <div class="slds-section__content" id="ActivityValue_mobile">
+                                        <div class="align-center">
+                                            <lightning:select class="select-Filter" aura:id="DepartmentId" value="{!v.selectedDepartment}">
+                                                        <!-- <option hidden="hidden" selected="selected" value="selectSavedFilter">Select Saved Filter</option> -->
+                                                        <option value="">Department</option>
+                                                        <aura:iteration items="{!v.department}" var="option">
+                                                            <option text="{!option}" value="{!option}"></option>
+                                                        </aura:iteration>
+                                            </lightning:select>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <!-- Department end -->
+
+                            <!-- Date start -->
+                            <li class="dropdown-item">
+                                <div class="slds-section slds-is-close animate" aura:id="Date_mobile">
+                                    <h3 class="slds-section__title">
+                                        <button aria-controls="GuestValue_mobile"
+                                            class="slds-button slds-section__title-action"
+                                            data-auraId="Date_mobile" onclick="{!c.toggleSection}">
+                                            <span class="slds-truncate" title="Guest"
+                                                data-auraId="Date_mobile">Date</span>
+                                            <lightning:icon iconName="utility:switch" size="x-small"
+                                                class="slds-section__title-action-icon slds-button__icon_left"
+                                                alternativeText="button icon" />
+                                        </button>
+                                    </h3>
+                                    <!-- <!-section body-> -->
+                                    <div class="slds-section__content" id="GuestValue_mobile">
+                                        <div class="align-center">
+                                            <lightning:select class="select-Filter" aura:id="dateId" value="{!v.selectedDateRange}">
+                                                        <!-- <option hidden="hidden" selected="selected" value="selectSavedFilter">Select Saved Filter</option> -->
+                                                        <option value="">Date</option>
+                                                        <aura:iteration items="{!v.dateRange}" var="option">
+                                                            <option text="{!option}" value="{!option}"></option>
+                                                        </aura:iteration>
+                                            </lightning:select>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <!-- Date end -->
+                            <!-- Status start -->
+                            <li class="dropdown-item">
+                                <div class="slds-section slds-is-close animate" aura:id="Status_mobile">
+                                    <h3 class="slds-section__title ">
+                                        <button aria-controls="LocationValue_mobile"
+                                            class="slds-button slds-section__title-action"
+                                            data-auraId="Status_mobile" onclick="{!c.toggleSection}">
+                                            <span class="slds-truncate" title="Location"
+                                                data-auraId="Status_mobile">Status</span>
+                                            <lightning:icon iconName="utility:switch" size="x-small"
+                                                class="slds-section__title-action-icon slds-button__icon_left"
+                                                alternativeText="button icon" />
+                                        </button>
+                                    </h3>
+                                    <!-- <!-section body-> -->
+                                    <div class="slds-section__content" id="LocationValue_mobile">
+                                        <div class="align-center">
+                                            <lightning:select class="select-Filter" aura:id="StatusId" value="{!v.selectedStatusValue}">
+                                                <!-- <option hidden="hidden" selected="selected" value="selectSavedFilter">Select Saved Filter</option> -->
+                                                <option value="">Status</option>
+                                                <aura:iteration items="{!v.filterStatus}" var="option">
+                                                    <option text="{!option}" value="{!option}"></option>
+                                                </aura:iteration>
+                                            </lightning:select>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <!-- Statu end -->
+                            <li class="dropdown-mobile-footer-item">
+                                <div class="slds-grid slds-wrap slds-gutters">
+                                    <div class="slds-col slds-size_6-of-12">
+                                        <aura:if isTrue="{!v.showRestFilter}">
+                                            <button class="slds-button slds-button_neutral" onclick="{! c.resetFilters }">Reset filter</button>
+                                        </aura:if>
+                                    </div>
+                                    <div class="slds-col slds-size_6-of-12">
+                                        <button class="slds-button slds-button_brand" onclick="{! c.filterSelect }">Apply</button>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                        
+                    </div>
+                </div>
+            </div>
+        </aura:if>
+    </div>
+</aura:component>

@@ -1,0 +1,9 @@
+<aura:component  implements="force:appHostable,flexipage:availableForAllPageTypes,force:hasRecordId,forceCommunity:availableForAllPageTypes" access="global">
+        <aura:attribute name="recordId" type="String" />
+        <ltng:require scripts="{!$Resource.chartResource}" 
+                      afterScriptsLoaded="{!c.setup}"/>
+        <div>
+            <canvas id="caseChart"></canvas>
+        </div>
+        <h1>Hi Chart of {!v.recordId}</h1>
+    </aura:component>

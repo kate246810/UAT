@@ -1,0 +1,95 @@
+<!-- c:WelcomeNew -->
+<aura:component implements="forceCommunity:availableForAllPageTypes" access="global" controller="CustomLoginController">
+    <aura:attribute name="visibleBoxList" type="List" />
+    
+    <aura:attribute name="Box1Order" type="String" default="1"/>
+    <aura:attribute name="Box1Title" type="String" default=""/>
+    <aura:attribute name="Box1Link" type="String" />
+    <aura:attribute name="Box1Icon" type="String" />
+    <aura:attribute name="Box1Color" type="String" default="#19614F" />
+    <aura:attribute name="Box2Order" type="String" default="2"/>
+    <aura:attribute name="Box2Title" type="String" />
+    <aura:attribute name="Box2Link" type="String" />
+    <aura:attribute name="Box2Icon" type="String" />
+    <aura:attribute name="Box2Color" type="String" default="#19614F" />
+    <aura:attribute name="Box3Order" type="String" default="3"/>
+    <aura:attribute name="Box3Title" type="String" />
+    <aura:attribute name="Box3Link" type="String" />
+    <aura:attribute name="Box3Icon" type="String" />
+    <aura:attribute name="Box3Color" type="String" default="#19614F" />
+    <aura:attribute name="Box4Order" type="String" default="4"/>
+    <aura:attribute name="Box4Title" type="String" />
+    <aura:attribute name="Box4Link" type="String" />
+    <aura:attribute name="Box4Icon" type="String" />
+    <aura:attribute name="Box4Color" type="String" default="#19614F" />
+    <aura:attribute name="Box4HoverText" type="String" />
+    <aura:attribute name="Box5Order" type="String" default="5"/>
+    <aura:attribute name="Box5Title" type="String" />
+    <aura:attribute name="Box5Link" type="String" />
+    <aura:attribute name="Box5Icon" type="String" />
+    <aura:attribute name="Box5Color" type="String" default="#19614F" />
+    <aura:attribute name="Box6Order" type="String" default="6"/>
+    <aura:attribute name="Box6Title" type="String" />
+    <aura:attribute name="Box6Link" type="String" />
+    <aura:attribute name="Box6Icon" type="String" />
+    <aura:attribute name="Box6Color" type="String" default="#19614F" />
+    <aura:attribute name="Box7Order" type="String" default="7"/>
+    <aura:attribute name="Box7Title" type="String" />
+    <aura:attribute name="Box7Link" type="String" />
+    <aura:attribute name="Box7Icon" type="String" />
+    <aura:attribute name="Box7Color" type="String" default="#19614F" />
+    
+    <aura:attribute name="Box8Order" type="String" default="8"/>
+    <aura:attribute name="Box8Title" type="String" />
+    <aura:attribute name="Box8Link" type="String" />
+    <aura:attribute name="Box8Icon" type="String" />
+    <aura:attribute name="Box8Color" type="String" default="#19614F" />
+    
+    <aura:attribute name="Box9Order" type="String" default="9"/>
+    <aura:attribute name="Box9Title" type="String" />
+    <aura:attribute name="Box9Link" type="String" />
+    <aura:attribute name="Box9Icon" type="String" />
+    <aura:attribute name="Box9Color" type="String" default="#19614F" />
+    <aura:attribute name="name" type="String" />
+    
+    <aura:handler name="init" value="{! this }" action="{! c.onInit }"/>
+    <ltng:require styles="{!$Resource.cfsuite1__FontAwesome6 + '/css/all.css' }" />
+    
+    <div class="cWelcomeNew">
+        <div class="slds-grid slds-wrap">
+            <div class="slds-col slds-size_1-of-1 sec1">
+            <div class="container message slds-m-bottom_x-large">
+                <h1>Hi {!v.name}, <br /><b>Welcome to mySalisbury</b></h1>
+                <!--<c:WelcomeMessage showTemp="true" />-->
+            </div>
+            </div>
+            <div class="slds-col slds-size_1-of-1 sec2-top">
+            </div>
+            <div class="slds-col slds-size_1-of-1 sec2">
+                <div role="list" class="slds-grid slds-wrap slds-grid_align-space container">
+                    <aura:iteration items="{! v.visibleBoxList }" var="vb">
+                        <aura:if isTrue="{! and(not(empty(vb.boxTitle)), not(empty( vb.boxLink))) }">
+                            <div role="listitem" class="slds-col slds-size_1-of-1 slds-medium-size_1-of-5 box-container">
+                                <a href="{! vb.boxLink }">
+                                    <div class="box" style="{! 'background-color:' + vb.boxColor }"> 
+                                        
+                                        <div class="box-icon-container slds-text-align_center">
+                                            <aura:unescapedHTML value="{! vb.boxIcon}" />
+                                        </div>
+                                        <div class="box-title">
+                                            <div class="center">
+                                                <div class="title-text">{! vb.boxTitle }</div>
+                                            </div>
+                                        </div>
+                                        <div class="overlay"></div>
+                                        
+                                    </div>
+                                </a>
+                                </div>
+                            </aura:if>
+                        </aura:iteration>
+                    </div>
+                </div>
+        </div>
+    </div>
+</aura:component>

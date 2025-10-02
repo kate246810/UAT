@@ -1,0 +1,3 @@
+<design:component label="Request Detail">
+	<design:attribute name="modal" label="Display as modal" description="If set to True, it will display as modal window." />
+</design:component>

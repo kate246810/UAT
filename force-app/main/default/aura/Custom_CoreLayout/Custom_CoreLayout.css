@@ -1,0 +1,15 @@
+/*.THIS .logoContainer {
+    background-image: t('url(' + brandLogoImage  + ')'); default file uploaded for theme
+}*/
+
+.THIS .initiative-text {
+    position: absolute;
+    left: -97px;
+    top: 21%;
+    transform: translateY(-50%);
+    white-space: nowrap;
+    text-align: right;
+    color: #2f3c41;
+    font-size: 13px;
+    font-weight: 400;
+}

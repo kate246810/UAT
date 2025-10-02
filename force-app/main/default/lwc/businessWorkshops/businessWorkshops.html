@@ -1,0 +1,44 @@
+<template>
+    <lightning-card>
+        <div class="thankyou-events">
+            <div class="events-text-info slds-p-vertical_large">
+
+          
+            <h3 class="slds-m-bottom_x-small">What’s next…</h3>
+            <p>To get the most out from our Polaris Centre Services, the first step is to participate in the Business Fundamentals Workshop. </p><br /><p>If there are no workshops available in the next 8 weeks, you will be provided with the opportunity to participate in a Business Consultation first and then attend then next available workshop.</p>
+        </div>
+            <h2>Business Fundamentals Workshop</h2>
+            <template if:true={formattedRecords}>
+                <template for:each={formattedRecords} for:item="event">
+                    <div key={event.Id} class="events-cards slds-grid  slds-m-top_large slds-wrap slds-p-around_large slds-grid_vertical-align-center slds-grid_align-spread">
+
+                        <!-- Date Range Section with Calendar Icon -->
+                        <div>
+                            <div class="slds-grid slds-grid_vertical-align-center slds-m-bottom_medium">
+                                <i class="fa-regular fa-calendar-days slds-m-right_medium"></i>
+                                <p class="slds-m-left_x-small">{event.startDate} - {event.endDate}</p>
+                            </div>
+
+                            <!-- Time Range Section with Clock Icons -->
+                            <div class="slds-grid slds-grid_vertical-align-center">
+                                <i class="fa-regular fa-clock slds-m-right_medium"></i>
+                                <p class="slds-m-left_x-small"> {event.startTime} - {event.endTime} </p>
+                            </div>
+                        </div>
+                        <!-- "Book" Link or Button -->
+                        <div>
+                            <div class="slds-grid slds-grid_vertical-align-center">
+                                <a href={event.eventUrl} target="_blank" class="slds-button slds-button_link">Book <i
+                                        class="fa-solid fa-arrow-right slds-m-left_xx-small"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </template>
+            </template>
+
+            <template if:false={formattedRecords}>
+                <p>No events available</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

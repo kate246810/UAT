@@ -1,0 +1,169 @@
+<!-- c:ProgressIndicator -->
+<aura:component controller="ProgressIndicatorController" implements="forceCommunity:availableForAllPageTypes" access="global" >
+    
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"></aura:handler>
+    <aura:attribute name="stepList" type="progressIndicatorController.step[]"></aura:attribute>
+    <aura:attribute name="currentStep" type="String" access="public" />
+    <aura:attribute name="currentStepNumber" type="Integer" default="1"/>
+    <aura:attribute name="totalSteps" type="Integer"/>
+    <aura:attribute name="isDestination" type="Boolean" default="false"/>
+    <aura:attribute name="recordName" type="String"/>
+    <aura:attribute name="replaceFrom" type="String" default=""/>
+    <aura:attribute name="replaceTo" type="String" default=""/>
+    
+    <aura:attribute name="baseParentName" type="String"/>
+    
+    <aura:registerEvent name="ProgressIndicatorStepClicked" type="c:ProgressIndicatorStepClicked" />
+    
+    <aura:handler name="change" value="{!v.currentStep}" action="{!c.currentStepChanged}"/>
+    
+    <div>
+        <div class="steps-wrapper">
+            <div role="list" class="steps-container">  
+                <aura:iteration items="{!v.stepList}" var="step" indexVar="index">
+                    
+                    <div role="listitem" class="step">
+                        <div class="line-wrapper" aria-label="{!step.label}">
+                            <aura:if isTrue="{!step.stepNo != 1}">
+                                <span class="line-left"></span>
+                                
+                                <aura:if isTrue="{! step.stepNo > v.currentStepNumber }">
+                                    <span class="line-left inactive" style="border-bottom: 3px solid #e1e1e1;"></span>
+                                </aura:if>
+                            </aura:if>
+                            
+                            <aura:if isTrue="{!step.stepNo > v.currentStepNumber }">
+                                <span>
+                                    <span id="{!step.value}" class="step-bullet inactive" style="{! and(v.isDestination, step.stepNo == v.totalSteps)?'display: none':'color: #e1e1e1;'}">
+                                        <i id="{!step.value}" class="fas fa-circle fa-sm"></i>
+                                    </span>
+                                </span>
+                                <aura:set attribute="else">
+                                    <aura:if isTrue="{!v.isDestination}">
+                                        <a>
+                                            <span data-id="{!step.value}" class="step-bullet" >
+                                                <aura:if isTrue="{! and(step.stepNo == v.currentStepNumber, v.currentStepNumber == 1)}">
+                                                    <span data-id="{!step.value}" class="circled">
+                                                        <i data-id="{!step.value}" class="fas fa-pencil fa-sm step1"></i>
+                                                    </span>
+                                                    <aura:set attribute="else">
+                                                        <aura:if isTrue="{! and(step.stepNo == v.currentStepNumber, v.currentStepNumber == 2)}">
+                                                            <span data-id="{!step.value}" class="circled">
+                                                                <aura:if isTrue="{! (v.recordName == 'SetupDirectDebit')}">
+                                                                    <i data-id="{!step.value}" class="fas fa-dollar-sign"></i>
+                                                                </aura:if>
+                                                                <aura:if isTrue="{! or(v.recordName == 'RefundPayment',or(v.recordName == 'RefundPayment',v.recordName == 'RequestPaymentPlanDD'))}">
+                                                                    <i data-id="{!step.value}" class="fas fa-pencil fa-sm"></i>
+                                                                </aura:if>
+                                                                <aura:if isTrue="{! (v.recordName == 'RequestDetail')}">
+                                                                    <i data-id="{!step.value}" class="fas fa-tasks fa-sm"></i>
+                                                                </aura:if>
+                                                            </span>
+                                                            
+                                                            <aura:set attribute="else">
+                                                                <aura:if isTrue="{! and(step.stepNo == v.currentStepNumber, v.currentStepNumber == 3)}">
+                                                                    <i data-id="{!step.value}" class="fas fa-check-circle"></i>
+                                                                    
+                                                                    <aura:set attribute="else">
+                                                                        <i data-id="{!step.value}" class="fas fa-check-circle"></i>
+                                                                    </aura:set>
+                                                                </aura:if>
+                                                            </aura:set>
+                                                        </aura:if>
+                                                    </aura:set>
+                                                </aura:if>
+                                            </span>
+                                        </a>
+                                        <aura:set attribute="else">
+                                            <a aria-label="{! (step.stepNo == v.currentStepNumber)?'Current Step ' + step.label:'Completed Step ' + step.label}" onclick="{!c.navigateToStep}" >
+                                                <span data-id="{!step.value}" class="step-bullet" >
+                                                    <aura:if isTrue="{! and(step.stepNo == v.currentStepNumber, v.currentStepNumber == 1)}">
+                                                        <span data-id="{!step.value}" class="circled">
+                                                            <i data-id="{!step.value}" class="fas fa-pencil fa-sm step1"></i>
+                                                        </span>
+                                                        <aura:set attribute="else">
+                                                            <aura:if isTrue="{! and(step.stepNo == v.currentStepNumber, v.currentStepNumber == 2)}">
+                                                                <span data-id="{!step.value}" class="circled">
+                                                                    <aura:if isTrue="{! (v.recordName == 'SetupDirectDebit')}">
+                                                                        <i data-id="{!step.value}" class="fas fa-dollar-sign"></i>
+                                                                    </aura:if>
+                                                                    <aura:if isTrue="{! or(v.recordName == 'RefundPayment',or(v.recordName == 'RefundPayment',v.recordName == 'RequestPaymentPlanDD'))}">
+                                                                        <i data-id="{!step.value}" class="fas fa-pencil fa-sm"></i>
+                                                                    </aura:if>
+                                                                    <aura:if isTrue="{! (v.recordName == 'RequestDetail')}">
+                                                                        <i data-id="{!step.value}" class=""></i>
+                                                                    </aura:if>
+                                                                </span>
+                                                                
+                                                                <aura:set attribute="else">
+                                                                    <aura:if isTrue="{! and(step.stepNo == v.currentStepNumber, v.currentStepNumber == 3)}">
+                                                                        <aura:if isTrue="{! v.recordName == 'RequestPaymentPlanDD'}">
+                                                                            <span data-id="{!step.value}" class="circled">
+                                                                                <i data-id="{!step.value}" class="fas fa-pencil fa-sm step1"></i>
+                                                                                
+                                                                            </span>
+                                                                            
+                                                                            <aura:set attribute="else">
+                                                                                <i data-id="{!step.value}" class="fas fa-check-circle"></i>
+                                                                            </aura:set>
+                                                                        </aura:if>
+                                                                        
+                                                                        <aura:set attribute="else">
+                                                                            <aura:if isTrue="{! and(step.stepNo == v.currentStepNumber, v.currentStepNumber == 4)}">
+                                                                                <aura:if isTrue="{! v.recordName == 'RequestPaymentPlanDD'}">
+                                                                                    <span data-id="{!step.value}" class="circled">
+                                                                                        <i data-id="{!step.value}" class="fas fa-pencil fa-sm step1"></i>
+                                                                                    </span>
+                                                                                    
+                                                                                    <aura:set attribute="else">
+                                                                                        <i data-id="{!step.value}" class="fas fa-check-circle"></i>
+                                                                                    </aura:set>
+                                                                                </aura:if>
+                                                                                
+                                                                                <aura:set attribute="else">
+                                                                                    <i data-id="{!step.value}" class="fas fa-check-circle"></i>
+                                                                                </aura:set>
+                                                                            </aura:if>
+                                                                            
+                                                                        </aura:set>
+                                                                    </aura:if>
+                                                                </aura:set>
+                                                                
+                                                            </aura:if>
+                                                        </aura:set>
+                                                    </aura:if>
+                                                </span>
+                                            </a>
+                                        </aura:set>
+                                    </aura:if>
+                                    
+                                </aura:set>
+                            </aura:if>
+                            
+                            <aura:if isTrue="{!v.totalSteps > step.stepNo}">
+                                <span class="line-right"></span>
+                                <aura:if isTrue="{!step.stepNo >= v.currentStepNumber}">
+                                    <span class="line-right inactive" style="border-bottom: 3px solid #e1e1e1;"></span>
+                                </aura:if>
+                            </aura:if>
+                        </div>
+                        <aura:if isTrue="{! v.currentStepNumber >= step.stepNo}">
+                            <div class="step-label" aria-hidden="true">
+                                <aura:if isTrue="{!v.replaceFrom == step.label}">
+                                    {!v.replaceTo}
+                                    <aura:set attribute="else">
+                                        {!step.label}
+                                    </aura:set>
+                                </aura:if>
+                                
+                            </div>
+                        </aura:if>
+                        <aura:if isTrue="{!step.stepNo > v.currentStepNumber}">
+                            <div class="step-label inactive" aria-hidden="true">{!step.label}</div>
+                        </aura:if>
+                    </div>
+                </aura:iteration>
+            </div>
+        </div>
+    </div>
+</aura:component>

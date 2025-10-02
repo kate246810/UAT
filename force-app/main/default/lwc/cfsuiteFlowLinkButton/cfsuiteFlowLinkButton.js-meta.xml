@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>62.0</apiVersion>
+    <isExposed>true</isExposed>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="buttonLabel" type="String" label="Label" description="Text to display for the link/button" required="true"/>
+            <property name="destinationUrl" type="String" label="Destination URL" description="Where to navigate when clicked" required="true"/>
+            <property name="renderAs" type="String" label="Render As" datasource="button,link" default="button"/>
+            <property name="openInNewTab" type="Boolean" label="Open in new tab?" default="false"/>
+            <property name="variant" type="String" label="Button Variant" datasource="brand,neutral,brand-outline,destructive,success,base" default="brand"/>
+            <property name="iconName" type="String" label="Icon (optional)" description="e.g., utility:forward"/>
+            <property name="iconPosition" type="String" label="Icon Position" datasource="left,right" default="left"/>
+            <property name="disabled" type="Boolean" label="Disabled" default="false"/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

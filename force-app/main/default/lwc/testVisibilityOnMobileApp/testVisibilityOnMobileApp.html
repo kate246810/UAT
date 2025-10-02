@@ -1,0 +1,14 @@
+<template>
+    <h1>Testing Visibility</h1>
+    <!-- <h1 if:false={isBrowser}>This heading is visible in Browser</h1> -->
+    <template if:true={isBrowser}>
+        <template if:true={showWelcome}>
+            <h1>This is Welcome Page</h1>
+        </template>
+    </template>
+    <template if:true={isBrowser}>
+        <template if:false={showWelcome}>
+            <h1>This is Not Welcome Page </h1>
+        </template>
+    </template>
+</template>

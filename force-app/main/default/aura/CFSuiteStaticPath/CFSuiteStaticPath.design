@@ -1,0 +1,4 @@
+<design:component>
+    <design:attribute name="currentStepNumber" label="Current Step Number ex. 1" default="1"  />
+    <design:attribute name="stepListText" label="List of steps to show as status path Ex. Request;Details;Payment;Complete" default="Request;Details;Contact;Complete"/>
+</design:component>

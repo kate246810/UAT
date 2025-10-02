@@ -1,0 +1,235 @@
+.THIS {
+    color: #252525;
+}
+
+.THIS h1 {
+    margin: 14px auto 20px;
+    font-size: 1.4rem;
+    -webkit-font-smoothing: antialiased;
+}
+
+.THIS .details-bottom {
+    background-color: #F8F8F8;
+}
+
+.THIS .back {
+    color: #fff;
+    background-color: #0754B0;
+    font-weight: normal;
+    margin-right: 20px;
+    cursor: pointer;
+    font-size: 1.3rem;
+    display: inline;
+    float: left;
+    margin-bottom: 40px;
+    border: none;
+    padding: 18px 23px;
+}
+
+.THIS .status {
+    color: #036f54;
+    font-weight: 600;
+}
+
+.THIS .request {
+    font-size: 18px;
+}
+
+.THIS .case-number {
+    font-size: 1.24rem;
+    font-weight: 500;
+    -webkit-font-smoothing: antialiased;
+}
+
+.THIS .sub-title {
+    font-size: 1.3rem;
+    display: flex;
+}
+
+.THIS .cont {
+    display: inline-block;
+}
+
+.THIS .detail {
+    border-bottom: thin solid silver;
+}
+
+.THIS b {
+    font-weight: 600;
+}
+
+.THIS hr {
+    margin-bottom: 0px;
+    margin-top: 1.2rem;
+}
+
+.THIS .date {
+    font-size: .8rem;
+}
+
+.THIS .date i {
+    color: #027d5f;
+    font-size: 1.3rem;
+    padding-right: .4em;
+    position: relative;
+    top: 2px;
+}
+
+.THIS .details-bottom {
+    font-size: .935rem;
+}
+
+.THIS .details-bottom .row .slds-col:nth-child(2) {
+    color: #505050;
+}
+
+.THIS i.orange {
+    color: #f79223;
+    font-size: 1.7rem;
+}
+
+.THIS .row {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.THIS .cProgressIndicator {
+    margin-bottom: 0px;
+}
+
+.THIS .cProgressIndicator .steps-container {
+    text-align: right !important;
+}
+
+.THIS .cProgressIndicator span.circled {
+    height: 34px;
+    width: 34px;
+}
+
+.THIS .cProgressIndicator .line-wrapper {
+    min-height: 24px;
+}
+
+.THIS .cProgressIndicator .line-wrapper .step-bullet {
+    color: #0754B0;
+}
+
+.THIS .cProgressIndicator .step:last-of-type .line-left,
+.THIS .cProgressIndicator .step:first-of-type .line-right {
+    width: 60%;
+}
+
+.THIS .cProgressIndicator .line-wrapper .line-left,
+.THIS .cProgressIndicator .line-wrapper .line-right {
+    border-bottom: 3px solid #0754B0;
+}
+
+.THIS .cProgressIndicator .step:first-of-type {
+    text-align: center;
+}
+
+.THIS .cProgressIndicator .step:last-of-type {
+    text-align: center;
+}
+
+.THIS .steps-wrapper i.request {
+    display: none !important;
+}
+
+.THIS .line-wrapper .step-bullet {
+    color: #027055;
+}
+
+.THIS .status-sm {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.THIS .status-sm i {
+    color: #f0ae00;
+    text-shadow: 0 0 6px #f0ae00;
+}
+
+.THIS i.step1 {
+    display: none;
+}
+
+.THIS .details-bottom {
+    padding: 1.2rem;
+}
+
+.THIS .details-bottom .slds-media__figure i {
+	background-color: transparent;
+    font-size: 1.3rem;
+    padding-right: 0.5rem;
+    width: 30px;
+    text-align: center;
+}
+
+.THIS .details .slds-media {
+    margin-bottom: 1.1rem;
+}
+
+.THIS .details .details-bottom .slds-size_1-of-1:last-child .slds-media {
+    margin-bottom: 0;
+}
+
+@media (min-width: 48em) {
+    .THIS .slds-page-header .slds-media__figure i {
+        line-height: 35px;
+    }
+    .THIS .slds-page-header .slds-page-header__title {
+        line-height: 70px;
+    }
+    .THIS .slds-page-header {
+        padding: 3rem 0;
+    }
+    .THIS .date {
+        text-align: right;
+        padding-top: 6px;
+        font-size: 1rem;
+    }
+    .THIS .case-number {
+        padding-top: 27px;
+    }
+    .THIS .case-status-chart p {
+        font-size: 0.7rem;
+        font-weight: 700;
+    }
+    .THIS .case-status-chart h2 {
+        font-size: 1.3rem;
+        margin-bottom:1rem;
+    }
+    .THIS .case-status-chart h2 span{
+        font-weight: 700;
+    }
+}
+
+@media (min-width: 30em) {
+    .THIS .back {
+        padding: 22px 28px;
+        font-size: 1.6rem;
+    }
+    .THIS h1 {
+        font-size: 1.7rem;
+    }
+}
+
+@media (max-width: 30em) {
+    .THIS .status-sm {
+        text-align: left;
+        padding-top: 8px;
+        font-size: .9rem;
+    }
+    .THIS .sub-title {
+        font-size: 1.1rem;
+    }
+    .THIS .page-title {
+        padding-bottom: 30px;
+    }
+    .THIS .back {
+        margin-bottom: 30px;
+    }
+    .THIS .details-bottom {
+        margin-bottom: 20px;
+    }
+}

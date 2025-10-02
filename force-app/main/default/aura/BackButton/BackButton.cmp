@@ -1,0 +1,29 @@
+<aura:component implements="forceCommunity:availableForAllPageTypes">
+    <aura:attribute name="buttonLabel" type="String" />
+    <aura:attribute name="pageReference" type="String" />
+    <aura:attribute name="icon" type="String" />
+    <aura:attribute name="pageTitle" type="String" /> 
+    <aura:attribute name="showPageTitle" type="Boolean" default="true" /> <!-- Default to true -->
+    <ltng:require styles="{!$Resource.cfsuite1__FontAwesome6 + '/css/all.css'}" />
+    
+    <aura:handler name="init" value="{!this}" action="{!c.init}" />
+   
+    <div style="display: flex; justify-content:space-between;">
+        <div>
+            <span><i class="{!v.icon}"></i> </span><lightning:button
+                                                                     label="{!v.buttonLabel}"  
+                                                                     onclick="{!c.handleNavigation}"
+                                                                     class="buttonClass"
+                                                                     >
+            <i class="fa-solid fa-arrow-left slds-p-right_x-small" ></i>{!v.buttonLabel}  
+            </lightning:button>
+        </div>
+        <div>
+            <aura:if isTrue="{!v.showPageTitle}">
+                <div ><h2>{!v.pageTitle}</h2></div>
+            </aura:if>
+            
+        </div>
+        <div></div>
+    </div>
+</aura:component>

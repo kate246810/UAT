@@ -1,0 +1,18 @@
+.THIS .custom-heading {
+    color: rgb(0, 84, 142);
+    font-size: 32px; 
+    font-weight: normal; 
+    text-align: left; 
+    font-family: sans-serif;
+    margin-top: 15px;
+}
+
+.THIS .steps-container span.circled {
+    height: 32px;
+    margin-top: -6px;
+    width: 32px;
+}
+
+.THIS .steps-container .line-wrapper {
+    min-height: 1rem;
+}

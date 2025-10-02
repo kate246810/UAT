@@ -1,0 +1,59 @@
+<design:component>
+    <design:attribute name="Box1Order" label="Box 1 Order" description="Display order for this box" datasource="1,2,3,4,5,6,7,8,9" />
+	<design:attribute name="Box1Title" label="Box 1 Title" description="Display this text below icon" />
+    <design:attribute name="Box1Link" label="Box 1 Link" description="Go to this URL when clicked (/s/request-submit?id=DS-0001)" />
+    <design:attribute name="Box1Icon" label="Box 1 icon" description="Fontawesome icon class (like 'fas fa-tree', without quotes)" />
+    <design:attribute name="Box1Color" label="Box 1 color" description="Box background color (like #FF0000 or red)" />
+    
+    <design:attribute name="Box2Order" label="Box 2 Order" description="Display order for this box" datasource="1,2,3,4,5,6,7,8,9" />
+    <design:attribute name="Box2Title" label="Box 2 Title" description="Display this text below icon" />
+    <design:attribute name="Box2Link" label="Box 2 Link" description="Go to this URL when clicked (/s/request-submit?id=DS-0001)" />
+    <design:attribute name="Box2Icon" label="Box 2 icon" description="Fontawesome icon class (like 'fas fa-tree', without quotes)" />
+    <design:attribute name="Box2Color" label="Box 2 color" description="Box background color (like #FF0000 or red)" />
+    
+    <design:attribute name="Box3Order" label="Box 3 Order" description="Display order for this box" datasource="1,2,3,4,5,6,7,8,9" />
+    <design:attribute name="Box3Title" label="Box 3 Title" description="Display this text below icon" />
+    <design:attribute name="Box3Link" label="Box 3 Link" description="Go to this URL when clicked (/s/request-submit?id=DS-0001)" />
+    <design:attribute name="Box3Icon" label="Box 3 icon" description="Fontawesome icon class (like 'fas fa-tree', without quotes)" />
+    <design:attribute name="Box3Color" label="Box 3 color" description="Box background color (like #FF0000 or red)" />
+    
+    <design:attribute name="Box4Order" label="Box 4 Order" description="Display order for this box" datasource="1,2,3,4,5,6,7,8,9" />
+    <design:attribute name="Box4Title" label="Box 4 Title" description="Display this text below icon" />
+    <design:attribute name="Box4Link" label="Box 4 Link" description="Go to this URL when clicked (/s/request-submit?id=DS-0001)" />
+    <design:attribute name="Box4Icon" label="Box 4 icon" description="Fontawesome icon class (like 'fas fa-tree', without quotes)" />
+    <design:attribute name="Box4Color" label="Box 4 color" description="Box background color (like #FF0000 or red)" />
+    
+    <design:attribute name="Box5Order" label="Box 5 Order" description="Display order for this box" datasource="1,2,3,4,5,6,7,8,9" />
+    <design:attribute name="Box5Title" label="Box 5 Title" description="Display this text below icon" />
+    <design:attribute name="Box5Link" label="Box 5 Link" description="Go to this URL when clicked (/s/request-submit?id=DS-0001)" />
+    <design:attribute name="Box5Icon" label="Box 5 icon" description="Fontawesome icon class (like 'fas fa-tree', without quotes)" />
+    <design:attribute name="Box5Color" label="Box 5 color" description="Box background color (like #FF0000 or red)" />
+    
+    <design:attribute name="Box6Order" label="Box 6 Order" description="Display order for this box" datasource="1,2,3,4,5,6,7,8,9" />
+    <design:attribute name="Box6Title" label="Box 6 Title" description="Display this text below icon" />
+    <design:attribute name="Box6Link" label="Box 6 Link" description="Go to this URL when clicked (/s/request-submit?id=DS-0001)" />
+    <design:attribute name="Box6Icon" label="Box 6 icon" description="Fontawesome icon class (like 'fas fa-tree', without quotes)" />
+    <design:attribute name="Box6Color" label="Box 6 color" description="Box background color (like #FF0000 or red)" />
+    
+    <design:attribute name="Box7Order" label="Box 7 Order" description="Display order for this box" datasource="1,2,3,4,5,6,7,8,9" />
+    <design:attribute name="Box7Title" label="Box 7 Title" description="Display this text below icon" />
+    <design:attribute name="Box7Link" label="Box 7 Link" description="Go to this URL when clicked (/s/request-submit?id=DS-0001)" />
+    <design:attribute name="Box7Icon" label="Box 7 icon" description="Fontawesome icon class (like 'fas fa-tree', without quotes)" />
+    <design:attribute name="Box7Color" label="Box 7 color" description="Box background color (like #FF0000 or red)" />
+
+	 <design:attribute name="Box8Order" label="Box 8 Order" description="Display order for this box" datasource="1,2,3,4,5,6,7,8,9" />
+    <design:attribute name="Box8Title" label="Box 8 Title" description="Display this text below icon" />
+    <design:attribute name="Box8Link" label="Box 8 Link" description="Go to this URL when clicked (/s/request-submit?id=DS-0001)" />
+    <design:attribute name="Box8Icon" label="Box 8 icon" description="Fontawesome icon class (like 'fas fa-tree', without quotes)" />
+    <design:attribute name="Box8Color" label="Box 8 color" description="Box background color (like #FF0000 or red)" />
+    
+     <design:attribute name="Box9Order" label="Box 9 Order" description="Display order for this box" datasource="1,2,3,4,5,6,7,8,9" />
+    <design:attribute name="Box9Title" label="Box 9 Title" description="Display this text below icon" />
+    <design:attribute name="Box9Link" label="Box 9 Link" description="Go to this URL when clicked (/s/request-submit?id=DS-0001)" />
+    <design:attribute name="Box9Icon" label="Box 9 icon" description="Fontawesome icon class (like 'fas fa-tree', without quotes)" />
+    <design:attribute name="Box9Color" label="Box 9 color" description="Box background color (like #FF0000 or red)" />
+
+
+
+
+</design:component>

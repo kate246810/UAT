@@ -1,0 +1,22 @@
+<aura:component implements="force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,forceCommunity:availableForAllPageTypes,force:lightningQuickAction" access="global">
+    <aura:attribute name="title" type="String" />
+    <aura:attribute name="faIcon" type="String" />
+    <aura:attribute name="iconBgColor" type="String" default="#f79223" />
+    <aura:attribute name="bgimageUrl" type="String" />
+    <aura:attribute name="currentURL" type="String" default="" />
+    <aura:handler name="init" value="{!this}" action="{!c.handleOnInitEvent}" />
+    <div>
+        <div  class="banner-background" style="{!not(empty(v.bgimageUrl)) ? 'background-image:url(' + v.bgimageUrl + ')' : ''}">
+            <div class="slds-col content slds-is-relative">
+                <div class="transparent-background">
+                    <span>
+                        <aura:if isTrue="{!not(empty(v.faIcon))}">
+                            <aura:unescapedHTML value="{!v.faIcon}" />
+                        </aura:if>
+                        {!v.title}
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</aura:component>

@@ -1,0 +1,14 @@
+<!-- c:ProgressIndicatorStepClicked 
+    add this attribute to the CMP file
+    <aura:registerEvent name="ProgressIndicatorStepClicked" type="c:ProgressIndicatorStepClicked" />
+
+    Trigger a controller function
+    <aura:handler name="ProgressIndicatorStepClicked" event="c:ProgressIndicatorStepClicked" action="{!c.handleProgressIndicatorStepClicked}" />
+    
+    Get Value from Event
+    var selectedStep = event.getParam('selectedStep');
+        
+-->
+<aura:event type="COMPONENT" description="Event template">
+    <aura:attribute name="selectedStep" type="String" />
+</aura:event>

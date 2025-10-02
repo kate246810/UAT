@@ -1,0 +1,31 @@
+<aura:component implements="force:lightningQuickAction,lightning:availableForFlowActions,lightning:availableForFlowScreens" access="global">
+    <aura:attribute name="isQuestionsPage" type="Boolean" default="false"></aura:attribute>
+    <aura:attribute name="isSharedQuestionsPage" type="Boolean" default="false"></aura:attribute>
+    <aura:handler value="{!this}" name="init" action="{!c.doInit}" />
+    <aura:if isTrue="{!v.isQuestionsPage}">
+        <div class="button-wrapper slds-m-top_medium">
+   
+        	<a href="/s/councillor-requests" class="slds-button slds-button_neutral">Ask a new question </a>
+                    <a href="/" class="slds-button slds-button_brand">Home </a>
+        </div>
+    	<aura:set attribute="else">
+            <aura:if isTrue="{!v.isSharedQuestionsPage}">
+                <div class="button-wrapper slds-m-top_medium">
+                	<!--<lightning:button variant="brand" label="" title="Ask a question" onclick="{!c.goAskQuestions}" class="slds-button slds-button_neutral">Ask a question<i class="fa-solid fa-arrow-right"></i></lightning:button>                	
+                	<lightning:button variant="brand" label="" title="View my questions" onclick="{!c.gotoMyQuestions}" class="slds-button slds-button_neutral">View my questions<i class="fa-solid fa-arrow-right"></i></lightning:button>-->
+                	<a href="/s/councillor-requests?back=sharedQuestions" class="slds-button slds-button_neutral">Ask a new question </a>
+                    <a href="/" class="slds-button slds-button_brand">Home </a>
+                </div>
+                <aura:set attribute="else">
+                <div class="button-wrapper slds-m-top_medium">
+                    <!--<lightning:button variant="brand" label="" title="My questions" onclick="{!c.gotoMyQuestions}" class="slds-button slds-button_neutral">My questions<i class="fa-solid fa-arrow-right"></i></lightning:button>
+    				<lightning:button variant="brand" label="" title="Home" onclick="{!c.goHome}" class="slds-button slds-button_neutral">Home<i class="fa-solid fa-arrow-right"></i></lightning:button>-->                    
+                	<a href="/s/councillor-requests" class="slds-button slds-button_neutral">Ask a new question </a>
+                    <a href="/" class="slds-button slds-button_brand">Home </a>
+                    </div>
+                </aura:set>
+            </aura:if>        
+        </aura:set>
+    </aura:if>
+	
+</aura:component>

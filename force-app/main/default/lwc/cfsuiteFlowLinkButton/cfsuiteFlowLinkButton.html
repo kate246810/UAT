@@ -1,0 +1,22 @@
+<template>
+  <!-- Render as plain link -->
+  <template if:true={isLink}>
+    <lightning-formatted-url
+      value={destinationUrl}
+      label={buttonLabel}
+      target={computedTarget}>
+    </lightning-formatted-url>
+  </template>
+
+  <!-- Render as button -->
+  <template if:false={isLink}>
+    <lightning-button
+      label={buttonLabel}
+      variant={variant}
+      disabled={disabled}
+      icon-name={iconName}
+      icon-position={iconPosition}
+      onclick={handleClick}>
+    </lightning-button>
+  </template>
+</template>

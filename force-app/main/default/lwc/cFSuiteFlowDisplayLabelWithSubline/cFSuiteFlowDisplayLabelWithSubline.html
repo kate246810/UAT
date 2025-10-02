@@ -1,0 +1,11 @@
+<!-- myLabelComponent.html -->
+<template>
+    <div class="flow-form">
+        <label class="flow-form_label">{labelField}</label>
+        <template if:true={isRequired}>
+ <span class="slds-p-left_x-small label_req">Required</span>
+         </template>
+        <p class="flow-form_subline">
+            <lightning-formatted-rich-text value={subline}></lightning-formatted-rich-text></p>
+    </div>
+</template>

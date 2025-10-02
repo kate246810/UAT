@@ -1,0 +1,11 @@
+.slds-modal {
+    background-color: #00469b;
+    z-index: 9999999999999999999999999999999999999999999999999999999999;
+    position: fixed;
+}
+
+.slds-modal__content,
+.slds-modal__header,
+.slds-modal__footer {
+    background-color: transparent;
+}

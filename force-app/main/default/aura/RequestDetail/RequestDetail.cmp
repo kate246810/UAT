@@ -1,0 +1,375 @@
+<!--
+  @description       : 
+  @author            : Hugh Wheeler
+  @group             : 
+  @last modified on  : 03-14-2023
+  @last modified by  : hugh Wheeler
+-->
+<aura:component controller="CaseSearchController" implements="forceCommunity:availableForAllPageTypes,force:hasRecordId" access="global">
+
+
+    <aura:attribute name="caseRecord" type="Object" />
+    <aura:attribute name="following" type="Boolean" default="false" />
+    <aura:attribute name="modal" type="Boolean" default="false" />
+    <aura:attribute name="currentStepNumber" type="Integer" />
+    <aura:attribute name="transferFrom" type="String" />
+    <aura:attribute name="transferTo" type="String" />
+    <aura:attribute name="requestReason" type="String" />
+    <aura:attribute name="sourceProperty" type="String" />
+    <aura:attribute name="caseType" type="String" />
+    <aura:attribute name="replaceFrom" type="String" />
+    <aura:attribute name="replaceTo" type="String" />
+    <aura:attribute name="assignedStatus" type="String" />
+    <aura:attribute name="inProgressStatus" type="String" />
+    <aura:attribute name="completeStatus" type="String" />
+    <aura:attribute name="notAuthorizedView" type="Boolean" default="false" />
+    <aura:attribute name="isGuestUser" type="Boolean" default="false" />
+    <aura:attribute name="isAddressAndLocationFieldHidden" type="boolean" default="false" />
+    <ltng:require styles="{!$Resource.cfsuite1__FontAwesome6 + '/css/all.css'}" />
+    <!--<aura:attribute name="currentStepNumberDR" type="Integer" />
+                <aura:attribute name="replaceFromDR" type="String"/>
+                <aura:attribute name="replaceToDR" type="String"/>
+                <aura:attribute name="assignedStatusDR" type="String" />  
+                <aura:attribute name="inProgressStatusDR" type="String" />
+                <aura:attribute name="completeStatusDR" type="String" /> -->
+
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}" />
+
+    <div class="{!v.modal ?
+                            'slds-modal__content slds-p-around--medium' 
+                            : ''}">
+
+        <div class="page-title">
+            <button class="back button" onclick="{! c.handleBackClick }">
+                        <i class="far fa-chevron-left slds-float_left"></i>
+                     </button>
+            <aura:if isTrue="{! (v.caseRecord.caseRecord.RecordType.Name == 'Driveway Application')}">
+                <h1>Application Details</h1>
+                <aura:set attribute="else">
+                    <h1>Request Details</h1>
+                </aura:set>
+            </aura:if>
+        </div>
+        <aura:if isTrue="{!(v.caseRecord != null)}">
+            <div class="slds-grid slds-wrap">
+                <div class="slds-col slds-size_1-of-1 slds-small-size_1-of-2">
+                    <aura:if isTrue="{! (v.caseRecord.caseRecord.RecordType.Name == 'Driveway Application')}">
+                        <div class="case-number">
+                            Application # {!v.caseRecord.caseRecord.CaseNumber}
+                        </div>
+                        <aura:set attribute="else">
+                            <div class="case-number">
+                                Request # {!v.caseRecord.caseRecord.CaseNumber}
+                            </div>
+                        </aura:set>
+                    </aura:if>
+                </div>
+
+                <div class="slds-col slds-size_1-of-1 slds-small-size_1-of-2 slds-text-align_right">
+                    <div class="slds-hide_medium status-sm">
+                        <i class="fas fa-circle slds-p-right_small"></i>Status: {!v.caseRecord.caseRecord.Status}
+                    </div>
+                    <div class="slds-show_medium">
+                        <!-- 
+                             {! v.currentStepNumber} 
+                             {! v.replaceFrom}
+                             {! v.replaceTo} 
+                            -->
+                        <!--  <aura:if isTrue="{! (v.caseRecord.caseRecord.RecordType.Name == 'Driveway Application')}">    
+                                <c:ProgressIndicator
+                                                     recordName="RequestDetail"
+                                                     currentStepNumber="{!v.currentStepNumberDR}"
+                                                     replaceFrom="{!v.replaceFromDR}"
+                                                     replaceTo="{!v.replaceToDR}"></c:ProgressIndicator>
+                                <aura:set attribute="else"> -->
+                        <c:ProgressIndicator recordName="RequestDetail" currentStepNumber="{! v.currentStepNumber}" replaceFrom="{! v.replaceFrom}" replaceTo="{! v.replaceTo}"></c:ProgressIndicator>
+                        <!--  </aura:set>
+                            </aura:if> -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="details-top slds-grid slds-wrap slds-m-bottom_small slds-p-around_large slds-m-top_medium">
+                <div class="slds-col slds-size_1-of-1 sub-title">
+                    <div class="cont">
+                        <i class="far fa-calendar slds-show_small slds-p-right_large orange"></i>
+                    </div>
+                    <div class="cont">
+                        <b>Request for {!v.caseRecord.caseRecord.cfsuite1__cfReq_Category__c} </b>
+                        <!-- <lightning:button class="slds-col slds-size_1-of-4 slds-small-size_1-of-4 slds-text-align_right" variant="brand" label="Pay Now" title="Pay Now" onclick="{!c.gotoURL}" /> -->
+                    </div>
+                </div>
+            </div>
+            <div class="details-bottom slds-grid slds-grid_vertical">
+                <div class="slds-grid slds-p-left_medium row slds-p-bottom_xx-small">
+                    <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                        <div class="slds-col"> <b>Date lodged</b> </div>
+                    </div>
+                    <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                        <div class="slds-col">
+                            <lightning:formattedDateTime aura:id="createdDate" value="{!v.caseRecord.caseRecord.CreatedDate}" month="long" day="numeric" year="numeric" />
+                        </div>
+                    </div>
+                </div>
+
+                <aura:if isTrue="{!v.caseRecord.caseRecord.RecordType.Name=='Councillor Question'}">
+
+                    <aura:if isTrue="{!not(empty(v.caseRecord.caseRecord.Account.Name))}">
+                        <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                            <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                                <div class="slds-col"> <b>Councillor Name</b> </div>
+                            </div>
+                            <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                                <div class="slds-col"> {!v.caseRecord.caseRecord.Account.Name} </div>
+                            </div>
+                        </div>
+                    </aura:if>
+
+                    <aura:if isTrue="{!not(empty(v.caseRecord.caseRecord.cfsuite1__Question__c))}">
+                        <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                            <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                                <div class="slds-col"> <b>Question</b> </div>
+                            </div>
+                            <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                                <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__Question__c} </div>
+                            </div>
+                        </div>
+                    </aura:if>
+
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Response</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__Response__c} </div>
+                        </div>
+                    </div>
+
+                </aura:if>
+
+                <aura:if isTrue="{! and(v.caseType == 'request', v.caseRecord.caseRecord.RecordType.Name!='Councillor Question')}">
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <aura:if isTrue="{! (v.caseRecord.caseRecord.RecordType.Name == 'Driveway Application')}">
+                                <div class="slds-col"> <b>Application Type</b> </div>
+                                <aura:set attribute="else">
+                                    <div class="slds-col"> <b>Record Type</b> </div>
+                                </aura:set>
+                            </aura:if>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col"> {!v.caseRecord.caseRecord.RecordType.Name} </div>
+                        </div>
+                    </div>
+                    <aura:if isTrue="{!not(empty(v.caseRecord.caseRecord.cfsuite1__On_Hold_Reason__c))}">
+                        <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                            <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                                <div class="slds-col"> <b>Case Closed Reason</b> </div>
+                            </div>
+                            <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                                <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__On_Hold_Reason__c} </div>
+                            </div>
+                        </div>
+                    </aura:if>
+                    <aura:if isTrue="{! (v.caseRecord.caseRecord.cfsuite1__On_Hold_Reason__c == 'Other')}">
+                        <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                            <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                                <div class="slds-col"> <b>Other Reason</b> </div>
+                            </div>
+                            <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                                <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__Reason_On_Hold_Or_Closed__c} </div>
+                            </div>
+                        </div>
+                    </aura:if>
+                    <aura:if isTrue="{! not(v.isAddressAndLocationFieldHidden)}">
+                        <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                            <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                                <div class="slds-col"> <b>Address or location for this request</b> </div>
+                            </div>
+                            <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                                <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__Request_location__c} </div>
+                            </div>
+                        </div>
+                    </aura:if>
+
+                    <!--<aura:if isTrue="{!not(empty(v.caseRecord.caseRecord.Description))}">
+                      <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                          <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                              <div class="slds-col"> <b>Description</b> </div>
+                          </div>
+                          <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                              <div class="slds-col"> {!v.caseRecord.caseRecord.Description} </div>
+                          </div>
+                      </div>
+                    </aura:if>-->
+
+                </aura:if>
+                <aura:if isTrue="{! v.caseType == 'rates'}">
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Amount</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col">
+                                <ui:outputCurrency value="{! if(and(v.caseRecord.caseRecord.cfsuite1__Final_Payment_Amount__c!=0,v.caseRecord.caseRecord.cfsuite1__Final_Payment_Amount__c!=null), 
+                                   v.caseRecord.caseRecord.cfsuite1__Final_Payment_Amount__c, v.caseRecord.caseRecord.cfsuite1__Amount__c) }" format="$0.00" />
+                            </div>
+                        </div>
+                    </div>
+                </aura:if>
+                <aura:if isTrue="{! v.caseRecord.caseRecord.cfsuite1__cfReq_Category__c == 'Payment Transfer'}">
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Payment Date</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col">
+                                <lightning:formattedDateTime value="{! if(v.caseRecord.caseRecord.cfsuite1__Final_Payment_Date__c!=null, 
+                                                                   v.caseRecord.caseRecord.cfsuite1__Final_Payment_Date__c,
+                                                                   v.caseRecord.caseRecord.cfsuite1__Payment_Date__c) }" year="numeric" month="long" day="2-digit" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Payment Method</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col">{! v.caseRecord.caseRecord.cfsuite1__Payment_Method__c }</div>
+                        </div>
+                    </div>
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Transfer from</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__Transfer_From__r.Name} </div>
+                        </div>
+                    </div>
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Transfer to</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__Transfer_To__r.Name} </div>
+                        </div>
+                    </div>
+                </aura:if>
+                <aura:if isTrue="{! or(v.caseRecord.caseRecord.cfsuite1__cfReq_Category__c == 'Reverse Payment (Source)', 
+                                             v.caseRecord.caseRecord.cfsuite1__cfReq_Category__c == 'Reverse Payment (Bank)')}">
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Payment Date</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col">
+                                <lightning:formattedDateTime value="{! if(v.caseRecord.caseRecord.cfsuite1__Final_Payment_Date__c!=null, 
+                                                                   v.caseRecord.caseRecord.cfsuite1__Final_Payment_Date__c,
+                                                                   v.caseRecord.caseRecord.cfsuite1__Payment_Date__c) }" year="numeric" month="long" day="2-digit" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slds-grid slds-p-left_medium row">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Payment Method</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col">{! v.caseRecord.caseRecord.cfsuite1__Payment_Method__c }</div>
+                        </div>
+                    </div>
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Source Property</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__Transfer_From__r.Name} </div>
+                        </div>
+                    </div>
+                </aura:if>
+                <aura:if isTrue="{! v.caseRecord.caseRecord.cfsuite1__cfReq_Category__c == 'Refund Credit Balance'}">
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Source Property</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__Transfer_From__r.Name} </div>
+                        </div>
+                    </div>
+                </aura:if>
+                <aura:if isTrue="{! v.caseRecord.caseRecord.cfsuite1__cfReq_Category__c == 'Payment Plan'}">
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Frequency</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__Frequency__c} </div>
+                        </div>
+                    </div>
+                </aura:if>
+                <aura:if isTrue="{! or(v.caseRecord.caseRecord.cfsuite1__cfReq_Category__c == 'Payment Plan', 
+                                      v.caseRecord.caseRecord.cfsuite1__cfReq_Category__c == 'Extension Request')}">
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Payment Date</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col">
+                                <lightning:formattedDateTime value="{! if(v.caseRecord.caseRecord.cfsuite1__Final_Payment_Date__c!=null, 
+                                                                   v.caseRecord.caseRecord.cfsuite1__Final_Payment_Date__c,
+                                                                   v.caseRecord.caseRecord.cfsuite1__Payment_Date__c) }" year="numeric" month="long" day="2-digit" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Source Property</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__Transfer_From__r.Name} </div>
+                        </div>
+                    </div>
+                </aura:if>
+                <aura:if isTrue="{! v.caseRecord.caseRecord.cfsuite1__cfReq_Category__c == 'Update Personal Details'}">
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Change from</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__Change_From__c} </div>
+                        </div>
+                    </div>
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Change to</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__Change_To__c} </div>
+                        </div>
+                    </div>
+                    <div class="slds-grid slds-p-left_medium row slds-p-vertical_xx-small">
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_1-of-3">
+                            <div class="slds-col"> <b>Request Reason</b> </div>
+                        </div>
+                        <div class="slds-grid slds-grid_vertical slds-col slds-size_2-of-3">
+                            <div class="slds-col"> {!v.caseRecord.caseRecord.cfsuite1__cfReq_Request_Reason__c} </div>
+                        </div>
+                    </div>
+                </aura:if>
+
+            </div>
+
+        </aura:if>
+
+        <!-- Display Error Message-->
+        <aura:if isTrue="{! v.notAuthorizedView}">
+            <div class="recordError">
+                You are not authorized to view this record
+            </div>
+        </aura:if>
+
+        <!-- Display Lightning Data Service errors, if any -->
+        <aura:if isTrue="{!not(empty(v.recordError))}">
+            <div class="recordError"> {!v.recordError}</div>
+        </aura:if>
+    </div>
+</aura:component>

@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+	<apiVersion>57.0</apiVersion>
+	<isExposed>true</isExposed>
+	<description>This component can be use where read-only field is required in salesforce screen flow</description>
+	<targets>
+		<target>lightning__FlowScreen</target>
+	</targets>
+	<targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="inputValue1" type="String" label="Input Value 1" description="Value of read-only field 1."/>
+            <property name="labelValue1" type="String" label="Label Value 1" description="Label for the read-only field 1."/>
+            <property name="inputValue2" type="String" label="Input Value 2" description="Value of read-only field 2."/>
+            <property name="labelValue2" type="String" label="Label Value 2" description="Label for the read-only field 2."/>
+            <property name="inputValue3" type="String" label="Input Value 3" description="Value of read-only field 3."/>
+            <property name="labelValue3" type="String" label="Label Value 3" description="Label for the read-only field 3."/>
+        </targetConfig>
+    </targetConfigs>
+
+</LightningComponentBundle>
